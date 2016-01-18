@@ -1,20 +1,20 @@
-Projektisuunnitelman sisältö
+The content of the project plan
 
-1. Toimeksianto
+1. Assignment
 
-tausta ja lähtökohdat, tavoitteet ja tehtävät, rajaus ja liittymät, tulos
+Background and basis, goals and tasks, limiting and connections, outcome
 
-2. Projektiorganisaatio
+2. Project organization
 
-organisaation esittely, vastuut ja päätöksentekoprosessi
+Introducing the organization, responsibilities and decision making
 
-3. Projektin vaiheet ja taloudelliset tavoitteet
+3. Project phases and economical goals
 
-tehtäväkokonaisuudet, osittelu ja vaiheistus, välitulokset, aikataulut ja resurssissuunnitelmat, budjetti
+task combinations, startum and phasing, Mid-results, schedules and resourcing, budget
 
-4. Laadun varmistus
+4. Quality check
 
-menetelmät, standardit, hyväksymismenettely, muutosten hallinta, dokumentointi, katselmoinnit, riskien hallinta, muut täydentävät suunnitelmat
+procedures, standards, approval procedures, , dokumentointi, katselmoinnit, riskien hallinta, muut täydentävät suunnitelmat
 
 5. Tiedonvälitys ja projektin etenemisen seuranta
 

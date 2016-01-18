@@ -14,15 +14,15 @@ task combinations, startum and phasing, Mid-results, schedules and resourcing, b
 
 4. Quality check
 
-procedures, standards, approval procedures, , dokumentointi, katselmoinnit, riskien hallinta, muut täydentävät suunnitelmat
+procedures, standards, approval procedures, change management , documentation, surveys, risk control, completing other plans
 
-5. Tiedonvälitys ja projektin etenemisen seuranta
+5. Information transmitting and tracking the progress
 
-projektin aloitus, työtilat ja viestintävälineet, palaverikäytäntö ja yhteydenpito, raportointi ja tiedotus, projektikansio
+project start, work space and transmitting devices, meeting policy and communication, reporting and advice, project folder
 
-6. Projektin päättyminen
+6. Finishing the project
 
-luovutus, käyttöönotto, ylläpito, projektin aineiston taltiointi, arkistointi, loppuraportti, projektin virallinen päättäminen
+luovutus, commissioning, mainteance, recording the material used in the project, archiving, Final report, official finishing of the project
 
 ## 1 Projektin ja lopputuotteen kuvaus
 

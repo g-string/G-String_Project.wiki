@@ -5,7 +5,7 @@ Welcome to the G-String_Project wiki!
 | Mitä | Kuka vastaa | Muuta | Huomiota | 
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Schedule](Schedule) | HessuHopo | | | |
-| [Projektin tilannekatsaus](projektin-status) | MikkiHiiri | Valmiina  | | |
+| [Project Status](Project status) | MikkiHiiri | Valmiina  | | |
 | [Tyoajan seuranta](tyoajan-seuranta) | Rambo2 | | | |
 | [Projektiryhmän esittely](projektiryhman-esittely) | GaruWeikko | | | |
 | [Aikataulu & resurssointi](projektin-aikataulu-ja-resurssointi) | HessuHopo | | | |

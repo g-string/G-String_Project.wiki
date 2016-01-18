@@ -13,7 +13,7 @@
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
-|  | x.x.2016 |  |  |
+| Matias | 18.1.2016 | 3h | Setting up infrastructure |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |

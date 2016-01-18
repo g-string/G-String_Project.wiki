@@ -10,7 +10,7 @@ Welcome to the G-String_Project wiki!
 | [Team Introduction](Team introduction) | GaruWeikko | | | |
 | [Schedule and Resources](Project schedule and resources) | HessuHopo | | | |
 | [Project Plan](projektisuunnitelma) | GaruWeikko, MikkiHiiri | | | |
-| [Viestintäsuunnitelma](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/viestintasuunnitelma.md) | | | | |
+| [Viestintäsuunnitelma](Communication plan) | | | | |
 | [Projektin riskit](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/riskihallintasuunnitelman-pohja.md) | | | | |
 | [Projektisopimus](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/projektisopimuksen-pohja.md) | | | | |
 | [Vaatimusmääritelmä](Vaatimusmaarittely) | | | | |

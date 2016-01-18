@@ -24,7 +24,7 @@
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
-|  | x.x.2016 |  |  |
+| Riko | 18.1.2016 | 3h | Studying UI graphing |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |

@@ -2,7 +2,7 @@ Welcome to the G-String_Project wiki!
 
 ![](https://dl.dropboxusercontent.com/u/14115930/focus-productline.png)
 
-| Mitä | Kuka vastaa | Muuta | Huomiota | 
+| Header | Person in charge | Misc | Alert | 
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Schedule](Schedule) | HessuHopo | | | |
 | [Project Status](Project status) | MikkiHiiri | Valmiina  | | |

@@ -9,7 +9,7 @@ Welcome to the G-String_Project wiki!
 | [Working Hours](Working hours) | Rambo2 | | | |
 | [Team Introduction](Team introduction) | GaruWeikko | | | |
 | [Schedule and Resources](Project schedule and resources) | HessuHopo | | | |
-| [Project Plan](Project plan) | GaruWeikko, MikkiHiiri | | | |
+| [Project Plan](Project plan) | Tatu (translation) | | | |
 | [Viestintäsuunnitelma](Communication plan) | | | | |
 | [Projektin riskit](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/riskihallintasuunnitelman-pohja.md) | | | | |
 | [Projektisopimus](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/projektisopimuksen-pohja.md) | | | | |

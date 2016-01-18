@@ -22,7 +22,7 @@ project start, work space and transmitting devices, meeting policy and communica
 
 6. Finishing the project
 
-luovutus, commissioning, mainteance, recording the material used in the project, archiving, Final report, official finishing of the project
+handing out, commissioning, mainteance, recording the material used in the project, archiving, Final report, official finishing of the project
 
 ## 1 Projektin ja lopputuotteen kuvaus
 

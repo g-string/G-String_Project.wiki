@@ -35,7 +35,7 @@
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
-|  | x.x.2016 |  |  |
+| Tatu | 18.1.2016 | 3h | Wiki pages and translation |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |

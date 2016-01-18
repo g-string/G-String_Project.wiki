@@ -6,7 +6,7 @@ Welcome to the G-String_Project wiki!
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Schedule](Schedule) | HessuHopo | | | |
 | [Project Status](Project status) | MikkiHiiri | Valmiina  | | |
-| [Tyoajan seuranta](tyoajan-seuranta) | Rambo2 | | | |
+| [Working Hours](Working hours) | Rambo2 | | | |
 | [Projektiryhmän esittely](projektiryhman-esittely) | GaruWeikko | | | |
 | [Aikataulu & resurssointi](projektin-aikataulu-ja-resurssointi) | HessuHopo | | | |
 | [Projektisuunnitelma](projektisuunnitelma) | GaruWeikko, MikkiHiiri | | | |

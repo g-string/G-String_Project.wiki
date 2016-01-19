@@ -4,13 +4,13 @@ Welcome to the G-String_Project wiki!
 
 | Header | Person in charge | Misc | Alert | 
 |:----:|:----:|:-----:|:-----:|:-----:|
-| [Schedule](Schedule) | HessuHopo | | | |
-| [Project Status](Project status) | MikkiHiiri | Valmiina  | | |
-| [Working Hours](Working hours) | Rambo2 | | | |
-| [Team Introduction](Team introduction) | GaruWeikko | | | |
-| [Schedule and Resources](Project schedule and resources) | HessuHopo | | | |
+| [Schedule](Schedule) |  | | | |
+| [Project Status](Project status) |  |   | | |
+| [Working Hours](Working hours) |  | | | |
+| [Team Introduction](Team introduction) |  | | | |
+| [Schedule and Resources](Project schedule and resources) |  | | | |
 | [Project Plan](Project plan) | Tatu (translation) | | | |
-| [Viestintäsuunnitelma](Communication plan) | | | | |
+| [Viestintäsuunnitelma](Communication plan) | Valtteri (translation) | | | |
 | [Projektin riskit](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/riskihallintasuunnitelman-pohja.md) | | | | |
 | [Projektisopimus](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/projektisopimuksen-pohja.md) | | | | |
 | [Vaatimusmääritelmä](Vaatimusmaarittely) | | | | |

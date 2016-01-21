@@ -1,104 +1,104 @@
 
-# Tarkistakaa, että nämä alla mainitut kohdat toteutuvat omassa projektissa! 
+# Make sure that mentioned features apply to the project!
 
 
-## Yleistä
+## In general
 
-Kaikkien projektien on noudatettava seuraavaa [wiki-sivurunkoa](https://github.com/JAMK-IT/reference-product-line/wiki)
+All projects must use the following [wiki site structure](https://github.com/JAMK-IT/reference-product-line/wiki)
 
 
-## Tarvittavat dokumentit ?
+## Required documents?
 
 ![](https://github.com/JAMK-IT/IIZP2010-system-project/blob/master/images/project-milestones/Slide3.PNG)
 
 
-Projektiryhmä tuottaa projektin aikana ylläolevan kuvan mukaiset dokumentit. Jokaiseen dokumenttiin pitää löytyä linkki projektiryhmän omalta wiki-sivulta. Ks. [wiki-sivurunko](https://github.com/JAMK-IT/reference-product-line/wiki)
+The project group produces documents mentioned in the picture above. All documents must be accessible via links on the project group's wiki page. See [wiki site structure](https://github.com/JAMK-IT/reference-product-line/wiki)
 
-## Milloin dokumenttien on oltava valmiina ?
+## When must the documents be finished?
 
 ![](https://github.com/JAMK-IT/IIZP2010-system-project/blob/master/images/project-milestones/Slide4.PNG)
 
 
-# Tarvittavat dokumentit ja niihin liittyvät oleelliset asiat
+# Required documents and relevant information regarding to them
 
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Check target | OK/NOK | To be fixed | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Projektin wiki etusivu [Focus-esimerkin](https://github.com/JAMK-IT/reference-product-line/wiki) mukainen | :-1: | - | - |
-| Ryhmä esittely | :-1: | - | - |
-| Tuntikirjaukset käytössä | :-1: | - | - |
+| Projekt wiki home page according to [Focus-example](https://github.com/JAMK-IT/reference-product-line/wiki) | :-1: | - | - |
+| Group introduction | :-1: | - | - |
+| Working hours being listed down | :-1: | - | - |
 
-## Projektisuunnitelma
+## Project plan
 
-Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
+Document template can be found here: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
 
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Check target | OK/NOK | To be fixed | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Aikataulu ? | :-1: | - | - |
-| Etapit kirjattuna + GANTT ? | :-1: | - | - |
-| Resurssointi / tehtävien jako  ? | :-1: | - | - |
-| Työmääräarvio ? | :-1: | - | - |
-| Linkit muuhun dokumentaation/materiaaliin ? | :-1: | - | - |
-| Karkea toimitusaikataulu "roadmap" ? Linkitä vaatimusmäärittelyyn ? | :-1: | - | - |
-| Projektisuunnitelma löytyy ? | :-1: | - | - |
-| Alkuvaiheen priorisointi  ?| :-1: | - | - |
-| Yhteistiedot asiakkaasta ? | :-1: | - | - |
-| Tilaajan tarkka kuvaus ? | :-1: | - | - |
-| Onko ryhmällä esittää karkea kustannusarvio? | :-1: | - | - |
-| Riskienhallintasuunnitelma osio löytyy osana projektisuunnitelmaa | :-1: | - | - |
-| Viestintäsuunnitelma osio löytyy projektisuunnitelmasta | :-1: | - | - |
+| Schedule? | :-1: | - | - |
+| Waypoints listed down + GANTT? | :-1: | - | - |
+| Work distribution? | :-1: | - | - |
+| Total work estimation? | :-1: | - | - |
+| Links to other documentary/material? | :-1: | - | - |
+| Rough delivery schedule, "roadmap"? Link to requirement specifications? | :-1: | - | - |
+| Project plan exist? | :-1: | - | - |
+| Early phase priorization? | :-1: | - | - |
+| Client contact information? | :-1: | - | - |
+| Precise description of client? | :-1: | - | - |
+| Rough cost estimation? | :-1: | - | - |
+| Risk management plan is a part of project plan | :-1: | - | - |
+| Communication plan is a part of project plan | :-1: | - | - |
 
-## Vaatimusmäärittely
+## Requirement specifications
 
-Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
+Document templace can be found here: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
 
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Check target | OK/NOK | To be fixed | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Vaatimusmäärittely löytyy ? | :-1: | - | - |
-| Roolitukset , toimijat sidosryhmät kuvattuna |  :-1: | - | - | 
-| Tärkeimmät toiminnot/ominaisuudet ? | :-1: | - | - |
-| Toimitusjärjestys / "Roadmap" ks. projektisuunnitelma | :-1: | - | - |
-| Käyttöliittymän esimerkit / demo ympäristö | :-1: | - | - |
+| Requirement specifications exist? | :-1: | - | - |
+| Cast, operating stakeholders described |  :-1: | - | - | 
+| Important features? | :-1: | - | - |
+| Order of delivery / "Roadmap" see project plan | :-1: | - | - |
+| Examples of user interface / demo environment | :-1: | - | - |
 
-## Projektisopimus 
+## Project contract 
 
-Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
+Dokument template can be found here: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
 
 
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Check target | OK/NOK | To be fixed | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Projektisopimus löytyy ? | :-1: | - | - |
-| Sopimusmuutoksia ehdotettu ? | :-1: | - | - |
-| Muutokset kirjattu ? | :-1: | - | - |
-| Tulostettava versio olemassa ? | :-1: | - | - |
+| Project contract exists? | :-1: | - | - |
+| Changes of plans suggested? | :-1: | - | - |
+| Changes written down? | :-1: | - | - |
+| Printable version exists? | :-1: | - | - |
 
-## Viestintäsuunnitelma
+## Communication plan
 
-Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
+Dokument template can be found here: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
 
-Voidaan sisällyttää projektisuunnitelmaan...
+Can be included with project plan...
 
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Check target | OK/NOK | To be fixed | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Kommunikaatiosuunnitelma löytyy ? | :-1: | - | - |
-| Tärkeimpien Viestintätilanteiden esimäärittely ? ks. riskienhallinta| :-1: | - | - |
-| Yhteystiedot asiakkaaseen ? | :-1: | - | - |
-| Roolien kuvaus, Kuka tekee ja mitä milloin ? | :-1: | - | - |
+| Communication plan exists? | :-1: | - | - |
+| Primary communication circumstances predefined? See risk management | :-1: | - | - |
+| Client contact information? | :-1: | - | - |
+| Role description, who does what and when? | :-1: | - | - |
 
 
 
-## Riskienhallinnan suunnitelma
+## Risk management plan
 
-Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
+Dokument template can be found here: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
 
-Voidaan sisällyttää projektisuunnitelmaan..
+Can be included with project plan...
 
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Check target | OK/NOK | To be fixed | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Riskienhallinta löytyy ? | :-1: | - | - |
-| Tunnistettuja riskejä | :-1: | - | - |
-| Yhteystiedot asiakkaaseen ? | :-1: | - | - |
-| Prioirisoini ? | :-1: | - | - |
-| Jos riski ilmenee selviääkö kuka/mikä tekee, mitä ja milloin ? | :-1: | - | - |
+| Risk management exists? | :-1: | - | - |
+| Known risks | :-1: | - | - |
+| Client contact information? | :-1: | - | - |
+| Prioirization? | :-1: | - | - |
+| If a risk is discovered, can it be disposed of by who, how and when? | :-1: | - | - |
 
 
 ## Tekninen suunnitteludokumentaatio

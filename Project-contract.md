@@ -23,9 +23,7 @@ involving students. Each project goals are defined in a separate project plan.
 The company is obligated to specify the project plan for details along with IT and the group, 
 disclose for the duration of the project group for use those special equipment, software or other equipment and supplies, 
 needed to carry out the relevant project task and which are not included in the equipment provided by IT, 
-antaa Ryhmälle sen tarvitsemat aineistot sekä tarjota sille sisällöllistä opastusta ja 
-koulutusta projektin tavoitteiden saavuttamiseksi. Yrityksen velvollisuutena on myös 
-maksaa sille kuuluvat maksut erillisen sopimuksen mukaisesti.
+to give the group its needed materials as well as providing for substantive guidance and training in order to achieve project objectives. The company also has a duty to pay the contributions allocated to it under a separate agreement.
 
 IT:n velvollisuutena on tarjota Projektille työtila, olemassa olevia tietokonelaitteita, 
 ohjelmistoja sekä muita Projektia varten varattuja välineitä ja tarvikkeita. IT tarjoaa myös 

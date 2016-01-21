@@ -101,34 +101,34 @@ Can be included with project plan...
 | If a risk is discovered, can it be disposed of by who, how and when? | :-1: | - | - |
 
 
-## Tekninen suunnitteludokumentaatio
+## Technical specification documentary
 
 
-ks. esimerkki https://github.com/Opetushallitus/tor
+see example https://github.com/Opetushallitus/tor
 
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Check target | OK/NOK | To be fixed | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Teknlogia kuvaukset? | :-1: | - | - |
-| UML kaaviot? | :-1: | - | - |
-| ER-kaaviot tietokannoista? | :-1: | - | - |
-| Integraatiot muihin järjestelmiin? | :-1: | - | - |
-| Linkit tuotettuun lähdekoodiin ja sen tärkeimpiin komponentteihin? | :-1: | - | - |
+| Description of technology? | :-1: | - | - |
+| UML charts? | :-1: | - | - |
+| ER-charts of databases? | :-1: | - | - |
+| Integrations to other systems? | :-1: | - | - |
+| Links to produced source code and its most important components? | :-1: | - | - |
 
-## Testaussuunnitelma
+## Testing plan
 
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Check target | OK/NOK | To be fixed | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Asiakkaan koekäyttö valmisteltu? ks. etapit | :-1: | - | - |
-| Tärkeimmät Käyttötapaukset tunnistettu ja ne voidaan suorittaa testeinä? | :-1: | - | - |
-| Testaus vastuutettu? Kuka tekee, mitä ja milloin ? | :-1: | - | - |
-| Olemassa olevia testitapauksia ?  | :-1: | - | - |
+| Client test run prepared? See waypoints | :-1: | - | - |
+| Most important usage defined and can be executed as tests? | :-1: | - | - |
+| Testing responsibility? Who does what and when? | :-1: | - | - |
+| Existing test cases?  | :-1: | - | - |
 
-## Muuta tarkistettavaa
+## Other check subjects
 
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Check target | OK/NOK | To be fixed | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Projektisuunnitelmasta löytyy linkit kaikkiin mahdollisiin dokumentteihin? | :-1: | - | - |
-| Käyttöohjeet löytyy? | :-1: | - | - |
+| Project plan has links to all possible documents? | :-1: | - | - |
+| User manual exists? | :-1: | - | - |
 
 
 

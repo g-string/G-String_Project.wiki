@@ -40,17 +40,17 @@ Ususally the target is wider concept than the assignment specified for the proje
 The crucial content is to be defined in the project. The assignment of the project is linked to the big picture described in the target.
 
 < What is planned to be done?> / < What kind of activity is to be improved and how?>
-< Vision of the future state> / < Mikä on tuotettava lopputulos (konkreettinen)?> / < Mitkä ovat osa- tai välitulokset?>
-< Kenelle tulos tuotetaan?>
-”Projektiryhmän tehtävänä on pitää eri tahot tietoisina projektin tilanteesta. Kunkin vaiheen päätyttyä laaditaan vaiheraportti, jonka avulla johtoryhmälle tiedotetaan projektin edistymisestä.”
+< Vision of the future state> / < What is the outcome of the project (concrete)?> / < What are the mid- and part results?>
+< To whom the outcome is to be produced?>
+”The project team's job is to keep the other organizations aware of the current state of the project. In the end of every phase a phase report is to be made. This is used to inform the head group about the progress.”
 
-## 1.3 Rajaus ja liittymät
+## 1.3 Limiting and interfaces
 
-Täsmennetään projektin tehtävää rajaamalla ulkopuolelle jäävät osat kohteena olevasta järjestelmästä tai kokonaishankkeesta. Erikseen on syytä kuvata myös tehtävän suorittamista merkittävästi rajoittavat ulkoiset tekijät.
-Tässä myös täsmennetään ne tehtäväkokonaisuudet, jotka nyt tehtävään osioon tulevat vielä todennäköisesti jossain vaiheessa liittymään, mutta joita ei tämän projektin puitteissa kuitenkaan tulla toteuttamaan. Tyypillisiä tällaisia tehtäviä voisivat olla mm. käyttöympäristön rakentaminen ja koulutus. Muina rajauksina voisi olla esim. ohjelmiston käyttöliittymässä käytettävä kieli.
-Huom.: Projektiopintojakson aikana toteutettavalla projektilla ei saisi olla tiukkoja aikataulullisia liittymiä muihin toimeksiantajan projekteihin
+The project assignment is made clear by cropping pieces left out from the target system or project. The significantly limiting external issues which affect the project should be described. The assignments which are not to be done during the project but are likely to be added at some point are clarified. This kind of assignments could be for example building the environment and education. Other limitings could be for example the language used in the user interface.
+NB: The project excecuted during the study module should not have strict time connections to other projects assigned by the emloyer.
 
-## 1.4 Oikeudet
+
+## 1.4 Rights
 
 ”Eri osapuolten oikeudet on määritelty projektisopimuksessa.” Ellei erillisessä sopimuksessa ole kerrottu oikeuksista työn tuloksiin, tulee ne ilmaista esim. tässä projektisuunnitelmassa. 
 

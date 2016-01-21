@@ -24,16 +24,19 @@ project start, work space and transmitting devices, meeting policy and communica
 
 handing out, commissioning, mainteance, recording the material used in the project, archiving, Final report, official finishing of the project
 
-## 1 Projektin ja lopputuotteen kuvaus
+## The description of the project and the end product
 
-”Tässä dokumentissa kuvataan X-projektin taustaa, tavoitteita, tehtäviä, vaihejakoa, resursseja ja organisaatiota. Vaihejaon yhteydessä on kuvattu jokainen vaihe erikseen lyhyesti.”
+”This document represents the background of the project, goals, assignments, phasing, resources and organization. Every phase is separately described briefly in the phasing section.”
 
-## 1.1 Tausta ja lähtökohdat
+## 1.1 Background and basis
 
-<Missä ja mitä on lähdetty kehittämään?>
-”Projektin lähtökohtana on Yritys Oy:n tarve kehittää” < kohdetta>… ”Projekti toteutetaan Jyväskylän ammattikorkeakoulun informaatioteknologian instituutin järjestämän <ZZPP0100 Työelämäosaajaksi kasvu> ‑opintojakson puitteissa. ”
+<Where and what is to be developed?>
+”The basis of the project is Yritys Oy's need to develop” < the target>… ”The project is to be excecuted by the technology institute arranged course in the frames of study module <ZZPP0100 Working life expert> in the University of applied sciences in Jyväskylä”
+
 Kohde on usein laajempi käsite kuin varsinainen projektille määriteltävä tehtävä. Kohde kuvaa selkeällä tavalla, usein graafiseen esitykseen tukeutuen, millaisesta järjestelmäkokonaisuudesta tai toiminnasta on kyse, johon ollaan tekemässä nyt projektissa jotain osakokonaisuutta/täydennystä. 
 Tässä siis kuvataan nykyjärjestelmää ja asiakkaan nykyistä toimintatapaa.
+
+Ususally the target is wider concept than
 
 ## 1.2 Tavoitteet ja tehtävät
 

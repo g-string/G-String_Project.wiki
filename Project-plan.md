@@ -33,7 +33,7 @@ handing out, commissioning, mainteance, recording the material used in the proje
 <Where and what is to be developed?>
 ”The basis of the project is Yritys Oy's need to develop” < the target>… ”The project is to be excecuted by the technology institute arranged course in the frames of study module <ZZPP0100 Working life expert> in the University of applied sciences in Jyväskylä”
 
-Ususally the target is wider concept than the assignment specified for the project. The target describes clearly usually using graphs or other presentations what kind of big picture structure or activity is to be modified or improved in the project. The client's current procedures and the system is to be described here.
+Ususally the target is wider concept than the assignment specified for the project. Ususally the target describes clearly using graphs or other presentations what kind of big picture structure or activity is to be modified or improved in the project. The client's current procedures and the system is to be described here.
 
 ## 1.2 Goals and assignments
 

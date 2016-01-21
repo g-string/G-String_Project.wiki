@@ -47,7 +47,7 @@
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
 |  | 18.1.2016 | 1,5h | Translation of wiki documents. |
-|  | x.x.2016 |  |  |
+|  | 21.1.2016 | 1h | Translation of wiki documents. |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |

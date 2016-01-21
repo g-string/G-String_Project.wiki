@@ -25,7 +25,7 @@
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
 | Riko | 18.1.2016 | 3h | Studying UI graphing |
-|  | x.x.2016 |  |  |
+| Riko | 21.1.2016 | 2h | Translation of wiki documents |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |

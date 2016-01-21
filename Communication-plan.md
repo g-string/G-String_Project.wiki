@@ -19,32 +19,29 @@ This plan will define the basis of communication between project group and other
 
 #	Shared communications
 
-The project has utilized following methods of communication: mobile phone, telefax, Unix databases, mail, e-mail, internal mail, world wide web and bulletin board. Naturally, various literal and verbal ways to communicate are also used. 
+The project has utilized following methods of communication: mobile phone, telefax, LN databases, mail, e-mail, internal mail, world wide web and bulletin board. Naturally, various literal and verbal ways to communicate are also used. 
 # Templates for literal communication
 Project-related literal communications use templates from Business Communications (Korteniemi, 1997) / JAMK report template / something else (what?). Electronic document formats will be defined more specifically in separate documentary plan.
 #	Internal communications
 
 Internal communications refer to communication within the project group. The goal is to distribute project-related information to all members of the group, support co-operation within the team and assist with forming an identity to the group. Additionally, internal communication acts as the basis of all external communications. The project utilizes both formal and unofficial methods for internal communication. The project group gathers for a weekly meeting [every monday morning] to plan the assignments for the upcoming week and revisit any events of the past week. [Project manager prepares agenda for the weekly meeting and writes a weekly plan based on the meeting, which will be added in the LN database and bulletin board.] Other documentation will be stored in [document database], which the project group must follow actively. The secretary will inform group members about any notable events via e-mail and writes a memo about them.
-Both internal and external communications are backed up with following tools:
-- [Unix application], where all data about other documentation about external contacts from other stakeholders are stored (e.g. call to client).
+Following tools are used to assist with internal and external communications:
+- [LN application], where all data about other documentation about external contacts from other stakeholders are stored (e.g. call to client).
+- [Application A, which is used to redistribute mail from group's LN e-mail to group members' personal e-mail addresses.]
 
-Sekä sisäisen että ulkoisen viestinnän tukena käytetään lisäksi seuraavia apuvälineitä:
--	[LN sovellus], johon sisällytetään tiedot muun dokumentaation ulkopuolisista kontakteista eri sidosryhmien kanssa (esim. puhelu toimeksiantajalle).  
--	[A sovellus, jonka avulla ryhmän LN sähköpostiosoitteeseen tullut posti jaetaan edelleen projektiryhmäläisten henkilökohtaisiin sähköpostiosoitteisiin.]
+#	Communication with instructors
 
-#	Viestintä ohjaajien kanssa
+The purpose of communication between the project group and instructors allow the instructors to have clear and complete supervision and provide required resources to support progressing with the project. The primary channel for communication will be [LN document database] and instructor meetings with [hh] every Wednesday. Project secretary prepares agendas for every instructor meeting and writes a memo about them. In addition, most important way to communicate is [e-mail], although other options will be used if possible or needed. All project events will be announced to instructors through at least one of the mentioned channels.
 
-Projektiryhmän ja ohjaajien välisen viestinnän tehtävä on mahdollistaa ohjaajille esteetön ja täydellinen projektin seuranta ja sitä kautta antaa heille riittävät resurssit tukea projektin etenemistä. Keskeisin viestintäkanava tulee olemaan [LN dokumenttitietokanta] sekä [keskiviikkoiset] ohjaajapalaverit [hh]:n kanssa. Projektisihteeri valmistelee ohjaajapalaverien esityslistat ja kirjoittaa niistä muistiot. Edellä mainittujen viestintäkanavien lisäksi tärkein viestintätapa on [sähköposti], muita tapoja käytetään mahdollisuuksien mukaan ja tarvittaessa. Kaikista keskeisistä projektiin liittyvistä tapahtumista tiedotetaan ohjaajille ainakin yhdellä edellä mainituista kanavista.
+#	Communication with client representatives
 
-#	Viestintä toimeksiantajan edustajien kanssa
+[various meetings] form majority of communication between project group and client representatives. Management meetings are regular and the agendas for them are prepared by project manager. Additionally, [e-mail] will be used as primary channel of communications and [mobile phone] is the secondary channel. Project secretary will e-mail copies of all project-related documents to client representatives. [nn] is in charge of current matters, while [yy] is responsible of project management.
 
-Projektiryhmän ja toimeksiantajan edustajien välisessä viestinnässä ovat keskeisessä asemassa [erilaiset kokoukset ja tapaamiset]. Näistä säännöllisiä ovat johtoryhmän kokoukset, joihin esityslistan valmistelee projektipäällikkö. Edellisten lisäksi käytetään ensisijaisena viestintäkanavana [sähköpostia] ja toissijaisena [puhelinta]. Kaikista projektia koskevista dokumenteistä lähettää projektisihteeri sähköpostitse kopiot toimeksiantajan edustajille. Juoksevissa asioissa toimeksiantajan puolesta vastaa [nn] ja projektin hallinnosta [yy].
+#Communication with external personnel
 
-#Viestintä ulkopuolisten kanssa
-
-Viestinnässä ulkopuolisten kanssa käytetään projektiryhmäläisten omaa harkintaa.  Osalle ulkopuolisista sidosryhmistä (muut projektit, osa laitoksen henkilökunnasta) on mahdollisuus viestiä [LN keskustelutietokannan] avulla. Lisäksi ulkopuolisille sidosryhmille on tarjolla informaatiota X projektin www sivustossa.
+Own discretion is adviced in communication with external personnel. Some of the external stakeholders (other projects, some of the facility employees) may communicate with [LN communication database]. Additionally, external stakeholders must be provided with information about the project in the project's webpage.
 
 
-#	Viestinnän seuranta ja arviointi
+#	Communication supervision and rating
 
-Viestinnän onnistumista arvioidaan projektin aikana jatkuvasti ja erityisesti viikko- ja ohjaajapalavereissä sekä viestintäopintojen yhteydessä.  Mahdollisiin epäkohtiin puututaan välittömästi ja viestintäsuunnitelmaa muutetaan tarpeen niin vaatiessa.
+The communication will be rated constantly throughout the project, especially during instructor meetings and communication studies. Any possible defects will be intervened immediately and communication plan will be changed if necessary.

@@ -37,9 +37,10 @@ Ususally the target is wider concept than the assignment specified for the proje
 
 ## 1.2 Goals and assignments
 
-Määritellään työn keskeisin sisältö tässä projektissa; projektin tehtävä liittyy projektin kohteessa kuvattuun kokonaisuuteen. 
-< Mitä aiotaan tehdä?> / < Mitä toimintaa aiotaan kehittää ja miten?>
-< Visio tulevasta tilasta> / < Mikä on tuotettava lopputulos (konkreettinen)?> / < Mitkä ovat osa- tai välitulokset?>
+The crucial content is to be defined in the project. The assignment of the project is linked to the big picture described in the target.
+
+< What is planned to be done?> / < What kind of activity is to be improved and how?>
+< Vision of the future state> / < Mikä on tuotettava lopputulos (konkreettinen)?> / < Mitkä ovat osa- tai välitulokset?>
 < Kenelle tulos tuotetaan?>
 ”Projektiryhmän tehtävänä on pitää eri tahot tietoisina projektin tilanteesta. Kunkin vaiheen päätyttyä laaditaan vaiheraportti, jonka avulla johtoryhmälle tiedotetaan projektin edistymisestä.”
 

@@ -10,8 +10,8 @@ Welcome to the G-String_Project wiki!
 | [Team Introduction](Team introduction) |  | | | |
 | [Schedule and Resources](Project schedule and resources) |  | | | |
 | [Project Plan](Project plan) | Tatu (translation) | | | |
-| [Viestintäsuunnitelma](Communication plan) | Valtteri (translation) | | | |
-| [Projektin riskit](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/riskihallintasuunnitelman-pohja.md) | | | | |
+| [Communication plan](Communication plan) | Valtteri (translation) | | | |
+| [Projekt risks](Project risks) | Valtteri (translations) | | | |
 | [Projektisopimus](Project contract) | Riko (translation) | | | |
 | [Vaatimusmääritelmä](Vaatimusmaarittely) | | | | |
 | [Tekninendokumentaatio](suunnittelu-ja-toteutus) | | | | |

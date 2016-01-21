@@ -25,9 +25,9 @@ disclose for the duration of the project group for use those special equipment, 
 needed to carry out the relevant project task and which are not included in the equipment provided by IT, 
 to give the group its needed materials as well as providing for substantive guidance and training in order to achieve project objectives. The company also has a duty to pay the contributions allocated to it under a separate agreement.
 
-IT:n velvollisuutena on tarjota Projektille työtila, olemassa olevia tietokonelaitteita, 
-ohjelmistoja sekä muita Projektia varten varattuja välineitä ja tarvikkeita. IT tarjoaa myös 
-Ryhmälle projektiprosessin läpivientiä tukevaa ohjausta ja koulutusta Projektin aikana. 
+IT has a responsibility to provide a workspace for the project, the existing computer equipment, 
+software as well as other equipment and supplies reserved for the project. ### IT tarjoaa myös 
+### ## Ryhmälle projektiprosessin läpivientiä tukevaa ohjausta ja koulutusta Projektin aikana. 
 
 Jos Projekti kuuluu IT:n opetusohjelmaan ja sillä on IT:n näkökulmasta opetukselliset 
 tavoitteet, niin IT ei vastaa Projektin sisällöllisistä tavoitteista eikä niiden saavuttamisesta.

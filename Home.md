@@ -16,4 +16,4 @@ Welcome to the G-String_Project wiki!
 | [Vaatimusmääritelmä](Vaatimusmaarittely) | | | | |
 | [Tekninendokumentaatio](suunnittelu-ja-toteutus) | | | | |
 | [Käyttöohjeet & dokumentaatio](installation-guide) | | | | |
-| [Projekt checklist](Project checklist) | Valtteri (translation) | | | |
+| [Project checklist](Project checklist) | Valtteri (translation) | | | |

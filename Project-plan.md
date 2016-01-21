@@ -52,11 +52,13 @@ NB: The project excecuted during the study module should not have strict time co
 
 ## 1.4 Rights
 
-”Eri osapuolten oikeudet on määritelty projektisopimuksessa.” Ellei erillisessä sopimuksessa ole kerrottu oikeuksista työn tuloksiin, tulee ne ilmaista esim. tässä projektisuunnitelmassa. 
+"Parties' rights are defined in the project contract." If the rights of the outcome have not been told in the separate contract should they be found for example in this project plan.
 
-## 1.5 Termit ja määritelmät
 
-Tässä kappaleessa esitellään projektisuunnitelmassa esiintyvät määritelmät, termit ja lyhenteet. Esimerkiksi eri projekteissa saattaa sanoilla "tarkastus" ja "katselmointi" olla eri merkitys ja tämä voi aiheuttaa väärinkäsityksiä. Joskus saattaa olla paikallaan sopia eri nimityksiä ryhmän tarkastuksille (oma sisäinen, asiakkaan kanssa, opintojakson suuntaan). Lyhenteet kannattaa avata alkuperäiskielelle ja lisätä lyhyt kuvaus suomeksi. Esimerkiksi CASE = Computer aided software engineering, tietokoneavusteinen systeemityö.
+## 1.5 Terms and definitions
+
+This section contains the definitions, terms and abbreviations used in the project plan. For example different projects may have different definitions for words "inspection" and "review" and therefore could affect misunderstanding. Sometimes it is recommended to use different terms for team inspection (internal, with the client, 
+study module). Abbreviations should be elaborated to the native language and add a brief description in Finnish. For example CASE = Computer aided software engineering, tietokoneavusteinen systeemityö.
 
 # 2. Projektiorganisaatio
 

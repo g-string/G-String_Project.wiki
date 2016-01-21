@@ -3,7 +3,7 @@
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
 | Atro | 18.1.2016 |3h  |Setting up infrastructure  |
-|  | x.x.2016 |  |  |
+| Atro | 21.1.2016 | 2h | Studied Gantt chart |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
@@ -36,7 +36,7 @@
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
 | Tatu | 18.1.2016 | 3h | Wiki pages and translation |
-|  | x.x.2016 |  |  |
+| Tatu | 21.1.2016 | 2h | Translation of project plan |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |

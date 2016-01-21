@@ -20,10 +20,9 @@ involving students. Each project goals are defined in a separate project plan.
 
 ##3.1 Principal
 
-Yrityksen velvollisuutena on tarkentaa yhdessä IT:n ja Ryhmän kanssa 
-projektisuunnitelmaa yksityiskohtien osalta, luovuttaa projektin ajaksi Ryhmän käyttöön 
-ne erikoislaitteet, ohjelmistot tai muut välineet ja tarvikkeet, joita tarvitaan ko. 
-projektitehtävän suorittamiseksi ja jotka eivät sisälly IT:n Ryhmälle osoittamiin välineisiin, 
+The company is obligated to specify the project plan for details along with IT and the group, 
+disclose for the duration of the project group for use those special equipment, software or other equipment and supplies, 
+needed to carry out the relevant project task and which are not included in the equipment provided by IT, 
 antaa Ryhmälle sen tarvitsemat aineistot sekä tarjota sille sisällöllistä opastusta ja 
 koulutusta projektin tavoitteiden saavuttamiseksi. Yrityksen velvollisuutena on myös 
 maksaa sille kuuluvat maksut erillisen sopimuksen mukaisesti.

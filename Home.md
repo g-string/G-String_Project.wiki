@@ -14,6 +14,6 @@ Welcome to the G-String_Project wiki!
 | [Project risks](Project risks) | Valtteri (translations) | | | |
 | [Projektisopimus](Project contract) | Riko (translation) | | | |
 | [Requirement Specification](Requirement Specification) | Valtteri (translation) | | | |
-| [Tekninendokumentaatio](suunnittelu-ja-toteutus) | | | | |
-| [Käyttöohjeet & dokumentaatio](installation-guide) | | | | |
+| [Technical documentation](suunnittelu-ja-toteutus) | | | | |
+| [User guide & documentation](installation-guide) | | | | |
 | [Project checklist](Project checklist) | Valtteri (translation) | | | |

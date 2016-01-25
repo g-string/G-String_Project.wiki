@@ -49,6 +49,6 @@
 |  | 18.1.2016 | 1,5 h | Translation of wiki documents. |
 |  | 21.1.2016 | 2,75 h | Translation of wiki documents. |
 |  | 25.1.2016 | 2,25 h | Translation of wiki documents. |
+|  | 25.1.2016 | 0,5 h | Studying documents about Gant and MySQL. |
 |  | x.x.2016 |  |  |
-|  | x.x.2016 |  |  |
-| Together | =  | 6,5/90 h | Estimated total working hours: 90 |
+| Together | =  | 7/90 h | Estimated total working hours: 90 |

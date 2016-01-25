@@ -13,7 +13,7 @@ Welcome to the G-String_Project wiki!
 | [Communication plan](Communication plan) | Valtteri (translation) | | | |
 | [Project risks](Project risks) | Valtteri (translations) | | | |
 | [Projektisopimus](Project contract) | Riko (translation) | | | |
-| [Requirement Specification](Requirement Specification) | | | | |
+| [Requirement Specification](Requirement Specification) | Valtteri (translation) | | | |
 | [Tekninendokumentaatio](suunnittelu-ja-toteutus) | | | | |
 | [Käyttöohjeet & dokumentaatio](installation-guide) | | | | |
 | [Project checklist](Project checklist) | Valtteri (translation) | | | |

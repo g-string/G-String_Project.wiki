@@ -1,4 +1,8 @@
-# Dokumentista
+# About
+
+This document is a constantly updated, "living" document. This is a rough base of requirement specification document that can be used for specifying requirements of various projects. Structure can and must be edited! The goal is to create a document that combines service design and software design seamlessly. Creator takes no responsibility of the contents of the document.
+
+sincerely: NarsuMan
 
 Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on karkea vaatimusmäärittelydokumentin runko, jota voi käyttää projektien vaatimusmäärittelyn pohjana. Rakennetta saa ja pitää muokata! Tavoitteena on luoda dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. Tekijä ei ota mitään vastuuta dokumentin sisällöstä.
 

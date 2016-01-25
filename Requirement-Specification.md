@@ -4,72 +4,67 @@ This document is a constantly updated, "living" document. This is a rough base o
 
 sincerely: NarsuMan
 
-Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on karkea vaatimusmäärittelydokumentin runko, jota voi käyttää projektien vaatimusmäärittelyn pohjana. Rakennetta saa ja pitää muokata! Tavoitteena on luoda dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. Tekijä ei ota mitään vastuuta dokumentin sisällöstä.
 
-tv:NarsuMan
+## XXXXXX-service/software requirement speficifation
 
+Document version number X.Y
 
+### Material classification
 
-## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
+Private/Public
 
-Dokumentin versionumero X.Y
+### Rights
 
-### Materiaalin luokittelu
-
-Salattu/Julkinen
-
-### Oikeudet
-
-Kuka omistaa dokumentin?
+Who owns the document?
 
 
 
-## Sisältö
+## Contents
 
-Sisällysluettelo ?
+Contents?
 
 
-## Johdatus
+## Introduction
 
-  * Mikä on tämän dokumentin tehtävä? 
-  * Mihin se liittyy ? 
-  * Tärkeätä tietää
-  * Oleellista lukijalle ?
+  * What is the purpose of this document? 
+  * What is it related to? 
+  * Must know
+  * Essential to reader?
 
-### Lyhyt tuote/palvelukuvaus/asiakastarina
+### Short product/service description/customer story
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
-  * Asiakastarina
+  * What should be expected from the defined service? shortly
+  * Customer story
 
-### Tilaaja
+### Client
 
-  * Kuka on tilaaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  * Who is the client, contact information?
+  * If information in project plan, link them here!
 
 ### Toimittaja
 
   * Kuka on toimittaja, yhteistiedot ?
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
-### Aikataulu
+### Schedule
 
-  * Mitä alustavasti tullaan tekemään ja milloin ?
-  * Kannattaa viedä osaksi projektisuunnitelmaa ?
+  * What will be done and when?
+  * Should be taken as a part of project plan?
 
-| Etappi | Alkaa | Loppuu | | | 
+| Stage | Begins | Ends | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
 | Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
 | Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
 | Esi-katselmointi | 25.2.2017 | |  | P1 |
 | Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
 
-## Palvelun/ohjelmiston sidosryhmät ja asiakkaat (Service and customers) 
+## Service and customers)
 
-### Sidosryhmät (Stakeholders)
+### Stakeholders
 
 https://en.wikipedia.org/wiki/Stakeholder_analysis
 
-Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
+Who is interested in the product or who may affect the development of the product?
 
   * Mungo consulting Oy, Palvelun tarjoaja
   * RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
@@ -82,23 +77,23 @@ Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuo
   * Bad Man, kiusantekijä
   * Snake Consulting Oy, kilpailija
  
-## Sidosryhmäkartta (Stakeholder map)
+## Stakeholder map
 
 ![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
 
-  * [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
+  * [What is a stakeholder?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 
 
-## Yleinen palvelun asiakaspolku (General Customer Journey)
+## General Customer Journey
 
 ![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
 
-Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
+Going through customer journey with named stakeholder representatives
 
 
-  *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
+  *  [What is a service journey?](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
 
-## Asiakasprofiilit (Customer Profiles)
+## Customer Profiles
 
   * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
   * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
@@ -107,220 +102,219 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
   * Asiakas 5, 
   * Asiakas 6
 
-## Asiakaspolku(Customer Journey Maps)
+## Customer Journey Maps
 
-  * Tarkennetaan kuvausta  ?
+  * Adding details to description?
 
-## Palvelun osa-aluejako (Service Domain areas)
+## Service Domain areas
 
-Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
+What kinds of domain areas could software/service be divided into.
 
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
+Do different product versions exist for separate environments, what?
 
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
+  * Desktop version?
+  * Mobile version?
+  * Field version 
 
-ohjelmiston osa-alueita/lohkoja?
+software domain areas/sectors?
 
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
+  * Control panel?
+  * Database services?
+  * User interfaces?
+  * Authentication?
+  * Billing?
 
-## Tärkeimmät piirteet/ominaisuudet (Features)
+## Features
 
-  * Kirjataan tärkeimmät ominaisuudet
-  * Mitä ovat oleelliset ominaiduudet ?
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
+  * Write down the most important features
+  * What are the relevant features?
+  * [Check out MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1
+### Feature 1
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Description
+  * Requirements related to the feature?
+  * UI-view?
+  * Notable during testing
 
-### Ominaisuus 2
+### Feature 2
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Description
+  * Requirements related to the feature?
+  * UI-view?
+  * Notable during testing
 
-### Ominaisuus 3
+### Feature 3
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * Description
+  * Requirements related to the feature?
+  * UI-view?
+  * Prototype view?
+  * Notable during testing
 
-### Ominaisuus 4
+### Feature 4
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * Description
+  * Requirements related to the feature?
+  * UI-view?
+  * Prototype view?
+  * Notable during testing
 
-## Käyttötapaukset
+## Use cases
 
-### Tärkeimmät käyttötapaukset kuvana
+### Illustrations of most relevant use cases
 
 ![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
 
-### Käyttötapaus 1
+### Use case 1
 
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Registration](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-### Käyttötapaus 2
+### Use case 2
 
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Changing password](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-### Käyttötapaus 3
+### Use case 3
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Example 3](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-### Käyttötapaus 4
+### Use case 4
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Example 4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-## Riskit  (Risks)
+## Risks
 
-   * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
-   * [Riskienhallinta](https://fi.wikipedia.org/wiki/Riskienhallinta)
+   * Identify risks related to the software/service...
+   * [Risk management](https://fi.wikipedia.org/wiki/Riskienhallinta)
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+| Requirement ID | Description | Type | Domain area | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|RISK001| Käyttäjämäärän äkillinen lisääntyminen, esim poikkeustilanteen aikana | - | P1 |
-|RISK002| Palvelun käytettävyys heikkenee kovan kuormituksen aikana | Toiminnnallinen |  | P5 |
-|RISK003| Heikon verkkoyhteyden vaikutus palvelun käyttöön | Toiminnnallinen | - | P3 |
+|RISK001| Sudden increase in users, e.g. during exceptional circumstances | - | P1 |
+|RISK002| Service availability suffers during heavy stress | Functional |  | P5 |
+|RISK003| Effects of weak internet connection to the service usablitity | Functional | - | P3 |
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+  * Legend: P1 = Very important, P3 = Relevant, P5 = Trivial
 
-## Yleiset vaatimukset (Functional Requirements)
+## Functional Requirements
 
-  * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
+  * This section can be used to bring out notable requirements of importance, good ones to remember!
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+| Requirement ID | Description | Type | Domain area | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | "ASAP"-tuotantotiimi | P1 |
-|YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
-|YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
+|YVA0001| Service must work in Android version 4.x and up | Technical | "ASAP"-production team | P1 |
+|YVA0002| Service must work in Windows Phone | Implementation | "ASAP"-production team | P2 |
+|YVA0003| Service must work in Windows 95, because manager has one! | Implementation | "ASAP"-production team | P5 |
 
-## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
+## Functional Requirements
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+| Requirement ID | Description | Type | Domain area | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
-|VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
+|VAT0001|  | Active | "ASAP"-production team | P1 |
+|VAT0002| User can change their password if needed | Functional | "ASAP"-production team | P5 |
+|VAT0003| Logging back in is not required after password change | Functional | "ASAP"-production team | P3 |
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+  * Legend: P1 = Very important, P3 = Relevant, P5 = Trivial
 
 
-## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
+## Non-Functional Requirements
 
-  * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
+  * [Examples of security requirements](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+| Requirement ID | Description | Type | Domain area | Responsible | Priority |  
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
-|VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
-|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
+|VAL0201| Service must temporarily scale for 1000 users | Scalability | "ASAP"-production team | P1 |
+|VAL0202| Service availability must be at least 99.1 % | Stability | "ASAP"-production team | P5 |
+|VAL0203| User data nust be secure | Security | "ASAP"-production team | P3 |
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+  * Legend: P1 = Very important, P3 = Relevant, P5 = Trivial
 
-### Käytettävyys
+### Availability
 
-  * Mitä on otettava huomioon ?
-  * Asiakkaan toiveet ?
-  * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
+  * Things to keep in mind?
+  * Client's wishes?
+  * Technological domain areas that affect availability?
 
-# Käyttöliittymä prototyyppi
-
-
-### Prototyypin esittely
-
-   * Linkit prototyyppi ympäristöön
-   * Tarvittavat tiedot prototyypin tarkasteluun
+# UI prototype
 
 
-## Palvelun/ohjelmiston arkkitehtuuri
+### Prototype introduction
 
-  * Tämä osio voidaan sisällyttää osaksi teknistä suunnittelua. 
-  * Vaatimusmäärittelyssä voi kuitenkin olla  hyvä tarvittaessa kuvata yleistä totetutusta ja siihen liittyviä ongelmakohtia
-  
+   * Links to prototype environment
+   * Required knowledge for examining the prototype
+
+
+## Service/software architechture
+
+  * This section could be included as a part of technical design. 
+  * However, requirement specifications should describe general implementation and related problems, if necessary  
 
 ![](https://camo.githubusercontent.com/5c169deb4debb278bb6219208f577843075ddab3/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6179707170797376726831316133312f636f6e747269626f6172642d6172636869746563747572652e706e673f646c3d31)
 
-   * [Esimerkki elävästä elämästä](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
+   * [Example from real life scenario](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
 
 
 
 
-### Luokkaehdokkaat (Class proposal)
+### Class proposal
 
-  * Yleensä osa tarkempaa suunnittelua
-  * Voidaan viitata linkeillä...
+  * Usually a part of more specific design
+  * Can be referred with links...
 
-  * Tunnistetut luokkaehdokkaat
+  * Known class proposals
 
 ![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
 
-### Luokkamalli (Class Diagram)
+### Class diagram
 
-  * Ainoastaan karkea kuvaus tarpeen ?
+  * Only rough description required?
 
 ![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png)
 
-### Toiminta kuvaus (Sequence Diagram)
+### Sequence Diagram
 
-  * Sekvenssikuvalla on aika kätevä esittää muutakin
+  * Sequence diagram is useful for illustrating other subjects, too
 
 ![](https://en.wikipedia.org/wiki/File:CheckEmail.svg)
 
-### Sijoittelunäkymä (Deployment diagram
+### Deployment diagram
 
-  * Vaatimusmäärittelyssä tämä saattaa olla yksi hyödyllisimpiä UML-kuvauksia ?
-  * Miten ohjelmisto/palvelu tulee karkeasti toimimaan osana vanhaa totetutusta..
-  * Miten olemassa oleva järjestelmä tulee karkeasti toimimaan
+  * One of the most useful UML-diagrams in requirement specifications?
+  * How will the software/service work as a part of older implementation...
+  * Rough description of how existing system would work
 
 ![](https://www.lucidchart.com/publicSegments/view/6f727a36-f880-4dca-b5ac-133f6f860697/image.png)
 
 
-## Riskiperustainen esi-testaussuunnitelma
+## Risk-based pre-testing plan
 
-### Tunnistetut riskit ja testikohtee
+### Known risks and test targets
 
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
-##  Julkaisusuunnitelma ja priorisointi
-
-Julkaisujärjestys ei aina ole lineaarinen. [Ks. Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)
-Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
+  * Risk -> Testing requirement
+  * Requirement -> Testing requirement
 
 
-Toiminnallisuudet ja toteuttamisjärjestys
+##  Publishing plan and prioritization
 
-  * Ominaisuus 1 - Maaliskuu 2019
-  * Ominaisuus 3 - Huhtikuu 2019
-  * Ominaisuus 5 - Toukokuu 2019
-  * Ominaisuus 2 - Syyskuu 2019
+Publishing order is not always linear. [See: Critical path](https://fi.wikipedia.org/wiki/Kriittinen_polku)
+Sometimes it may feel like: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
+
+
+Functionality and implementation order
+
+  * Feature 1 - March 2019
+  * Feature 3 - April 2019
+  * Feature 5 - May 2019
+  * Feature 2 - September 2019
   *     
 
 
-### Priorisointi 
+### Prioritization 
 
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+  * Legend: P1 = Very important, P3 = Relevant, P5 = Trivial
 
 
-## Standardit ja lähteet
+## Standards and sources
 
   * ISTQB
   * IPMA
@@ -328,9 +322,7 @@ Toiminnallisuudet ja toteuttamisjärjestys
 
 
 
-# Lähteet
-
-# Lähteitä
+# Sources
 
   * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
 

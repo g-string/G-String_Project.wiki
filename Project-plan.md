@@ -60,29 +60,33 @@ NB: The project excecuted during the study module should not have strict time co
 This section contains the definitions, terms and abbreviations used in the project plan. For example different projects may have different definitions for words "inspection" and "review" and therefore could affect misunderstanding. Sometimes it is recommended to use different terms for team inspection (internal, with the client, 
 study module). Abbreviations should be elaborated to the native language and add a brief description in Finnish. For example CASE = Computer aided software engineering, tietokoneavusteinen systeemityö.
 
-# 2. Projektiorganisaatio
+# 2. Project organization
 
-## 2.1 Organisaation esittely
+## 2.1 Organization introduction
 
-”Projektin organisaation kuuluu” <kolme> ”Jyväskylän ammattikorkeakoulun IT-instituutin opiskelijaa, projektiryhmän ohjaajat sekä toimeksiantajan edustajat. Organisaatiokaavio on esitetty liitteessä 1.”
-Projektiryhmä
+"The project organization includes <three> JAMK University of Applied Sciences' IT institute students, The project team's tutors and the deputies of the employer. Organization chart is introduced in annex 1."
 
-Tässä kappaleessa esitellään varsinaisen projektiryhmän jäsenet ja yhteystiedot liitteenä (esimerkiksi sähköposti ja puhelinnumero) sekä projektipäällikön ja sihteerin toimikaudet.
-”Projektiryhmä suorittaa johtoryhmän projektille asettamat tehtävät käytettävissä olevien resurssien puitteissa. Projektin aikana ryhmän päällikön ja sihteerin roolit kiertävät ryhmän sisällä siten, että jokainen ryhmän jäsen toimii kerran kummassakin roolissa.”
+Project team
 
-Johtoryhmä
+In this paragraf the team members of the project team are introduced and their contact information as a annex and the terms of the project manager and the secretary.
+"The project team excecutes the assignments given by the employer within the frames of the resources. During the project the roles of the manager and secretary are circulated within the group the way that every member of the team will act in each role."
 
-”Johtoryhmän muodostavat siihen valitut projektiryhmän, ohjaajien ja toimeksiantajan edustajat. Johtoryhmän kokouksiin voidaan tarvittaessa kutsua myös muita henkilöitä, esim. asiantuntijoita. Johtoryhmän kokoonpano on esitelty projektisopimuksen liitteessä <X>.” 
-Tukiryhmä
-Tukiryhmän tehtävänä on antaa projektiryhmälle sisällöllistä opastusta tehtävän suorittamiseksi. Kappaleessa tulee esitellä projektin muut sidosryhmät (asiakas, ulkopuoliset konsultit, jne.) henkilötasolla. Asiakkaan mukana olevista henkilöistä tulee mainita ainakin nimi, yhteystiedot, toimenkuva sekä rooli projektissa.
+Excecutive group
 
-## 2.2 Vastuut ja päätöksentekoprosessi
+"The excecutive group is put together by the selected deputies of project team, tutors and the employer. Other people such as experts can be invited to the excecutive group meetings if nescessary. The cast of the excecutive group is shown in the annex of the project contract <X>"
 
-Tähän kirjataan kaikkien projektiorganisaatioon kuuluvien (esim. johtoryhmä, projektipäällikkö, sihteeri, ryhmä, ohjaajat) vastuut sekä päätöksentekoprosessi (esim. projektipäällikkö valmistelee ja esittää johtoryhmän päätettäväksi…).
+Support group
 
-# 3. Projektin ajalliset tavoitteet	
+The task of the support group is to give material guiding to accomplish the assignment. In the paragraph the other stakeholders of the project are introduced (client, external consultants exc.) by person. The persons with the employer should be mentioned by name, contact information, job description and the role in the project.
 
-## 3.1 Osittaminen ja vaiheistus
+
+## 2.2 Responsibilities and decision making
+
+The responsibilities and decision making of the project organization members (for example the excecutive group, project manager, secretary, team, tutors) is booked here. (For example the project manager prepares and proposes the excecutive group to decide...).
+
+# 3. The project's temporal goals	
+
+## 3.1 Partition and phasing
 
 Projektin osittamisella tarkoitetaan projektin jakamista selkeisiin osakokonaisuuksiin ja niitä vastaaviin toteutuskokonaisuuksiin (osaprojekteihin, vaiheisiin, tehtäväkokonaisuuksiin ja tehtäviin). Tutkimus- ja kehitysprojektien etenemiselle on tyypillistä lopputuloksen muodostuminen ja tavoitteen tarkentuminen vaihe vaiheelta. Projektin osituksen tulee perustua tähän lähtökohtaan (koskee myös IT-instituutin opiskelijaprojekteja). 
 Projektin elinkaari jaetaan erityyppisiin vaiheisiin. Kussakin vaiheessa tuotetaan määrätyt tuotteet, kuten selvitys, suunnitelmat, prototyyppi, laite jne. Kunkin vaiheen loppuun sovitaan arviointi, hyväksyntä tai katselmointi ennen seuraavaan vaiheeseen etenemistä.

@@ -70,29 +70,27 @@ Toimeksiantaja on maksanut kaikki sille erillisen sopimuksen mukaan kuuluvat mak
 Projektia varten hankitut laitteet, ohjelmistot ja muut välineet saa haltuunsa se osapuoli, 
 joka on hankinnan tehnyt.
 
-# 7 MAKSUT JA MAKSUAIKATAULU
+# 7 FEES AND PAYMENT SCHEDULE
 
-Maksut ja niiden aikataulu sovitaan erikseen. 
+Payment and payment timetable will be agreed separately. 
 
-# 8 MUUTOSTEN TEKEMINEN SOPIMUKSEEN
+# 8 MAKING CHANGES ON CONTRACT
 
-Tätä Sopimusta voidaan muuttaa vain kirjallisella sopimuksella, joka on Sopimuksen 
-kaikkien osapuolten allekirjoitettava. 
+This Agreement may be amended only by written agreement, which is a contract
+all parties signed. 
 
-# 9 RAPORTOINTI
+# 9 REPORTAGE
 
-Ryhmä raportoi projektisuunnitelman mukaisesti Projektin edistymisestä Projektin 
-johtoryhmälle.
+Group reports the project progress to the managers of the project according to project plan.
 
-# 10 PROJEKTIN JOHTORYHMÄ JA SEN TEHTÄVÄT
+# 10 PROJECT MANAGEMENT TEAM AND ITS ROLE
 
-Projektin johtoryhmän kokoonpano määritellään erikseen. Johtoryhmä valvoo, hyväksyy 
-ja päättää valmisteltujen esittelyjen pohjalta Projektin sisältöön liittyvistä keskeisistä 
-valinnoista, Ryhmän käytössä olevista resursseista sekä Projektin laskutuksen 
-toimeenpanosta.
+Composition of the project management team is determined separately. The Management Group monitors, approves
+and decide on the basis of the key-prepared presentations related to the content of the project
+choices, usage of the resources available to the group, as well as project billing implementation.
 
-Johtoryhmän yksimielisellä päätöksellä voidaan projektisuunnitelmaa muuttaa, mikäli 
-muutokset eivät vaikuta varsinaiseen Sopimuksen eivätkä muiden liitteiden sisältöön. 
+By unanimous decision of the Executive Board the project plan can be changed if
+the changes do not affect the actual content of the agreement nor the other annexes. 
 
 Muutokset on dokumentoitava sellaisinaan johtoryhmän kokouksen pöytäkirjaan tai sen 
 liitteeseen, joka voi myös olla projektisuunnitelman uusi versio.

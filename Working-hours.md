@@ -51,4 +51,4 @@
 |  | 25.1.2016 | 2,25 h | Translation of wiki documents. |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
-| Together | =  | 4,25/90 h | Estimated total working hours: 90 |
+| Together | =  | 6,5/90 h | Estimated total working hours: 90 |

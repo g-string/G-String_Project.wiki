@@ -4,7 +4,7 @@
 |:----:|:----:|:----:|:----:|
 | Atro | 18.1.2016 |3h  |Setting up infrastructure  |
 | Atro | 21.1.2016 | 2h | Studied Gantt chart |
-|  | x.x.2016 |  |  |
+| Atro | 25.1.2016 | 3h | Project management |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 | Together | =  | -/90 h | Estimated total working hours: 90 |
@@ -14,7 +14,7 @@
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
 | Matias | 18.1.2016 | 3h | Setting up infrastructure |
-|  | x.x.2016 |  |  |
+| Matias | 25.1.2016 | 3h | Tool chain testing |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
@@ -26,7 +26,7 @@
 |:----:|:----:|:----:|:----:|
 | Riko | 18.1.2016 | 3h | Studying UI graphing |
 | Riko | 21.1.2016 | 2h | Translation of wiki documents |
-| Riko | x.x.2016 | 4h | Translation of wiki documents/Studying UI graphing |
+| Riko | x.x.2016 | 3h | Translation of wiki documents/Studying UI graphing |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 | Together | =  | -/90 h | Estimated total working hours: 90 |
@@ -37,7 +37,7 @@
 |:----:|:----:|:----:|:----:|
 | Tatu | 18.1.2016 | 3h | Wiki pages and translation |
 | Tatu | 21.1.2016 | 2h | Translation of project plan |
-|  | x.x.2016 |  |  |
+| Tatu | 25.1.2016 | 2h | Translation of project plan |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 | Together | =  | -/90 h | Estimated total working hours: 90 |
@@ -46,9 +46,9 @@
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
-|  | 18.1.2016 | 1,5 h | Translation of wiki documents. |
-|  | 21.1.2016 | 2,75 h | Translation of wiki documents. |
-|  | 25.1.2016 | 2,25 h | Translation of wiki documents. |
-|  | 25.1.2016 | 0,5 h | Studying documents about Gant and MySQL. |
+| Valtteri | 18.1.2016 | 1,5 h | Translation of wiki documents. |
+| Valtteri | 21.1.2016 | 2,75 h | Translation of wiki documents. |
+| Valtteri | 25.1.2016 | 3 h | Translation of wiki documents. Studying documents about Gant and MySQL. |
+|  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 | Together | =  | 7/90 h | Estimated total working hours: 90 |

@@ -41,10 +41,10 @@ Contents?
   * Who is the client, contact information?
   * If information in project plan, link them here!
 
-### Toimittaja
+### Publisher
 
-  * Kuka on toimittaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  * Who is the publisher, contact information?
+  * If information in project plan, link them here!
 
 ### Schedule
 

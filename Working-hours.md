@@ -46,9 +46,9 @@
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
-|  | 18.1.2016 | 1,5h | Translation of wiki documents. |
-|  | 21.1.2016 | 2,75h | Translation of wiki documents. |
-|  | x.x.2016 |  |  |
+|  | 18.1.2016 | 1,5 h | Translation of wiki documents. |
+|  | 21.1.2016 | 2,75 h | Translation of wiki documents. |
+|  | 25.1.2016 | 2,25 h | Translation of wiki documents. |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 | Together | =  | 4,25/90 h | Estimated total working hours: 90 |

@@ -31,9 +31,9 @@ handing out, commissioning, mainteance, recording the material used in the proje
 ## 1.1 Background and basis
 
 <Where and what is to be developed?>
-”The basis of the project is Yritys Oy's need to develop” < the target>… ”The project is to be excecuted by the technology institute arranged course in the frames of study module <ZZPP0100 Working life expert> in the University of applied sciences in Jyväskylä”
+”The basis of the project is Yritys Oy's need to develop” < the target>… ”The project is to be executed by the technology institute arranged course in the frames of study module <ZZPP0100 Working life expert> in the University of applied sciences in Jyväskylä”
 
-Ususally the target is wider concept than the assignment specified for the project. Ususally the target describes clearly using graphs or other presentations what kind of big picture structure or activity is to be modified or improved in the project. The client's current procedures and the system is to be described here.
+Usually the target is wider concept than the assignment specified for the project. Usually the target describes clearly using graphs or other presentations what kind of big picture structure or activity is to be modified or improved in the project. The client's current procedures and the system is to be described here.
 
 ## 1.2 Goals and assignments
 
@@ -47,7 +47,7 @@ The crucial content is to be defined in the project. The assignment of the proje
 ## 1.3 Limiting and interfaces
 
 The project assignment is made clear by cropping pieces left out from the target system or project. The significantly limiting external issues which affect the project should be described. The assignments which are not to be done during the project but are likely to be added at some point are clarified. This kind of assignments could be for example building the environment and education. Other limitings could be for example the language used in the user interface.
-NB: The project excecuted during the study module should not have strict time connections to other projects assigned by the emloyer.
+NB: The project executed during the study module should not have strict time connections to other projects assigned by the employer.
 
 
 ## 1.4 Rights
@@ -68,12 +68,12 @@ study module). Abbreviations should be elaborated to the native language and add
 
 Project team
 
-In this paragraf the team members of the project team are introduced and their contact information as a annex and the terms of the project manager and the secretary.
-"The project team excecutes the assignments given by the employer within the frames of the resources. During the project the roles of the manager and secretary are circulated within the group the way that every member of the team will act in each role."
+In this paragraph the team members of the project team are introduced and their contact information as a annex and the terms of the project manager and the secretary.
+"The project team executes the assignments given by the employer within the frames of the resources. During the project the roles of the manager and secretary are circulated within the group the way that every member of the team will act in each role."
 
-Excecutive group
+Executive group
 
-"The excecutive group is put together by the selected deputies of project team, tutors and the employer. Other people such as experts can be invited to the excecutive group meetings if nescessary. The cast of the excecutive group is shown in the annex of the project contract <X>"
+"The executive group is put together by the selected deputies of project team, tutors and the employer. Other people such as experts can be invited to the executive group meetings if necessary. The cast of the executive group is shown in the annex of the project contract <X>"
 
 Support group
 
@@ -82,18 +82,19 @@ The task of the support group is to give material guiding to accomplish the assi
 
 ## 2.2 Responsibilities and decision making
 
-The responsibilities and decision making of the project organization members (for example the excecutive group, project manager, secretary, team, tutors) is booked here. (For example the project manager prepares and proposes the excecutive group to decide...).
+The responsibilities and decision making of the project organization members (for example the executive group, project manager, secretary, team, tutors) is booked here. (For example the project manager prepares and proposes the executive group to decide...).
 
 # 3. The project's temporal goals	
 
 ## 3.1 Partition and phasing
 
-Projektin osittamisella tarkoitetaan projektin jakamista selkeisiin osakokonaisuuksiin ja niitä vastaaviin toteutuskokonaisuuksiin (osaprojekteihin, vaiheisiin, tehtäväkokonaisuuksiin ja tehtäviin). Tutkimus- ja kehitysprojektien etenemiselle on tyypillistä lopputuloksen muodostuminen ja tavoitteen tarkentuminen vaihe vaiheelta. Projektin osituksen tulee perustua tähän lähtökohtaan (koskee myös IT-instituutin opiskelijaprojekteja). 
-Projektin elinkaari jaetaan erityyppisiin vaiheisiin. Kussakin vaiheessa tuotetaan määrätyt tuotteet, kuten selvitys, suunnitelmat, prototyyppi, laite jne. Kunkin vaiheen loppuun sovitaan arviointi, hyväksyntä tai katselmointi ennen seuraavaan vaiheeseen etenemistä.
+The partition of the project means dividing the project into clear part entirities and similar excecutive wholenesses (part projects, phases, assignment wholenesses and assignments). It is typical for the progress of research- and improvement projects to consist an end result and the goal to become more precise phase by phase. The phasing of the project must be based on this basis. (also IT student projects).
 
-The partition of the project means dividing the project into clear part entirities and similar excecutive wholenesses (part projects, phases, assignment wholenesses and assignments). It is typical for the progress of research- and improvement projects to consist an end result and the goal to become more precise phase by phase.
+The life cycle of the project is divided in different kinds of phases. In every phase the required products such as reports, plans, prototypes, devices exc. are produced. In the ending of each phase an evaluation is set up, approval or review before moving to the next phase.
 
 Projekti jaetaan vaiheisiin, joiden päättyessä johtoryhmälle raportoidaan vaiheen tulokset ja käytetyt resurssit. Tietojärjestelmäprojekti jakautuu tyypillisesti seitsemään vaiheeseen: perustaminen, esitutkimus, analyysi, suunnittelu, toteutus, testaus ja lopettaminen. Joskus esitutkimus on oma projektinsa, joskus analyysi sisällytetään suunnitteluun jne. Usein edetään inkrementaalisesti eli ensin suunnitellaan ja toteutetaan yksi asia kokonaisuudessaan ennen kuin edetään seuraavaan asiakokonaisuuteen. Ei ole yhtä ainutta ”oikeaa” vaihejakoa, mutta jos toimeksiantajalla on oma menetelmänsä (esim. OMT++) ja siihen liittyvät mallipohjat, niin opiskelijaprojekteissa käytetään ensisijaisesti niitä.
+
+The project is divided into phases. The executive group is reported the results and used resources in the end of every phase. Systems project is ususally divided into seven phases: the founding, pre-research, analysis, planning, excecution, testing, ending. Sometimes the pre-research is a separate project, sometimes the analysis is included into planning exc. Usually the proceeding is incremental, meaning that firstly one task is planned and implemented as a whole before moving to the next integrity. There is no one and only way to phase the project but if the employer has his/her own procedures (for ex. OMT++) and templates related to that, the student project is primarily executed with those.
 
 < Mitä vaiheita projekti sisältää? (Lyhyt kuvaus kustakin) => Mitä tuloksia kustakin vaiheesta syntyy? >
 ”Kaikista vaiheista tullaan laatimaan etukäteen vaihesuunnitelmat, joiden avulla tulevaan vaiheeseen pyritään valmistautumaan mahdollisimman hyvin. Kunkin vaiheen päätyttyä laaditaan vaiheraportti, jossa käydään läpi suunnitelmien toteutuminen ja vaiheen eteneminen.”

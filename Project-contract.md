@@ -26,28 +26,25 @@ needed to carry out the relevant project task and which are not included in the 
 to give the group its needed materials as well as providing for substantive guidance and training in order to achieve project objectives. The company also has a duty to pay the contributions allocated to it under a separate agreement.
 
 IT has a responsibility to provide a workspace for the project, the existing computer equipment, 
-software as well as other equipment and supplies reserved for the project. ### IT tarjoaa myös 
-### ## Ryhmälle projektiprosessin läpivientiä tukevaa ohjausta ja koulutusta Projektin aikana. 
+software as well as other equipment and supplies reserved for the project. ### IT tarjoaa myös ryhmälle projektiprosessin läpivientiä tukevaa ohjausta ja koulutusta Projektin aikana. 
 
-Jos Projekti kuuluu IT:n opetusohjelmaan ja sillä on IT:n näkökulmasta opetukselliset 
-tavoitteet, niin IT ei vastaa Projektin sisällöllisistä tavoitteista eikä niiden saavuttamisesta.
+If the project is part of IT's curriculum and it is IT's perspective, teaching
+goals, IT does not correspond to the substantive objectives of the project and how to reach them.
 
-Ryhmän tehtävänä on toteuttaa Projekti projektisuunnitelman ja siihen myöhemmin 
+### Ryhmän tehtävänä on toteuttaa Projekti projektisuunnitelman ja siihen myöhemmin 
 johtoryhmässä tehtyjen tarkennusten ja sovittujen mahdollisten muutosten mukaisesti. 
 
-Lisäksi kunkin ryhmän jäsenen velvollisuus on osallistua IT:n järjestämään Projektia 
-tukevaan koulutukseen.
+In addition, each member of the group is obliged to participate in IT organizing project
+supporting education and training.
 
-#4 SOPIMUKSEN OSAPUOLTEN OIKEUDET
+#4 RIGHTS OF THE PARTIES OF THE AGREEMENT
 
-##4.1 Toimeksiantaja
+##4.1 Principal
 
-Toimeksiantaja saa kaikki oikeudet sisältäen muuntelu- ja edelleenluovutusoikeudet 
-Projektin projektisuunnitelmassa määriteltyihin tuloksiin mukaan lukien omistusoikeuden 
-Ryhmän Toimeksiantajalle Projektin tuloksina luovuttamiin raportteihin, muihin 
-dokumentteihin ja aineistoihin, ellei erikseen toisin sovita.
+The client shall have all the rights, including the rights of modification and further transfer the rights
+as defined in the project plan including all ownership rights to reports, other documents and materials that group has handed over to client as a result of the project, unless otherwise agreed.
 
-IT on oikeus käyttää projektin tuotoksia rajoitetusti opetustarkoituksiin. Yrityksellä on 
+IT:llä on oikeus käyttää projektin tuotoksia rajoitetusti opetustarkoituksiin. Yrityksellä on 
 kuitenkin halutessaan oikeus ennen sopimuksen päättymistä tarkastaa ja rajata IT:lle 
 jäävä materiaali. IT:llä on oikeus käyttää Projektia referenssinään.
 

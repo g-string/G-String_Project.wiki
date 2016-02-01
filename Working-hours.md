@@ -41,7 +41,7 @@
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
-| Tatu | 18.1.2016 | 3h | Wiki pages and translation |
+| Tatu | 18.1.2016 | 3h | Setting up wiki pages and translation |
 | Tatu | 21.1.2016 | 2h | Translation of project plan |
 | Tatu | 25.1.2016 | 2h | Translation of project plan |
 | Tatu | 1.2.2016 | 2,5h | Translation of project plan |

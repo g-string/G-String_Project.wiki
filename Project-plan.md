@@ -92,24 +92,26 @@ The partition of the project means dividing the project into clear part entiriti
 
 The life cycle of the project is divided in different kinds of phases. In every phase the required products such as reports, plans, prototypes, devices exc. are produced. In the ending of each phase an evaluation is set up, approval or review before moving to the next phase.
 
-Projekti jaetaan vaiheisiin, joiden päättyessä johtoryhmälle raportoidaan vaiheen tulokset ja käytetyt resurssit. Tietojärjestelmäprojekti jakautuu tyypillisesti seitsemään vaiheeseen: perustaminen, esitutkimus, analyysi, suunnittelu, toteutus, testaus ja lopettaminen. Joskus esitutkimus on oma projektinsa, joskus analyysi sisällytetään suunnitteluun jne. Usein edetään inkrementaalisesti eli ensin suunnitellaan ja toteutetaan yksi asia kokonaisuudessaan ennen kuin edetään seuraavaan asiakokonaisuuteen. Ei ole yhtä ainutta ”oikeaa” vaihejakoa, mutta jos toimeksiantajalla on oma menetelmänsä (esim. OMT++) ja siihen liittyvät mallipohjat, niin opiskelijaprojekteissa käytetään ensisijaisesti niitä.
+The project is divided into phases. The executive group is reported the results and used resources in the end of every phase. Systems project is usually divided into seven phases: the founding, pre-research, analysis, planning, execution, testing, ending. Sometimes the pre-research is a separate project, sometimes the analysis is included into planning etc. Usually the proceeding is incremental, meaning that firstly one task is planned and implemented as a whole before moving to the next integrity. There is no one and only way to phase the project but if the employer has his/her own procedures (for ex. OMT++) and templates related to that, the student project is primarily executed with them.
 
-The project is divided into phases. The executive group is reported the results and used resources in the end of every phase. Systems project is ususally divided into seven phases: the founding, pre-research, analysis, planning, excecution, testing, ending. Sometimes the pre-research is a separate project, sometimes the analysis is included into planning exc. Usually the proceeding is incremental, meaning that firstly one task is planned and implemented as a whole before moving to the next integrity. There is no one and only way to phase the project but if the employer has his/her own procedures (for ex. OMT++) and templates related to that, the student project is primarily executed with those.
 
-< Mitä vaiheita projekti sisältää? (Lyhyt kuvaus kustakin) => Mitä tuloksia kustakin vaiheesta syntyy? >
-”Kaikista vaiheista tullaan laatimaan etukäteen vaihesuunnitelmat, joiden avulla tulevaan vaiheeseen pyritään valmistautumaan mahdollisimman hyvin. Kunkin vaiheen päätyttyä laaditaan vaiheraportti, jossa käydään läpi suunnitelmien toteutuminen ja vaiheen eteneminen.”
+< Which phases are included in the project? (Short description from each) => Which are the results of each phase > "The phase plans will be made out of each phase beforehand which are used for thorough preparation. In the end of each phase a period report is made which includes the fulfillment of plans and continuing of the phase."
 
-Seuraavassa käydään jokainen vaihe, niiden vaatimat aikaresurssit ja tulokset läpi lyhyesti. Vaiheet ja niiden tehtävät kuvataan tarkemmin vaihesuunnitelmissa. Parhaillaan meneillään olevasta vaiheesta tulee olla tiedossa tarkasti kuka tekee ja kuinka paljon työtä tämän vaiheen tehtävien suorittamiseksi. Myöhempien vaiheiden työmääräarviot voidaan esittää alkuvaiheessa karkealla tasolla, jota sitten projektin edetessä tarkennetaan yksityiskohtaiselle tasolle. Tämä tapahtuu jokaisen vaiheen lopussa, jolloin suunnitellaan tarkemmin seuraava vaihe.
-Huom.: Seuraavassa on esitetty käynnistys- ja lopetusvaiheet. Kaikista projektin vaiheista, niiden kestoista ja työmääristä laaditaan myös nk. Gantt-kaavio (liitteenä), jossa näkyy myös vaiheiden väliset riippuvuudet ja tärkeimmät etapit (esim. johtoryhmän kokouspäivämäärät).
 
-Käynnistys p.k.vvvv – p.k.vvvv (X h)
+The following includes briefly each phase with the required time resources and results. Phases and their assignments are described more accurately in the phase plans. It should be very accurately known who is doing and how much work to finish the current phase's assignment. The latter phases' estimated working hours can be displayed very roughly in the beginning of the project which details are updated during the continuing of the project. This occurs in the end of each phase when the next phase is planned more specifically.
+Alert.: The following shows the launch and end phases. Every phase, their duration and working hours are turned into a Gantt graph in which the dependencies and the most important points are shown. (For example the dates of executive board meetings)
 
-Projektin käynnistämiseen kuuluu olennaisesti projektisuunnittelu ja suunnitteludokumenttien laatiminen sekä yhteydenpitokäytänteiden luominen toimeksiantajayrityksen kanssa. Vaiheen aikana tehdään esim. ryhmän webbisivut, tutustutaan tarkemmin toimeksiantoon, aloitetaan kohdealueeseen perehtyminen ja laaditaan projektisuunnitelma yhteistyössä toimeksiantajan edustajien kanssa. Vaiheen aikana muodostetaan johtoryhmä, pidetään 1. johtoryhmän kokous sekä allekirjoitetaan projektisopimus.
 
-”Vaiheen tuloksia ovat ryhmän imagon (nimi, logo ym.) luominen, webbisivut tms. sekä projektisopimus liitteineen.”
-<Tähän oman projektinne vaiheet ja tehtävät>
 
-Lopetus p.k.vvvv – p.k.vvvv (X h)
+The Launch d.m.yyyy – d.m.yyyy (X h)
+
+Project planning, the making of planning documents and communication policies with the employer are essentially included in the launching of the project. During the phase the team's web pages are made, the assignment is acquainted with, the target domain is got familiar with and the project plan is made collaborated with the representatives of the employer. During the phase the executive board is put together, the first meeting is held and the project plan is signed.
+
+"The results of the phase are creating the image of the team (name, logo etc), web pages and the project contract with annexes." <ADD HERE YOUR PROJECT'S PHASES AND ASSGNMENTS>
+
+
+
+The Finish d.m.yyyy – d.m.yyyy (X h)
 
 ”Lopettamisvaihe sisältää projektin päättämiseen liittyvät toimenpiteet. Vaiheen aikana projektiryhmä laatii projektin loppuraportin ja esityksen johtoryhmälle. Vaiheen aikana luovutetaan projektin tulos toimeksiantajalle, pidetään viimeinen johtoryhmän kokous viikolla X sekä puretaan projektin organisaatio.”
 Lopettamisvaiheen tuloksena on projektin loppuraportti.”

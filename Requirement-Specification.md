@@ -16,11 +16,11 @@ Private/Public
 ### Rights
 
 This document is owned by G-string group. Consisting of members:
-Atro Lähdemäki
-Matias Kivikoura
-Tatu "Reisca" Reijonmaa
-Valtteri Mäntylä-Blå
-Riko Tapper
+* Atro Lähdemäki
+* Matias Kivikoura
+* Tatu "Reisca" Reijonmaa
+* Valtteri Mäntylä-Blå
+* Riko Tapper
 
 ## Contents
 

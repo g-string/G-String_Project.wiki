@@ -113,22 +113,30 @@ Project planning, the making of planning documents and communication policies wi
 
 The Finish d.m.yyyy – d.m.yyyy (X h)
 
-”Lopettamisvaihe sisältää projektin päättämiseen liittyvät toimenpiteet. Vaiheen aikana projektiryhmä laatii projektin loppuraportin ja esityksen johtoryhmälle. Vaiheen aikana luovutetaan projektin tulos toimeksiantajalle, pidetään viimeinen johtoryhmän kokous viikolla X sekä puretaan projektin organisaatio.”
-Lopettamisvaiheen tuloksena on projektin loppuraportti.”
+"The finishing phase includes the procedures of finishing the project. During the phase the project team makes the project's end report and a representation for the executive board. During the phase the outcome of the project is handed out to the employer, the last executive board meeting is held in the week X and the project organization is brought down. The outcome of the finishing phase is the project's ending report."
 
-# 4. Laadunvarmistus
 
-Projektissa sovellettavat työmenetelmät, välineet, ohjeet ja standardit
-Tässä kappaleessa luetellaan kaikki käytettävät menetelmät, työkalut ja standardit versionumeroineen. Usein toimeksiantajalla on jokin menetelmä, jota projektiryhmän olisi syytä noudattaa. Toimeksiantaja voi määrittää myös noudatettavat dokumenttien ulkoasustandardit. Muussa tapauksessa projektiryhmä räätälöi IT-instituutin tarjoamista mallipohjista itselleen soveltuvan ja toimeksiantajan hyväksymän mallin.
-Opintojakso asettaa siis tietyt vaatimukset projektin seurantatyökaluille ja raportoinnille, jotka tulee ottaa huomioon. Opintojaksolla ei kuitenkaan pakoteta tiettyä tapaa käyttää työkaluja, joten niiden käytöstä on syytä tehdä suunnitelma tähän kohtaan.
-Projektin tiedon- ja versionhallinnan perusteet tulee selvittää, jotta kaikki projektin sidosryhmät tietävät dokumenttien uusimpien versioiden sijainnin. Projektisuunnitelmasta ja kaikista muistakin projektin keskeisistä dokumenteista tulee useita versioita, joihin pitää lisätä versiohistoria, jotta projektin kehityksen seuraaminen jälkikäteen on mahdollista. Mikäli jokin yksittäinen laite tai ohjelmisto nousee projektin toteutuksen kannalta kriittiseen asemaan, on tälle hyvä nimetä vastuuhenkilö, joka tuntee ko. laitteen tai ohjelmiston ryhmästä parhaiten. Ohessa on lista asioista, jotka kannattaa suunnitella ja dokumentoida: 
 
-## 4.1 Väli- ja lopputulosten hyväksymismenettely
+# 4. The quality check
 
-Tähän kirjataan se hyväksymismenettely, mikä projektissa on sovittu.
-## 4.2 Muutosten hallinta
+The procedures, equipment, softwares and standards
+
+The following chapter lists every methods, tools and standards with their version numbers. Commonly the employer has some kind of procedure that the project team should follow. The employer can define the standards of the reclaimed document layout. In other cases the project team uses templates provided by IT-institute and approved by the employer.
+
+In other words the study module sets some requirements for the project's tracking tools and reporting that should be considered. However during the study module the way of using the tools are not forced so it is recommended to make a plan of usage here.
+
+The foundation of the project's information and version control are to be found out so every stakeholder knows the location of document's each version. A version history is to be added to the project plan and every other important document because the following of the project's improvement must be possible afterwards. If some single gadgets or software plays a critical role in the execution of the project a person in charge who is familiar with the gadget or software the best should be named. Here is a list of tasks that are ought to be planned and documented:
+
+
+## 4.1 The approval procedure for mid- and end results
+
+Type here the approval procedure that is agreed in the project.
+
+## 4.2 Change control
 
 Kuvataan muutosten hallintaproseduuri projektinkäytäntöihin tai projektin tuloksiin liittyvien muutosten osalta. 
+
+The change procedure 
 
 ## 4.3 Dokumentointi
 

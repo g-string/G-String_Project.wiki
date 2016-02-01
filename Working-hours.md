@@ -5,9 +5,12 @@
 | Atro | 18.1.2016 |3h  |Setting up infrastructure  |
 | Atro | 21.1.2016 | 2h | Studied Gantt chart |
 | Atro | 25.1.2016 | 3h | Project management |
+| Atro | 28.1.2016 | 1,5h | Meeting with the employer |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
-| Together | =  | -/90 h | Estimated total working hours: 90 |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
+|  || Together | =  | -/90 h | Estimated total working hours: 90 |
 
 ## Matias
 
@@ -15,6 +18,7 @@
 |:----:|:----:|:----:|:----:|
 | Matias | 18.1.2016 | 3h | Setting up infrastructure |
 | Matias | 25.1.2016 | 3h | Tool chain testing |
+|  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
@@ -26,7 +30,9 @@
 |:----:|:----:|:----:|:----:|
 | Riko | 18.1.2016 | 3h | Studying UI graphing |
 | Riko | 21.1.2016 | 2h | Translation of wiki documents |
-| Riko | x.x.2016 | 3h | Translation of wiki documents/Studying UI graphing |
+| Riko | 25.1.2016 | 3h | Translation of wiki documents/Studying UI graphing |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 | Together | =  | -/90 h | Estimated total working hours: 90 |
@@ -40,6 +46,8 @@
 | Tatu | 25.1.2016 | 2h | Translation of project plan |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
 | Together | =  | -/90 h | Estimated total working hours: 90 |
 
 ## Valtteri
@@ -49,6 +57,9 @@
 | Valtteri | 18.1.2016 | 1,5 h | Translation of wiki documents. |
 | Valtteri | 21.1.2016 | 2,75 h | Translation of wiki documents. |
 | Valtteri | 25.1.2016 | 3 h | Translation of wiki documents. Studying documents about Gant and MySQL. |
+| Valtteri | 28.1.2016 | 1,5h | Meeting with the emloyer |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 | Together | =  | 7/90 h | Estimated total working hours: 90 |

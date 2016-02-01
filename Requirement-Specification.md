@@ -7,7 +7,7 @@ sincerely: NarsuMan
 
 ## XXXXXX-service/software requirement speficifation
 
-Document version number X.Y
+Document version number 0.1
 
 ### Material classification
 
@@ -15,9 +15,12 @@ Private/Public
 
 ### Rights
 
-Who owns the document?
-
-
+This document is owned by G-string group. Consisting of members:
+Atro Lähdemäki
+Matias Kivikoura
+Tatu "Reisca" Reijonmaa
+Valtteri Mäntylä-Blå
+Riko Tapper
 
 ## Contents
 
@@ -66,16 +69,7 @@ https://en.wikipedia.org/wiki/Stakeholder_analysis
 
 Who is interested in the product or who may affect the development of the product?
 
-  * Mungo consulting Oy, Palvelun tarjoaja
-  * RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
-  * RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
-  * TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
-  * SuurAsiakasA, NordMan Oy, yritysasiakas
-  * SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
-  * AsiakasRyhmäX, eläkeläiset
-  * AsiakasRyhmäZ, maastamuuttajat
-  * Bad Man, kiusantekijä
-  * Snake Consulting Oy, kilpailija
+  * Jyväskylän Ammattikorkeakoulu Health Department and IT Department
  
 ## Stakeholder map
 
@@ -112,17 +106,14 @@ What kinds of domain areas could software/service be divided into.
 
 Do different product versions exist for separate environments, what?
 
-  * Desktop version?
-  * Mobile version?
-  * Field version 
+  * Web version
 
 software domain areas/sectors?
 
-  * Control panel?
-  * Database services?
-  * User interfaces?
-  * Authentication?
-  * Billing?
+  * Control panel
+  * Database services
+  * User interfaces
+  * Authentication
 
 ## Features
 

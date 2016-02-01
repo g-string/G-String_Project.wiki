@@ -1,4 +1,4 @@
-## Atro
+## Atro (The manager, junior coder)
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
@@ -12,7 +12,7 @@
 |  | x.x.2016 |  |  |
 |  || Together | =  | -/90 h | Estimated total working hours: 90 |
 
-## Matias
+## Matias (The senior coder)
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
@@ -24,7 +24,7 @@
 |  | x.x.2016 |  |  |
 | Together | =  | -/90 h | Estimated total working hours: 90 |
 
-## Riko
+## Riko (User interface)
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
@@ -37,7 +37,7 @@
 |  | x.x.2016 |  |  |
 | Together | =  | -/90 h | Estimated total working hours: 90 |
 
-## Tatu
+## Tatu (Secretary and database)
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
@@ -50,7 +50,7 @@
 |  | x.x.2016 |  |  |
 | Together | =  | -/90 h | Estimated total working hours: 90 |
 
-## Valtteri
+## Valtteri (User interface)
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|

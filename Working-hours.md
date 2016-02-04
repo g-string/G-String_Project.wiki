@@ -45,7 +45,7 @@
 | Tatu | 21.1.2016 | 2h | Translation of project plan |
 | Tatu | 25.1.2016 | 2h | Translation of project plan |
 | Tatu | 1.2.2016 | 2,5h | Translation of project plan |
-| Tatu | 4.2.2016 | 1,5h | Translation of project plan |
+| Tatu | 4.2.2016 | 2h | Translation of project plan |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 | Together | =  | -/100h | Estimated total working hours: 90 |

@@ -10,7 +10,7 @@
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
-|  || Together | =  | -/90 h | Estimated total working hours: 90 |
+|  || Together | =  | -/100h | Estimated total working hours: 90 |
 
 ## Matias (The senior coder)
 
@@ -22,7 +22,7 @@
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
-| Together | =  | -/90 h | Estimated total working hours: 90 |
+| Together | =  | -/100h | Estimated total working hours: 90 |
 
 ## Riko (User interface)
 
@@ -35,7 +35,7 @@
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
-| Together | =  | -/90 h | Estimated total working hours: 90 |
+| Together | =  | -/100h | Estimated total working hours: 90 |
 
 ## Tatu (Secretary and database)
 
@@ -45,10 +45,10 @@
 | Tatu | 21.1.2016 | 2h | Translation of project plan |
 | Tatu | 25.1.2016 | 2h | Translation of project plan |
 | Tatu | 1.2.2016 | 2,5h | Translation of project plan |
+| Tatu | 4.2.2016 | 1,5h | Translation of project plan |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
-|  | x.x.2016 |  |  |
-| Together | =  | -/90 h | Estimated total working hours: 90 |
+| Together | =  | -/100h | Estimated total working hours: 90 |
 
 ## Valtteri (User interface)
 
@@ -62,4 +62,4 @@
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
-| Together | =  | 7/90 h | Estimated total working hours: 90 |
+| Together | =  | 7/100h | Estimated total working hours: 90 |

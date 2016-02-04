@@ -1,6 +1,6 @@
 Welcome to the G-String_Project wiki!
 
-![](https://dl.dropboxusercontent.com/u/14115930/focus-productline.png)
+![](http://onlineguitarbooks.com/wp-content/uploads/2013/09/G-Note-Qtr-Pic.png)
 
 | Header | Person in charge | Misc | Alert | 
 |:----:|:----:|:-----:|:-----:|:-----:|

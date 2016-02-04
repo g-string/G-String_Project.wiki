@@ -128,34 +128,36 @@ In other words the study module sets some requirements for the project's trackin
 The foundation of the project's information and version control are to be found out so every stakeholder knows the location of document's each version. A version history is to be added to the project plan and every other important document because the following of the project's improvement must be possible afterwards. If some single gadgets or software plays a critical role in the execution of the project a person in charge who is familiar with the gadget or software the best should be named. Here is a list of tasks that are ought to be planned and documented:
 
 
-## 4.1 The approval procedure for mid- and end results
+## 4.1 The approval procedure for mid- and final results
 
 Type here the approval procedure that is agreed in the project.
 
 ## 4.2 Change control
 
-Kuvataan muutosten hallintaproseduuri projektinkäytäntöihin tai projektin tuloksiin liittyvien muutosten osalta. 
+Change control procedure is described.
 
-The change procedure 
+## 4.3 Documentation
 
-## 4.3 Dokumentointi
+Documentation archives' location is written, how are they shared and who is responsible for each document.
 
-Kirjataan minne dokumentit tallennetaan/arkistoidaan, miten ne jaetaan ja kuka on vastuussa eri dokumenteista.
+## 4.4 Risk control
 
-## 4.4 Riskien hallinta
+The risks are listed. Their severeness and probability are estimated and the procedures related to plausible prevention are thought. If the risk is happening it would be good if there was a plan to handle it.
 
-Listataan riskit, arvioidaan niiden vakavuus ja todennäköisyys ja koetetaan miettiä toimenpiteet kuinka vakavimmat/todennäköisimmät riskit voitaisiin ehkäistä jo ennalta. Lisäksi olisi hyvä olla suunnitelma kuinka toimitaan, jos riski toteutuu.
-
-Liitä seuraava osio tähän mukaan: [Riskienhallinta taulukko](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/riskihallintasuunnitelman-pohja.md)
+ADD THE FOLLOWING SECTION HERE[Riskienhallinta taulukko](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/riskihallintasuunnitelman-pohja.md)
 
 
-## 4.5 Katselmointikäytäntö
+## 4.5 Review in practice
 
 Luetellaan ja alustavasti aikataulutetaan projektin tuloskatselmukset laaditun toteutussuunnitelman pohjalta. Esitetään luettelomaisesti, mitä katselmuksia pidetään, alustava ajankohta, käsiteltävät asiat, osallistujat sekä käytännöt katselmointimateriaalin toimittamisesta (mitä, milloin, miten).
 
-## 4.6 Projektisuunnitelmaa täydentävät suunnitelmat
+Reviews are listed and scheduled based on the execution plan. Reviews are shown as a roster, which reviews are held, initial date, matters to handle, participants and the procedures of delivering review material. (what, when, how)
 
-Tässä kohdassa mainitaan, mitä täydentäviä suunnitelmia on käytettävissä tai aiotaan projektin kuluessa laatia (esim. viestintä-, riskienhallinta-, testaus- ja käyttöönottosuunnitelma).
+## 4.6 The complementary plans for the project plan
+
+This section states which complementary plans are available or used during the project. (communication- risk- testing- other plans)
+
+
 
 ##4.7 Suunnitelmien tarkistus- ja päivitysajankohdat 
 

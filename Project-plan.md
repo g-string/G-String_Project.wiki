@@ -149,8 +149,6 @@ ADD THE FOLLOWING SECTION HERE[Riskienhallinta taulukko](https://github.com/JAMK
 
 ## 4.5 Review in practice
 
-Luetellaan ja alustavasti aikataulutetaan projektin tuloskatselmukset laaditun toteutussuunnitelman pohjalta. Esitetään luettelomaisesti, mitä katselmuksia pidetään, alustava ajankohta, käsiteltävät asiat, osallistujat sekä käytännöt katselmointimateriaalin toimittamisesta (mitä, milloin, miten).
-
 Reviews are listed and scheduled based on the execution plan. Reviews are shown as a roster, which reviews are held, initial date, matters to handle, participants and the procedures of delivering review material. (what, when, how)
 
 ## 4.6 The complementary plans for the project plan
@@ -159,39 +157,47 @@ This section states which complementary plans are available or used during the p
 
 
 
-##4.7 Suunnitelmien tarkistus- ja päivitysajankohdat 
+##4.7 Plan check and updating 
 
-Projektisuunnitelman avulla reagoidaan poikkeamiin ja ympäristömuutoksiin, joten sitä päivitetään projektin aikana. Tähän kohtaan kirjataan ne ajankohdat, jolloin suunnitelman ajantasaisuus ainakin on tarkistettava.
+The project plan is used to react to turn of events and changes in the environment so it is to be updated during the project. This part is used to write the dates when the timeliness should be checked.
 
-## 4.8 Projektin keskeyttämiskriteerit
 
-Oikeaoppiseen projektisuunnitelmaan kuuluu myös projektin keskeyttämiskriteerit. Näitä ei kuitenkaan opiskelijaprojekteissa käytetä, koska projekteissa käytetään tietty tuntimäärä tuloksen tekoon ja tulos luovutetaan sellaisena, kun se opintojakson päättyessä on. Projektiryhmä tekee kuitenkin jatkokehityssuunnitelman, josta mahdollinen uusi projekti jatkaa.
+## 4.8 Project's interruption criteria
 
-# 5. Tiedonvälitys ja projektin etenemisen seuranta (viestintäsuunnitelma)
+An orthodox project plan includes project's interruption criteria. However these are not used in the student project because a certain amount of working hours is used to make the outcome and the result is handed out the state it is in the end of the study module. However the project team makes a follow-up developing plan from which a new project will possibly take a lead.
 
-Listaa projektissa sovitut työtilat ja viestintävälineet, palaverikäytäntö ja yhteydenpito, raportointi ja tiedotus.
-# 6. Projektin päättyminen
+# 5. Communication and following the continuing of the project (Communication plan)
 
-## 6.1 Lopputuotteen luovutus, käyttöönotto
+List the working space and communication devices used in the project, the briefing procedure and communication, reporting and announcement.
 
-Projektin lopputuote tulee myös dokumentoida järkevällä tasolla. Osana lopputuotetta saattaa olla asiakkaalle tarjottavaa käyttöönottokoulutusta ja mahdollisesti asennus- tai käyttöönotto­palvelua. Mikäli koulutuksen rooli projektin kannalta on huomattava (esimerkiksi ohjelmiston käyttäjät eivät ole olleet mukana projektissa ja eivät tiedä miten järjestelmä toimii) tulee projektisuunnitelmaan liittää suunnitelma asiakkaalle tarjottavasta koulutuksesta. Lisäksi jos on tarpeen, tulee projektisuunnitelmaan liittää myös asennussuunnitelma ja käyttöönottosuunnitelma.
 
-## 6.2 Projektin tuottaman aineiston taltiointi, arkistointi ja säilytysaika
 
-”Projektiryhmien dokumentaatiosta IT-instituutille jäävä osa tallennetaan Optimaan.” Toimeksiantajan tulee selkeästi määritellä, mitkä dokumentit voidaan jättää opiksi seuraaville projekteille. Tyypillisesti eri suunnitelmat ja loppuraportti ovat tällaisia dokumentteja. 
+# 6. The finishing of the project
 
-## 6.3 Projektin virallinen päättäminen
+## 6.1 Handing out the end product, initialization
 
-On tärkeää määritellä milloin, mihin tai miten projekti päättyy. Projektin päätös voi olla tietty päivämäärä, tietty tuotteen valmiusaste, tietty työtuntimäärä, tietty kulutettu rahasumma, kun asiakas ottaa tuotteen käyttöön, takuuaika on umpeutunut tai kun asiakas hyväksyy tuotteen.
-”Projekti päättyy p.k.vvv, jolloin projektisopimuksen voimassaoloaika päättyy.”
+The project's end product should be documented in a reasonable level. A part of the end product may be commissioning training and probably some installing and commissioning services. If the training part of the project is significant (for example the users of the software haven't been involved with the project and don't know how the system works) must a client's training plan be involved with the project plan. Also if necessary an installation and commissioning plan are to be added to the project plan.
 
-## 6.4 Lopetustilaisuus
 
-Yleensä projektit päätetään yhteiseen päätösseminaariin. Tähän kirjataan osallistujat ja ajankohta. 
+## 6.2 The saving of the material produced by the project, archiving and preservation
 
-## 6.5 Projektin loppuraportti
+The project team's documentation left for the IT-institute is saved in Optima. The employer must define clearly which documents can be left for the following projects as a learning. Typically different plans and end reports are this kind of documents.
 
-Projektin loppuraportti laaditaan viimeiseen johtoryhmän kokoukseen mennessä.
-Liitteet
-Projektisuunnitelmaa täydentävät suunnitelmat esitetään liitteenä.
 
+
+## 6.3 The official ending of the project
+
+It is important to define when or how the project is going to end. The end of the project can be a certain date, a certain readiness state, a certain amount of hours, a certain amount of used money, when the client commissions the product, a guarantee period has ended or when the client approves the product.
+"The project ens d.m.yyyy, when the project contract's period of validity ends"
+
+
+## 6.4 The ending event
+
+Usually the projects are ended in a shared seminary. Here the date and the participants are written.
+
+
+## 6.5 The project's final report
+
+The project's final report is made until the last executive board meeting.
+Annexes
+The complementary plans for the project plans are displayed as annexes.

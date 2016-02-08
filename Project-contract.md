@@ -44,31 +44,22 @@ supporting education and training.
 The client shall have all the rights, including the rights of modification and further transfer the rights
 as defined in the project plan including all ownership rights to reports, other documents and materials that group has handed over to client as a result of the project, unless otherwise agreed.
 
-IT:llä on oikeus käyttää projektin tuotoksia rajoitetusti opetustarkoituksiin. Yrityksellä on 
-kuitenkin halutessaan oikeus ennen sopimuksen päättymistä tarkastaa ja rajata IT:lle 
-jäävä materiaali. IT:llä on oikeus käyttää Projektia referenssinään.
+IT has the right to use the project outputs for limited educational purposes. However, the company has the right before the expiry of the contract to inspect and limit remaining material for IT. IT has the right to use the project as a reference.
 
-Ryhmään kuuluvalla opiskelijalla on oikeus halutessaan käyttää Projektia referenssinään. 
-Kussakin Projektissa sovitaan erikseen, millä tavoin opiskelija voi hyödyntää projektissa 
-tekemiään tuotoksia omissa projekteissaan.
+Student belonging to a group has the right to choose to use the project as a reference.
 
-# 5 AINEETTOMAT OIKEUDET
+### Kussakin Projektissa sovitaan erikseen, millä tavoin opiskelija voi hyödyntää projektissa 
+### tekemiään tuotoksia omissa projekteissaan.
 
-Projektissa mahdollisesti syntyvät keksinnöt, tekijänoikeuden suojaamat teokset tai 
-muiden aineettomien oikeuksien suojaamat aineettomat oikeudet kuuluvat yksinomaan 
-Toimeksiantajalle pois lukien kohdassa 4 olevat poikkeukset. Mikäli Projektin aikana 
-syntyy siihen liittyviä keksintöjä, maksaa Toimeksiantaja niistä Ryhmän jäsenille 
-kohtuullisen korvauksen; tämä korvaus sovitaan erikseen Ryhmän ja Toimeksiantajan 
-kesken tehtävällä kirjallisella sopimuksella. 
+# 5 IMMATERIAL RIGHTS
 
-# 6 OIKEUS MATERIAALIIN JA AINEISTOON
+Inventions that may arise in the project, works protected by copyright or other intangible assets belong exclusively to the Client, excluding the exceptions in paragraph 4. If project related inventions are made, the client shall pay a reasonable repayment to the project group; this repayment will be a product of a separate written agreement between the client and project group.
 
-Projektin materiaalin ja aineiston omistus-, tekijän- ja muut oikeudet siirtyvät 
-Toimeksiantajalle kohdan 4 mukaisella tavalla, kun Projekti on päättynyt ja 
-Toimeksiantaja on maksanut kaikki sille erillisen sopimuksen mukaan kuuluvat maksut. 
+# 6 RIGHTS FOR THE MATERIALS
 
-Projektia varten hankitut laitteet, ohjelmistot ja muut välineet saa haltuunsa se osapuoli, 
-joka on hankinnan tehnyt.
+When the project is finished and the client has paid all the fees mentioned in the separate agreement, The project material ownership rights, copyrights and other rights are transferred to the Client in accordance with paragraph 4,
+
+Equipment, software and other equipment purchased for the project takes possession of the party that has made the acquisition.
 
 # 7 FEES AND PAYMENT SCHEDULE
 
@@ -101,29 +92,29 @@ osapuolten (oletusarvoisesti Toimeksiantajan, IT:n sekä Ryhmän) vähintään y
 on paikalla. Sopimuksen osapuolien edustajilla on oikeus kutsua johtoryhmän 
 kokoukseen kuultavaksi asiantuntijoita.
 
-# 11 TAKUU JA YLLÄPITO
+# 11 WARRANTY AND MAINTENANCE
 
-IT ja Ryhmä eivät anna tuloksille takuuta eivätkä sitoudu millään tavalla ylläpitämään 
-tuloksia, ellei niistä erikseen sovita. Sen sijaan Projektin aikana tuloksissa havaitut virheet 
-korjataan, mikäli Projektille määritellyt resurssit sen sallivat.
+IT and the Group do not guarantee results and no commitment to maintain the results, unless separately agreed.
+Instead, the errors identified in the results during the project will be corrected, if the resources specified for the project permits.
 
 # 12 VAHINGONKORVAUKSET, VASTUUNRAJOITUKSET JA KIISTOJEN 
+
+... Parties shall not be liable for any indirect damage to each other.
 
 Projektin tulosten käyttö tapahtuu Toimeksiantajan vastuulla. Sopimuksen osapuolet 
 eivät ole vastuussa mistään välillisistä vahingoista toisilleen. Mahdollisista 
 vahingonkorvauksista ulkopuolisille sopimuksen osapuolet vastaavat itsenäisesti. 
 
-Sopimuksen tulkinnasta aiheutuvat erimielisyydet ratkaistaan ensisijaisesti neuvotteluin. 
-Mikäli näin ei päästä ratkaisuun, Sopimusta koskevat ristiriitaisuudet käsitellään 
-Jyväskylän/ käräjäoikeudessa.
+Any disputes arising from the interpretation of the Agreement shall be settled primarily through negotiations.
+If this does not reach a settlement, the contradictions on the agreement shall be settled in the District Court of Jyväskylä.
 
 # 13 LUOTTAMUKSELLISUUS JA SALASSAPITO
 
 Sopimuksen osapuolet sitoutuvat pitämään salassa luottamukselliset tiedot siten, kuin 
 erikseen laadittavassa ja allekirjoitettavassa luottamuksellisuussopimuksessa sovitaan. 
 
-Sopimuksen osapuolet pitävät huolta siitä, että heidän työntekijänsä sekä mahdolliset 
-alihankkijansa tai yhteistyökumppaninsa pitävät salassa luottamukselliset tiedot.
+Parties to the Agreement will take care of the fact that their employees as well as any
+subcontractor or collaborator keep the confidential information secret.
 
 # 14 LAUSUNNON ANTO
 
@@ -133,7 +124,7 @@ tapahtuvasta työskentelystä ilman opiskelijan erillistä lupaa. Poikkeuksena t
 opintojakson arvioinnin yhteydessä opintosuoritusrekisteriin kirjattava opiskelijan 
 henkilökohtainen arvosana.
 
-# 15 HENKILÖIDEN PALKKAAMINEN JA PALKITSEMINEN
+# 15 HIRING AND REWARDING OF PERSONS
 
 Toimeksiantaja sitoutuu siihen, että se ei palkkaa Ryhmään kuuluvia henkilöitä 
 palvelukseensa Projektiin liittyviin työtehtäviin Sopimuksen voimassaoloaikana. 

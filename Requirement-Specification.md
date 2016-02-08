@@ -41,13 +41,12 @@ Contents?
 
 ### Client
 
-  * Who is the client, contact information?
-  * If information in project plan, link them here!
+  * Jyväskylän Ammattikorkeakoulu SoTe-Department
 
 ### Publisher
 
-  * Who is the publisher, contact information?
-  * If information in project plan, link them here!
+  * G-string group
+  * Jyväskylän Ammattikorkeakoulu IT-Department
 
 ### Schedule
 
@@ -89,9 +88,9 @@ Going through customer journey with named stakeholder representatives
 
 ## Customer Profiles
 
-  * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
-  * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
-  * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
+  * Asiakas 1, Saara SoteOpiskelija, 20, Opiskelija, Jyväskylä, kotosin Pohjois-Savosta (hoitoalan opiskelija 1. vuosi)
+  * Asiakas 2, Heli Hoitsu, 26, Sairaanhoitaja, asuinpaikka Jyväskylä, kotoisin Uusimaa (työssäkäyvä sairaanhoitaja) 
+  * Asiakas 3, Emma Esimerkki 21, Opiskelija, Jyväskylä, (hoitoalan 2. vuoden opiskelija)
   * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
   * Asiakas 5, 
   * Asiakas 6

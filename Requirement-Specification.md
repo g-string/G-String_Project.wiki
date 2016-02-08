@@ -91,9 +91,8 @@ Going through customer journey with named stakeholder representatives
   * Asiakas 1, Saara SoteOpiskelija, 20, Opiskelija, Jyväskylä, kotosin Pohjois-Savosta (hoitoalan opiskelija 1. vuosi)
   * Asiakas 2, Heli Hoitsu, 26, Sairaanhoitaja, asuinpaikka Jyväskylä, kotoisin Uusimaa (työssäkäyvä sairaanhoitaja) 
   * Asiakas 3, Emma Esimerkki 21, Opiskelija, Jyväskylä, (hoitoalan 2. vuoden opiskelija)
-  * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
-  * Asiakas 5, 
-  * Asiakas 6
+  * Asiakas 4, Pamela, 23, Opiskelija, Jyväskylä, (hoitoalan 3. vuoden opiskelija)
+  * Asiakas 5, Harri Hoitsu 24, Opiskelija, Jyväskylä (hoitoalan 4. vuoden opiskelija) 
 
 ## Customer Journey Maps
 
@@ -102,8 +101,6 @@ Going through customer journey with named stakeholder representatives
 ## Service Domain areas
 
 What kinds of domain areas could software/service be divided into.
-
-Do different product versions exist for separate environments, what?
 
   * Web version
 
@@ -120,26 +117,26 @@ software domain areas/sectors?
   * What are the relevant features?
   * [Check out MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Feature 1
+### Login screen
 
-  * Description
-  * Requirements related to the feature?
-  * UI-view?
+  * Allows user to login to their game
+  * Requires user database
+  * UI-view [Missing link]
   * Notable during testing
 
-### Feature 2
+### Profile screen
 
-  * Description
-  * Requirements related to the feature?
-  * UI-view?
+  * Allows user to view and change their information
+  * Requires user database
+  * UI-view [Missing link]
   * Notable during testing
 
-### Feature 3
+### Game Menu
 
-  * Description
-  * Requirements related to the feature?
-  * UI-view?
-  * Prototype view?
+  * Allows user to choose game mode and difficulty
+  * Requires --
+  * UI-view [Missing link]
+  * Prototype view [Missing link]
   * Notable during testing
 
 ### Feature 4
@@ -191,9 +188,8 @@ software domain areas/sectors?
 
 | Requirement ID | Description | Type | Domain area | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Service must work in Android version 4.x and up | Technical | "ASAP"-production team | P1 |
-|YVA0002| Service must work in Windows Phone | Implementation | "ASAP"-production team | P2 |
-|YVA0003| Service must work in Windows 95, because manager has one! | Implementation | "ASAP"-production team | P5 |
+|YVA0001| Service must work in Mozilla Firefox (latest) and Google Chrome (latest) | Technical | "ASAP"-production team | P1 |
+|YVA0002| Service must work on Android 4.4.x -> and IOS 6 | Implementation | "ASAP"-production team | P2 |
 
 ## Functional Requirements
 

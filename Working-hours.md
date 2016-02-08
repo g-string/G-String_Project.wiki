@@ -7,8 +7,8 @@
 | Atro | 25.1.2016 | 3h | Project management |
 | Atro | 28.1.2016 | 1,5h | Meeting with the employer |
 | Atro | 1.2.2016 | 2,5h | Requirement specification |
-|  | x.x.2016 |  |  |
-|  | x.x.2016 |  |  |
+| Atro | 4.2.2016 | 1,5h | Project managememt |
+| Atro | 8.2.2016 | 3h | Requirements specifications and game mechanics planning |
 |  | x.x.2016 |  |  |
 |  || Together | =  | -/100h | Estimated total working hours: 90 |
 
@@ -46,7 +46,7 @@
 | Tatu | 25.1.2016 | 2h | Translation of project plan |
 | Tatu | 1.2.2016 | 2,5h | Translation of project plan |
 | Tatu | 4.2.2016 | 2h | Translation of project plan |
-|  | x.x.2016 |  |  |
+| Tatu | 8.2.2016 | 2,5h | Studying database assignments |
 |  | x.x.2016 |  |  |
 | Together | =  | -/100h | Estimated total working hours: 90 |
 
@@ -59,7 +59,7 @@
 | Valtteri | 25.1.2016 | 3 h | Translation of wiki documents. Studying documents about Gant and MySQL. |
 | Valtteri | 28.1.2016 | 1,5h | Meeting with the emloyer |
 | Valtteri | 1.2.2016 | 3h | Studying MockUp |
-|  | x.x.2016 |  |  |
-|  | x.x.2016 |  |  |
+| Valtteri | 4.2.2016 | 2h |  |
+| Valtteri | 8.2.2016 | 3h | Game mechanics planning |
 |  | x.x.2016 |  |  |
 | Together | =  | 7/100h | Estimated total working hours: 90 |

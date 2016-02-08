@@ -1,165 +1,93 @@
 [Original source](https://drive.google.com/open?id=0B-hPgXTXfK9ENkJjRFFDa2N1NVU)
 
-STUDENT PROJECT CO-OPERATION CONTRACT
+# AGREEMENT ON STUDY PROJECT COOPERATION
 
-#1 PARTIES TO THE AGREEMENT
+# 1 CONTRACTING PARTIES
+The present project agreement (hereafter Agreement) has been made between the School of Information Technology of Jyväskylä University of Applied Sciences (hereafter School of Information Technology) and the XX Project Group (hereafter the Group). Each member of the Group shall be responsible for compliance with the obligations of the Agreement for her/his part.
 
-This project contract (hereinafter referred to as Contract) is done between X Oy (hereinafter referred 
-to as Client) and Jyväskylä University of Applied Technology Unit IT-institute 
+# 2 SUBJECT OF AGREEMENT
+The Agreement shall concern the development project also called the XX Project (hereafter Project). The Project shall aim to determine the educational and research activities and opportunities of wireless data transfer in Singapore: the survey shall cover education and research at polytechnics and universities, as well as the provision and activities of research institutes in the region. The opportunity to investigate the product range of wireless data transfer applications in the wellness technology companies of the region is also a benefit of the Project.
 
-(hereinafter referred to as IT). Each member of the project team (hereinafter referred to as group) are 
-responsible for fulfilling the obligations of the Agreement personally (be made , if necessary, 
-a separate agreement). 
+# 3 CONTRACTUAL OBLIGATIONS OF THE PARTIES
+## 3.1 School of Information Technology
+The School of Information Technology shall be obliged to specify the details of the project plan together with the Group, to give the Group the materials and data it needs, and to provide the Group with guidance and training regarding content, in order to achieve project objectives. In addition, the School of Information Technology shall be obliged to provide the Project with work premises, existing hardware, software, and other tools and items reserved for the Project. The School of Information Technology shall also provide the Group with guidance and training, mainly in groups, supporting the implementation of the project process.
 
-#2 OBJECT OF THE CONTRACT
+## 3.3 The Group
+The Group shall be obliged to implement the Project in compliance with the project plan (Attachment 1), the specifications made to it later by the Project Management Team, and other amendments potentially agreed upon. The project work load of each Group member shall be about ?? working hours.
 
-The agreement will be agreed IT software development projects (hereinafter referred to as Project), with
-involving students. Each project goals are defined in a separate project plan.
+# 4 CONTRACTUAL RIGHTS OF THE PARTIES
+## 4.1 School of Information Technology
+The School of Information Technology shall reserve full rights, including the right to modify and forward, to the results specified in the project plan of the Project (Attachment 1). This also includes proprietary right to the reports, other documents and materials given by the Group to the School of Information Technology as results of the Project.
 
-#3 OBLIGATIONS OF THE PARTIES OF THE AGREEMENT
+## 4.2 The Group
+The students of the Group shall have the right to use the Project as their reference if they so wish.
 
-##3.1 Principal
+# 5 INTANGIBLE RIGHTS
+Potential inventions, as well as works protected by copyrights and intangible rights protected by other intangible rights, produced in the Project, shall belong solely to the School of Information Technology. Should the Group produce relevant inventions during the Project, the School of Information Technology shall pay the Group members a reasonable compensation for them. 
 
-The company is obligated to specify the project plan for details along with IT and the group, 
-disclose for the duration of the project group for use those special equipment, software or other equipment and supplies, 
-needed to carry out the relevant project task and which are not included in the equipment provided by IT, 
-to give the group its needed materials as well as providing for substantive guidance and training in order to achieve project objectives. The company also has a duty to pay the contributions allocated to it under a separate agreement.
+# 6 RIGHT TO MATERIALS AND DATA
+After termination of the Project, the proprietary rights, copyrights and other rights to the materials and data of the Project shall be transferred to the School of Information Technology in the way specified in Section 4.
 
-IT has a responsibility to provide a workspace for the project, the existing computer equipment, 
-software as well as other equipment and supplies reserved for the project. ### IT tarjoaa myös ryhmälle projektiprosessin läpivientiä tukevaa ohjausta ja koulutusta Projektin aikana. 
+# 7 AMENDMENTS TO THE AGREEMENT
+The Agreement, excluding Attachment 1, may only be amended by a written agreement, which must be signed by all the Contracting Parties.
 
-If the project is part of IT's curriculum and it is IT's perspective, teaching
-goals, IT does not correspond to the substantive objectives of the project and how to reach them.
+# 8 REPORTING
+The Group shall report to the Project Management Team on the progress of the Project in compliance with the project plan (Attachment 1).
 
-### Ryhmän tehtävänä on toteuttaa Projekti projektisuunnitelman ja siihen myöhemmin 
-johtoryhmässä tehtyjen tarkennusten ja sovittujen mahdollisten muutosten mukaisesti. 
+# 9 PROJECT MANAGEMENT TEAM AND ITS DUTIES
+The composition of the Project Management Team is specified in Attachment 2.
+Based on prepared presentations, the Project Management Team shall supervise, accept and make the central choices regarding the content of the Project, as well as the resources which are at the disposal of the Group.
+By the unanimous decision of the Project Management Team, Attachment 1 may be amended, provided that the amendments do not affect the actual content of the Agreement (without the Attachments) and the content of the other Attachments. The amendments are to be documented as such in the minutes of the meeting of the Project Management Team, or in its attachment, which may also be a new version of the project plan (Attachment 1).
+The meeting of the Project Management Team shall be legal if the members of the Project Management Team have been provided notice of the meeting not later than one week prior to the meeting. The meeting shall have a quorum if one representative of the assigners, tutors and Group members is present. The representatives of the Contracting Parties have the right to invite experts to be heard at the meeting of the Project Management Team.
 
-In addition, each member of the group is obliged to participate in IT organizing project
-supporting education and training.
+# 10 PAYMENTS
+The assigner of the work shall pay the XX Project a total of a thousand (1,000) euros for expense compensation within 30 days of signing the Agreement. The final report shall also detail how the sum in question has been used for the expenses of the Project.
 
-#4 RIGHTS OF THE PARTIES OF THE AGREEMENT
+# 11 GUARANTEE AND MAINTENANCE
+Due to the educational nature of the Project and the licensing clauses of the software, accepted for educational use, which the School of Information Technology shall provide to the Project, the results of the Project, as such, shall not be intended for operative or commercial use.
 
-##4.1 Principal
+# 12 COMPENSATION FOR DAMAGES, LIMITATION OF RISKS, RESOLUTION OF DISPUTES
+The School of Information Technology shall be responsible for the use of the results of the Project.
+The Contracting Parties shall not be responsible to one another for any indirect damages. 
+The Contracting Parties shall be independently responsible for potential damages to outsiders.
+Disagreements over the interpretation of the Agreement shall be primarily resolved through negotiation. Should negotiation not resolve the dispute, the matter shall be handled in the District Court of Jyväskylä.
 
-The client shall have all the rights, including the rights of modification and further transfer the rights
-as defined in the project plan including all ownership rights to reports, other documents and materials that group has handed over to client as a result of the project, unless otherwise agreed.
+# 13 CONFIDENTIALITY AND SECRECY
+The Contracting Parties shall be obliged to maintain secrecy in respect of confidential information.
 
-IT has the right to use the project outputs for limited educational purposes. However, the company has the right before the expiry of the contract to inspect and limit remaining material for IT. IT has the right to use the project as a reference.
+# 14 GIVING STATEMENTS 
+Because the subject of this Agreement is a course, the staff members of the School of Information Technology shall have no right to give statements to external parties, during or after the Project, regarding the work of an individual student or the Group in the Project, without a separate permission from the student. An exception to this shall be the individual grade of each student, entered in the record of credits in connection with the course assessment of the School of Information Technology.
 
-Student belonging to a group has the right to choose to use the project as a reference.
+# 15 TRANSFER OF THE AGREEMENT
+The Agreement may not be transferred without a prior written permission from the other Contracting Parties.
 
-### Kussakin Projektissa sovitaan erikseen, millä tavoin opiskelija voi hyödyntää projektissa 
-### tekemiään tuotoksia omissa projekteissaan.
+# 16 TERMINATION OF THE AGREEMENT 
+The Agreement shall terminate when the project assignment, described in Attachment 1, has been stated as completed through the decision by the Project Management Team; or on 30 April 2007, at the latest. The Agreement may be dissolved earlier by the written agreement of the Contracting Parties, if continuing the Project proves to be inexpedient. In such a case, the Contracting Parties shall have no liability for damages to one another, and they shall have no repayment obligation for costs incurred.
 
-# 5 IMMATERIAL RIGHTS
+# 17 ATTACHMENTS TO THE AGREEMENT AND ORDER OF PRIORITY 
+The Agreement includes the following attachments: 
+Attachment 1: Project Plan
+Attachment 2: Composition of the Project Management Team
+In the event of any conflict between the Agreement and its attachments, the present Agreement shall take precedence, followed by the attachments in numerical order, from smallest to largest number.
 
-Inventions that may arise in the project, works protected by copyright or other intangible assets belong exclusively to the Client, excluding the exceptions in paragraph 4. If project related inventions are made, the client shall pay a reasonable repayment to the project group; this repayment will be a product of a separate written agreement between the client and project group.
+# 18 SIGNATURES AND DATE
+This Agreement shall become effective upon signing by both Contracting Parties. Two identical copies of the Agreement have been made, one for each Contracting Party.
+		
+**Jyväskylä University of Applied Sciences**
+**School of Information Technology**
 
-# 6 RIGHTS FOR THE MATERIALS
+Jyväskylä _______________
 
-When the project is finished and the client has paid all the fees mentioned in the separate agreement, The project material ownership rights, copyrights and other rights are transferred to the Client in accordance with paragraph 4,
 
-Equipment, software and other equipment purchased for the project takes possession of the party that has made the acquisition.
+Matti Mieskolainen
+Manager of FLEX’s Programme			
 
-# 7 FEES AND PAYMENT SCHEDULE
+**XX Project**
 
-Payment and payment timetable will be agreed separately. 
+Jyväskylä _______________
 
-# 8 MAKING CHANGES ON CONTRACT
+		
+Member 1		Member 2		Member 3
 
-This Agreement may be amended only by written agreement, which is a contract
-all parties signed. 
-
-# 9 REPORTAGE
-
-Group reports the project progress to the managers of the project according to project plan.
-
-# 10 PROJECT MANAGEMENT TEAM AND ITS ROLE
-
-Composition of the project management team is determined separately. The Management Group monitors, approves
-and decide on the basis of the key-prepared presentations related to the content of the project
-choices, usage of the resources available to the group, as well as project billing implementation.
-
-By unanimous decision of the Executive Board the project plan can be changed if
-the changes do not affect the actual content of the agreement nor the other annexes. 
-
-Muutokset on dokumentoitava sellaisinaan johtoryhmän kokouksen pöytäkirjaan tai sen 
-liitteeseen, joka voi myös olla projektisuunnitelman uusi versio.
-
-Johtoryhmän kokous on laillinen, kun kutsu kokoukseen on toimitettu johtoryhmän 
-jäsenille vähintään viikkoa ennen kokousta ja päätösvaltainen silloin, kun kaikkien 
-osapuolten (oletusarvoisesti Toimeksiantajan, IT:n sekä Ryhmän) vähintään yksi edustaja 
-on paikalla. Sopimuksen osapuolien edustajilla on oikeus kutsua johtoryhmän 
-kokoukseen kuultavaksi asiantuntijoita.
-
-# 11 WARRANTY AND MAINTENANCE
-
-IT and the Group do not guarantee results and no commitment to maintain the results, unless separately agreed.
-Instead, the errors identified in the results during the project will be corrected, if the resources specified for the project permits.
-
-# 12 VAHINGONKORVAUKSET, VASTUUNRAJOITUKSET JA KIISTOJEN 
-
-... Parties shall not be liable for any indirect damage to each other.
-
-Projektin tulosten käyttö tapahtuu Toimeksiantajan vastuulla. Sopimuksen osapuolet 
-eivät ole vastuussa mistään välillisistä vahingoista toisilleen. Mahdollisista 
-vahingonkorvauksista ulkopuolisille sopimuksen osapuolet vastaavat itsenäisesti. 
-
-Any disputes arising from the interpretation of the Agreement shall be settled primarily through negotiations.
-If this does not reach a settlement, the contradictions on the agreement shall be settled in the District Court of Jyväskylä.
-
-# 13 LUOTTAMUKSELLISUUS JA SALASSAPITO
-
-Sopimuksen osapuolet sitoutuvat pitämään salassa luottamukselliset tiedot siten, kuin 
-erikseen laadittavassa ja allekirjoitettavassa luottamuksellisuussopimuksessa sovitaan. 
-
-Parties to the Agreement will take care of the fact that their employees as well as any
-subcontractor or collaborator keep the confidential information secret.
-
-# 14 LAUSUNNON ANTO
-
-Toimeksiantajalla ja IT:n henkilöstöllä ei ole oikeutta Projektin aikana eikä sen jälkeen 
-antaa ulkopuolisille tahoille lausuntoa yksittäisen opiskelijan tai Ryhmän Projektissa 
-tapahtuvasta työskentelystä ilman opiskelijan erillistä lupaa. Poikkeuksena tähän on IT:n 
-opintojakson arvioinnin yhteydessä opintosuoritusrekisteriin kirjattava opiskelijan 
-henkilökohtainen arvosana.
-
-# 15 HIRING AND REWARDING OF PERSONS
-
-Toimeksiantaja sitoutuu siihen, että se ei palkkaa Ryhmään kuuluvia henkilöitä 
-palvelukseensa Projektiin liittyviin työtehtäviin Sopimuksen voimassaoloaikana. 
-
-Toimeksiantaja voi halutessaan Projektin päättymisen jälkeen palkata Ryhmään kuuluvia 
-henkilöitä. Toimeksiantaja voi halutessaan palkita Projektin päättymisen jälkeen antaa 
-Ryhmän jäseniä haluamallaan tavalla. Projektin aikana tavanomaisen vieraanvaraisuuden 
-suhteen ei ole rajoituksia.
-
-# 16 SOPIMUKSEN SIIRTÄMINEN
-
-Sopimusta ei saa siirtää ilman Sopimuksen muiden osapuolten etukäteen antamaa 
-kirjallista lupaa.
-
-# 17 SOPIMUKSEN PÄÄTTÄMINEN
-
-Sopimus päättyy, kun projektisuunnitelmassa kuvattu projektitehtävä on johtoryhmän 
-päätöksellä todettu päättyneeksi tai erillisellä sopimuksella. Sopimus voidaan purkaa jo 
-aiemmin Sopimuksen osapuolten kirjallisella sopimuksella, mikäli Projektin jatkaminen 
-osoittautuu epätarkoituksenmukaiseksi. Sopimuksen purkautuessa ei Sopimuksen 
-osapuolille synny vahingonkorvausvelvollisuutta toisilleen eikä aiheutuneiden 
-kustannusten takaisinmaksuvelvollisuutta.
-
-# 18 ALLEKIRJOITUKSET JA PÄIVÄYS
-
-Tämä Sopimus tulee voimaan, kun kaikki Sopimuksen osapuolet ovat sen 
-allekirjoittaneet. Sopimuksesta on tehty kolme samasanaista kappaletta, yksi kullekin 
-osapuolelle.
-
-Xlässä _._.2014 
-
-Toimeksiantaja XYZ  / IT Projekti Y
-
-Etunimi Sukunimi Etunimi Sukunimi Etunimi Sukunimi
-
-Tehtävä/titteli Tehtävä/titteli Projektipäällikkö
-
-Muut projektiryhmän jäsenet (nimen selvennöksineen):
+	
+Member 4		Member 5

@@ -12,7 +12,7 @@ Welcome to the G-String_Project wiki!
 | [Project Plan](Project plan) | Tatu (translation) | | | |
 | [Communication plan](Communication plan) | Valtteri (translation) | | | |
 | [Project risks](Project risks) | Valtteri (translations) | | | |
-| [Projektisopimus](Project contract) | Riko (translation) | | | |
+| [Projektisopimus](Project contract) | | | | |
 | [Requirement Specification](Requirement Specification) | Valtteri (translation) | | | |
 | [Technical documentation](suunnittelu-ja-toteutus) | | | | |
 | [User guide & documentation](installation-guide) | | | | |

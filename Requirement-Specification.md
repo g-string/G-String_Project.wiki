@@ -188,8 +188,8 @@ software domain areas/sectors?
 
 | Requirement ID | Description | Type | Domain area | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Service must work in Mozilla Firefox (latest) and Google Chrome (latest) | Technical | "ASAP"-production team | P1 |
-|YVA0002| Service must work on Android 4.4.x -> and IOS 6 | Implementation | "ASAP"-production team | P2 |
+|YVA0001| Service must work in Mozilla Firefox (latest) and Google Chrome (latest) | Technical |:-----:| "ASAP"-production team | P1 |
+|YVA0002| Service must work on Android 4.4.x -> and IOS 6 | Implementation |:-----:| "ASAP"-production team | P2 |
 
 ## Functional Requirements
 

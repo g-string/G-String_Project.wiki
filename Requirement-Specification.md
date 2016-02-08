@@ -139,14 +139,6 @@ software domain areas/sectors?
   * Prototype view [Missing link]
   * Notable during testing
 
-### Feature 4
-
-  * Description
-  * Requirements related to the feature?
-  * UI-view?
-  * Prototype view?
-  * Notable during testing
-
 ## Use cases
 
 ### Illustrations of most relevant use cases

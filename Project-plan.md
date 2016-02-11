@@ -84,6 +84,12 @@ The task of the support group is to give material guiding to accomplish the assi
 
 The responsibilities and decision making of the project organization members (for example the executive group, project manager, secretary, team, tutors) is booked here. (For example the project manager prepares and proposes the executive group to decide...).
 
+Atro Lähdemäki - Project Manager, junior coder
+Matias Kivikoura - Master coder
+Tatu Reijonen - Secretary, database person in charge
+Valtteri Mäntylä-Blå - User Interface
+Riko Tapper - User Interface
+
 # 3. The project's temporal goals	
 
 ## 3.1 Partition and phasing
@@ -103,11 +109,11 @@ Alert.: The following shows the launch and end phases. Every phase, their durati
 
 
 
-The Launch d.m.yyyy – d.m.yyyy (X h)
+The Launch: 20th of January 2016
 
 Project planning, the making of planning documents and communication policies with the employer are essentially included in the launching of the project. During the phase the team's web pages are made, the assignment is acquainted with, the target domain is got familiar with and the project plan is made collaborated with the representatives of the employer. During the phase the executive board is put together, the first meeting is held and the project plan is signed.
 
-"The results of the phase are creating the image of the team (name, logo etc), web pages and the project contract with annexes." <ADD HERE YOUR PROJECT'S PHASES AND ASSGNMENTS>
+"The results of the phase are creating the image of the team (name, logo etc), web pages and the project contract with annexes." (https://github.com/JAMK-IT/IIZP2010-system-project/wiki/course-schedule)
 
 
 

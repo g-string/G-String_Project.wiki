@@ -84,11 +84,11 @@ The task of the support group is to give material guiding to accomplish the assi
 
 The responsibilities and decision making of the project organization members (for example the executive group, project manager, secretary, team, tutors) is booked here. (For example the project manager prepares and proposes the executive group to decide...).
 
-Atro Lähdemäki - Project Manager, junior coder
-Matias Kivikoura - Master coder
-Tatu Reijonen - Secretary, database person in charge
-Valtteri Mäntylä-Blå - User Interface
-Riko Tapper - User Interface
+* Atro Lähdemäki - Project Manager, junior coder
+* Matias Kivikoura - Master coder
+* Tatu Reijonen - Secretary, database person in charge
+* Valtteri Mäntylä-Blå - User Interface
+* Riko Tapper - User Interface
 
 # 3. The project's temporal goals	
 

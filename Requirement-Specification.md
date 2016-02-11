@@ -88,7 +88,8 @@ This document is owned by G-string group. Consisting of members:
 | Stage | Begins | Ends | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
 | Stakeholder meeting | xx.1.2016 | |  | P4 |
-| Test group meeting | 15.2.2016 | |  | P5 |
+| Game functionality planning | 12.2.2016 | |  | P5 |
+| Test group meeting | 15.2.2016 | |  | P4 |
 
 ## 2. Service and customers
 

@@ -53,7 +53,7 @@ Document templace can be found here: https://github.com/JAMK-IT/TT0S0100-softwar
 
 | Check target | OK/NOK | To be fixed | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Requirement specifications exist? | :-1: | - | - |
+| Requirement specifications exist? | :+1: | - | - |
 | Cast, operating stakeholders described |  :-1: | - | - | 
 | Important features? | :-1: | - | - |
 | Order of delivery / "Roadmap" see project plan | :-1: | - | - |

@@ -5,9 +5,9 @@ This document is a constantly updated, "living" document. This is a rough base o
 sincerely: NarsuMan
 
 
-## XXXXXX-service/software requirement speficifation
+## Project Remedium requirement speficifation
 
-Document version number 0.1
+Document version number 0.3
 
 ### Material classification
 
@@ -24,60 +24,86 @@ This document is owned by G-string group. Consisting of members:
 
 ## Contents
 
-Contents?
+1.  Introduction
+1.1. Short product/service description/customer story
+1.2 Client
+1.3 Publisher
+1.4 Schedule
+2. Service and customers
+2.1 Stakeholders
+3. Stakeholder map
+4. General Customer Journey
+5. Customer Profiles
+6. Customer Journey Maps
+7. Service Domain areas
+8. Features
+8.1. Login screen
+8.2. Profile screen
+8.3. Game Menu
+9. Use cases
+10. Risks
+11. Functional Requirements
+12. Non-Functional Requirements
+12.1. Availability
+13. UI prototype
+13.1. Prototype introduction
+13.2. Service/software architechture
+13.2.1. Class proposal
+13.2.2. Class diagram
+13.2.3. Sequence Diagram
+13.2.4. Deployment diagram
+13.3. Risk-based pre-testing plan
+13.3.1. Known risks and test targets
+13.4. Publishing plan and prioritization
+13.4.1. Prioritization 
+13.5. Standards and sources
+14. Sources
 
-
-## Introduction
+## 1. Introduction
 
   * What is the purpose of this document? 
   * What is it related to? 
   * Must know
   * Essential to reader?
 
-### Short product/service description/customer story
+### 1.1 Short product/service description/customer story
 
   * What should be expected from the defined service? shortly
   * Customer story
 
-### Client
+### 1.2 Client
 
   * Jyväskylän Ammattikorkeakoulu SoTe-Department
 
-### Publisher
+### 1.3 Publisher
 
   * G-string group
   * Jyväskylän Ammattikorkeakoulu IT-Department
 
-### Schedule
+### 1.4 Schedule
 
   * What will be done and when?
   * Should be taken as a part of project plan?
 
 | Stage | Begins | Ends | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
-| Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
-| Esi-katselmointi | 25.2.2017 | |  | P1 |
-| Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
+| Stakeholder meeting | xx.1.2016 | |  | P4 |
+| Test group meeting | 15.2.2016 | |  | P5 |
 
-## Service and customers)
+## 2. Service and customers
 
-### Stakeholders
-
-https://en.wikipedia.org/wiki/Stakeholder_analysis
-
-Who is interested in the product or who may affect the development of the product?
+### 2.1 Stakeholders
 
   * Jyväskylän Ammattikorkeakoulu Health Department and IT Department
  
-## Stakeholder map
+## 3. Stakeholder map
 
 ![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
 
   * [What is a stakeholder?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 
 
-## General Customer Journey
+## 4. General Customer Journey
 
 ![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
 
@@ -86,7 +112,7 @@ Going through customer journey with named stakeholder representatives
 
   *  [What is a service journey?](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
 
-## Customer Profiles
+## 5. Customer Profiles
 
   * Asiakas 1, Saara SoteOpiskelija, 20, Opiskelija, Jyväskylä, kotosin Pohjois-Savosta (hoitoalan opiskelija 1. vuosi)
   * Asiakas 2, Heli Hoitsu, 26, Sairaanhoitaja, asuinpaikka Jyväskylä, kotoisin Uusimaa (työssäkäyvä sairaanhoitaja) 
@@ -94,11 +120,11 @@ Going through customer journey with named stakeholder representatives
   * Asiakas 4, Pamela, 23, Opiskelija, Jyväskylä, (hoitoalan 3. vuoden opiskelija)
   * Asiakas 5, Harri Hoitsu 24, Opiskelija, Jyväskylä (hoitoalan 4. vuoden opiskelija) 
 
-## Customer Journey Maps
+## 6. Customer Journey Maps
 
   * Adding details to description?
 
-## Service Domain areas
+## 7. Service Domain areas
 
 What kinds of domain areas could software/service be divided into.
 
@@ -111,27 +137,27 @@ software domain areas/sectors?
   * User interfaces
   * Authentication
 
-## Features
+## 8. Features
 
   * Write down the most important features
   * What are the relevant features?
   * [Check out MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Login screen
+### 8.1. Login screen
 
   * Allows user to login to their game
   * Requires user database
   * UI-view [Missing link]
   * Notable during testing
 
-### Profile screen
+### 8.2. Profile screen
 
   * Allows user to view and change their information
   * Requires user database
   * UI-view [Missing link]
   * Notable during testing
 
-### Game Menu
+### 8.3. Game Menu
 
   * Allows user to choose game mode and difficulty
   * Requires --
@@ -139,7 +165,7 @@ software domain areas/sectors?
   * Prototype view [Missing link]
   * Notable during testing
 
-## Use cases
+## 9. Use cases
 
 ### Illustrations of most relevant use cases
 
@@ -161,7 +187,7 @@ software domain areas/sectors?
 
    * [Example 4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-## Risks
+## 10. Risks
 
    * Identify risks related to the software/service...
    * [Risk management](https://fi.wikipedia.org/wiki/Riskienhallinta)
@@ -174,7 +200,7 @@ software domain areas/sectors?
 
   * Legend: P1 = Very important, P3 = Relevant, P5 = Trivial
 
-## Functional Requirements
+## 11. Functional Requirements
 
   * This section can be used to bring out notable requirements of importance, good ones to remember!
 
@@ -194,7 +220,7 @@ software domain areas/sectors?
   * Legend: P1 = Very important, P3 = Relevant, P5 = Trivial
 
 
-## Non-Functional Requirements
+## 12. Non-Functional Requirements
 
   * [Examples of security requirements](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
 
@@ -206,22 +232,22 @@ software domain areas/sectors?
 
   * Legend: P1 = Very important, P3 = Relevant, P5 = Trivial
 
-### Availability
+### 12.1. Availability
 
   * Things to keep in mind?
   * Client's wishes?
   * Technological domain areas that affect availability?
 
-# UI prototype
+# 13. UI prototype
 
 
-### Prototype introduction
+### 13.1. Prototype introduction
 
    * Links to prototype environment
    * Required knowledge for examining the prototype
 
 
-## Service/software architechture
+## 13.2. Service/software architechture
 
   * This section could be included as a part of technical design. 
   * However, requirement specifications should describe general implementation and related problems, if necessary  
@@ -233,7 +259,7 @@ software domain areas/sectors?
 
 
 
-### Class proposal
+### 13.2.1. Class proposal
 
   * Usually a part of more specific design
   * Can be referred with links...
@@ -242,19 +268,19 @@ software domain areas/sectors?
 
 ![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
 
-### Class diagram
+### 13.2.2. Class diagram
 
   * Only rough description required?
 
 ![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png)
 
-### Sequence Diagram
+### 13.2.3. Sequence Diagram
 
   * Sequence diagram is useful for illustrating other subjects, too
 
 ![](https://en.wikipedia.org/wiki/File:CheckEmail.svg)
 
-### Deployment diagram
+### 13.2.4. Deployment diagram
 
   * One of the most useful UML-diagrams in requirement specifications?
   * How will the software/service work as a part of older implementation...
@@ -263,15 +289,15 @@ software domain areas/sectors?
 ![](https://www.lucidchart.com/publicSegments/view/6f727a36-f880-4dca-b5ac-133f6f860697/image.png)
 
 
-## Risk-based pre-testing plan
+## 13.3. Risk-based pre-testing plan
 
-### Known risks and test targets
+### 13.3.1. Known risks and test targets
 
   * Risk -> Testing requirement
   * Requirement -> Testing requirement
 
 
-##  Publishing plan and prioritization
+## 13.4. Publishing plan and prioritization
 
 Publishing order is not always linear. [See: Critical path](https://fi.wikipedia.org/wiki/Kriittinen_polku)
 Sometimes it may feel like: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
@@ -286,13 +312,13 @@ Functionality and implementation order
   *     
 
 
-### Prioritization 
+### 13.4.1. Prioritization 
 
 
   * Legend: P1 = Very important, P3 = Relevant, P5 = Trivial
 
 
-## Standards and sources
+## 13.5. Standards and sources
 
   * ISTQB
   * IPMA
@@ -300,7 +326,7 @@ Functionality and implementation order
 
 
 
-# Sources
+# 14. Sources
 
   * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
 

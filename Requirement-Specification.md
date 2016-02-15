@@ -1,13 +1,6 @@
-# About
+# Project Remedium requirement speficifation
 
-This document is a constantly updated, "living" document. This is a rough base of requirement specification document that can be used for specifying requirements of various projects. Structure can and must be edited! The goal is to create a document that combines service design and software design seamlessly. Creator takes no responsibility of the contents of the document.
-
-sincerely: NarsuMan
-
-
-## Project Remedium requirement speficifation
-
-Document version number 0.4
+Document version number 0.5
 
 ### Material classification
 
@@ -138,7 +131,7 @@ software domain areas/sectors?
 
 The most important features are such as:
 * Unlockable difficulty levels, opened by accumulating enough points from lower difficulties.
-* The game generates a set of random patients who are treated with short "quiz" about drug components, dose sizes, trade names and side effects.
+* The game generates a set of random patients who are treated with short "quiz" about drug components, dose sizes and trade names.
 
 ### 8.1. Login screen
 
@@ -157,10 +150,20 @@ The most important features are such as:
 ### 8.3. Game Menu
 
   * Allows user to choose game mode and difficulty
+  * UI-view https://www.fluidui.com/editor/live/preview/p_WACgDomo8kqPzpJaDGonLVdeAKtKAX7f.1455520247168
   * Requires --
-  * UI-view [Missing link]
   * Prototype view [Missing link]
   * Notable during testing
+
+### 8.4. Features suggested by client visitors:
+
+* Side effects for the quiz.
+* Sound effects and music tracks.
+* Timer for choosing options.
+* Skip button.
+* Backup infor bar in-game.
+* Drug database viewer.
+* Final challenge test of some sort.
 
 ## 9. Use cases
 

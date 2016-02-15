@@ -56,7 +56,7 @@
 | Tatu | 8.2.2016 | 2,5h | Studying database assignments |
 | Tatu | 11.2.2016 | 2h | Planning the game functionality and sending the invitations for the mock testing |
 | Tatu | 12.2.2016 | 2h | Planning the game's functionality |
-|  | x.x.2016 |  |  |
+| Tatu | 15.2.2016 | 3h | The mockup presentation for the test group and documentation |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |

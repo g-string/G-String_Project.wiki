@@ -23,9 +23,9 @@ The project group produces documents mentioned in the picture above. All documen
 
 | Check target | OK/NOK | To be fixed | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Projekt wiki home page according to [Focus-example](https://github.com/JAMK-IT/reference-product-line/wiki) | :-1: | - | - |
+| Projekt wiki home page according to [Focus-example](https://github.com/JAMK-IT/reference-product-line/wiki) | :+1: | - | - |
 | Group introduction | :-1: | - | - |
-| Working hours being listed down | :-1: | - | - |
+| Working hours being listed down | :+1: | - | - |
 
 ## Project plan
 
@@ -33,16 +33,16 @@ Document template can be found here: https://github.com/JAMK-IT/TT0S0100-softwar
 
 | Check target | OK/NOK | To be fixed | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Schedule? | :-1: | - | - |
+| Schedule? | :+1: | - | - |
 | Waypoints listed down + GANTT? | :-1: | - | - |
 | Work distribution? | :-1: | - | - |
 | Total work estimation? | :-1: | - | - |
 | Links to other documentary/material? | :-1: | - | - |
-| Rough delivery schedule, "roadmap"? Link to requirement specifications? | :-1: | - | - |
-| Project plan exist? | :-1: | - | - |
+| Rough delivery schedule, "roadmap"? Link to requirement specifications? | :+1: : | - | - |
+| Project plan exist? | :+1: | - | - |
 | Early phase priorization? | :-1: | - | - |
 | Client contact information? | :-1: | - | - |
-| Precise description of client? | :-1: | - | - |
+| Precise description of client? | :+1: | - | - |
 | Rough cost estimation? | :-1: | - | - |
 | Risk management plan is a part of project plan | :-1: | - | - |
 | Communication plan is a part of project plan | :-1: | - | - |

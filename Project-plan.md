@@ -33,10 +33,9 @@ handing out, commissioning, mainteance, recording the material used in the proje
 
 ”The basis of the project is JAMK's need to develop a game that helps social and health care students to remember the names drugs and link them to their affecting substance. The project is to be executed by the technology institute arranged course in the frames of study module IIZP2010 System Project in JAMK”
 
-Usually the target is wider concept than the assignment specified for the project. Usually the target describes clearly using graphs or other presentations what kind of big picture structure or activity is to be modified or improved in the project. The client's current procedures and the system is to be described here.
+Usually the target is wider concept than the assignment specified for the project. Usually the target describes clearly using graphs or other presentations what kind of big picture structure or activity is to be modified or improved in the project.
 
 ## 1.2 Goals and assignments
-
 
 
 The goal of this project is to develop an educational game that provides a way for nursing students to test their skills in prescribing drugs products in accordance of the customers' symptoms. The game simulates events happening in real doctor's appointment.

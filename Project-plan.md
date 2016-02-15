@@ -37,12 +37,15 @@ Usually the target is wider concept than the assignment specified for the projec
 
 ## 1.2 Goals and assignments
 
-The crucial content is to be defined in the project. The assignment of the project is linked to the big picture described in the target.
 
-< What is planned to be done?> / < What kind of activity is to be improved and how?>
-< Vision of the future state> / < What is the outcome of the project (concrete)?> / < What are the mid- and part results?>
-< To whom the outcome is to be produced?>
-”The project team's job is to keep the other organizations aware of the current state of the project. In the end of every phase a phase report is to be made. This is used to inform the head group about the progress.”
+
+The goal of this project is to develop an educational game that provides a way for nursing students to test their skills in prescribing drugs products in accordance of the customers' symptoms. The game simulates events happening in real doctor's appointment.
+
+The vision of the future is to come out with a game described earlier and give an inspiration for further development.
+
+The outcome of the project is targeted for the nursing students studying in JAMK but is also supposed to helping more experienced social and health care professionals.
+
+The project team's job is to keep the other organizations aware of the current state of the project.
 
 ## 1.3 Limiting and interfaces
 
@@ -117,7 +120,7 @@ Project planning, the making of planning documents and communication policies wi
 
 
 
-The Finish d.m.yyyy – d.m.yyyy (X h)
+The Finish: April 28th 2016 (X h)
 
 "The finishing phase includes the procedures of finishing the project. During the phase the project team makes the project's end report and a representation for the executive board. During the phase the outcome of the project is handed out to the employer, the last executive board meeting is held in the week X and the project organization is brought down. The outcome of the finishing phase is the project's ending report."
 

@@ -1,26 +1,26 @@
 The content of the project plan
 
-1. Assignment
+1.1 Assignment
 
 Background and basis, goals and tasks, limiting and connections, outcome
 
-2. Project organization
+1.2. Project organization
 
 Introducing the organization, responsibilities and decision making
 
-3. Project phases and economical goals
+1.3. Project phases and economical goals
 
 task combinations, startum and phasing, Mid-results, schedules and resourcing, budget
 
-4. Quality check
+1.4. Quality check
 
 procedures, standards, approval procedures, change management , documentation, surveys, risk control, completing other plans
 
-5. Information transmitting and tracking the progress
+1.5. Information transmitting and tracking the progress
 
 project start, work space and transmitting devices, meeting policy and communication, reporting and advice, project folder
 
-6. Finishing the project
+1.6. Finishing the project
 
 handing out, commissioning, mainteance, recording the material used in the project, archiving, Final report, official finishing of the project
 

@@ -4,7 +4,8 @@ This introduces the members of project group, G-String.
 
 ## Name here 
 
-## Name here 
+## Tatu Reijonen
+Team player, secretary, databases 
 
 ## Name here 
 

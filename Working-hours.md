@@ -7,10 +7,10 @@
 | Atro | 25.1.2016 | 3h | Project management |
 | Atro | 28.1.2016 | 1,5h | Meeting with the employer |
 | Atro | 1.2.2016 | 2,5h | Requirement specification |
-| Atro | 4.2.2016 | 1,5h | Project managememt |
+| Atro | 4.2.2016 | 1,5h | Project management |
 | Atro | 8.2.2016 | 3h | Requirements specifications and game mechanics planning |
-|  | x.x.2016 |  |  |
-|  | x.x.2016 |  |  |
+| Atro | 11.2.2016 | 1,5h | Project management |
+| Atro | 12.2.2016 | 2h | MockUp and presentation planning |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |

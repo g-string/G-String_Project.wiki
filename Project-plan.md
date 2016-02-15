@@ -52,6 +52,8 @@ The project team's job is to keep the other organizations aware of the current s
 The project assignment is made clear by cropping pieces left out from the target system or project. The significantly limiting external issues which affect the project should be described. The assignments which are not to be done during the project but are likely to be added at some point are clarified. This kind of assignments could be for example building the environment and education. Other limitings could be for example the language used in the user interface.
 NB: The project executed during the study module should not have strict time connections to other projects assigned by the employer.
 
+The game is designed to work with the most common web browsers without the responsiveness for mobile devices.
+
 
 ## 1.4 Rights
 
@@ -73,6 +75,8 @@ Project team
 
 In this paragraph the team members of the project team are introduced and their contact information as a annex and the terms of the project manager and the secretary.
 "The project team executes the assignments given by the employer within the frames of the resources. During the project the roles of the manager and secretary are circulated within the group the way that every member of the team will act in each role."
+
+https://github.com/g-string/G-String_Project/wiki/Team%20introduction
 
 Executive group
 

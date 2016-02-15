@@ -84,8 +84,8 @@ The purpose of this document is to specify requirement standards for the current
 | Stage | Begins | Ends | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
 | Stakeholder meeting | xx.1.2016 | |  | P4 |
-| Game functionality planning | 12.2.2016 | |  | P5 |
-| Test group meeting | 15.2.2016 | |  | P4 |
+| Game functionality planning | 12.2.2016 | |  | P3 |
+| Test group meeting | 15.2.2016 | |  | P2 |
 
 ## 2. Service and customers
 
@@ -136,9 +136,9 @@ software domain areas/sectors?
 
 ## 8. Features
 
-  * Write down the most important features
-  * What are the relevant features?
-  * [Check out MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
+The most important features are such as:
+* Unlockable difficulty levels, opened by accumulating enough points from lower difficulties.
+* The game generates a set of random patients who are treated with short "quiz" about drug components, dose sizes, trade names and side effects.
 
 ### 8.1. Login screen
 

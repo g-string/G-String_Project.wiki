@@ -10,7 +10,11 @@
 | Atro | 4.2.2016 | 1,5h | Project managememt |
 | Atro | 8.2.2016 | 3h | Requirements specifications and game mechanics planning |
 |  | x.x.2016 |  |  |
-|  || Together | =  | -/100h | Estimated total working hours: 90 |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
+|  || Together | =  | -/100h | Estimated total working hours: 100 |
 
 ## Matias (The senior coder)
 
@@ -22,7 +26,10 @@
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
-| Together | =  | -/100h | Estimated total working hours: 90 |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
+| Together | =  | -/100h | Estimated total working hours: 100 |
 
 ## Riko (User interface)
 
@@ -35,7 +42,7 @@
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
-| Together | =  | -/100h | Estimated total working hours: 90 |
+| Together | =  | -/100h | Estimated total working hours: 100 |
 
 ## Tatu (Secretary and database)
 
@@ -51,7 +58,10 @@
 | Tatu | 12.2.2016 | 2h | Planning the game's functionality |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
-| Together | =  | -/100h | Estimated total working hours: 90 |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
+| Together | =  | -/100h | Estimated total working hours: 100 |
 
 ## Valtteri (User interface)
 
@@ -65,4 +75,8 @@
 | Valtteri | 4.2.2016 | 2h |  |
 | Valtteri | 8.2.2016 | 3h | Game mechanics planning |
 |  | x.x.2016 |  |  |
-| Together | =  | 7/100h | Estimated total working hours: 90 |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
+| Together | =  | 7/100h | Estimated total working hours: 100 |

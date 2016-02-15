@@ -82,7 +82,15 @@ https://github.com/g-string/G-String_Project/wiki/Team%20introduction
 
 Executive group
 
-"The executive group is put together by the selected deputies of project team, tutors and the employer. Other people such as experts can be invited to the executive group meetings if necessary. The cast of the executive group is shown in the annex of the project contract <X>"
+"The executive group is put together by the selected deputies of project team, tutors and the employer. Other people such as experts can be invited to the executive group meetings if necessary. The cast of the executive group is
+
+* Representatives of the employer
+* Niilo Kuokkanen
+* Atro Lähdemäki
+* Tatu Reijonen
+* Matti Mieskolainen
+* Marko Rintamäki
+* Paavo
 
 Support group
 

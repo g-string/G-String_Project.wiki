@@ -119,7 +119,31 @@ The project is divided into phases. The executive group is reported the results 
 * The project contract ready to be signed
 * The deviations are written down and checked later
 
+## Leg 2
 
+* The project's executive team is having a sit down + the mid review
+* The fixes of the project plan and requirement specification documentations are approved
+* The project contract is signed
+* The risk control is updated based on the appeared changes
+* The requirement specification is clarified based on the appeared changes
+* Technical documentation started
+* Tutorial documentation started
+* Database description updated
+* Controlled source code in GitHub
+
+## Leg 3
+
+* The team hands out the beta-version of executed software. The feedback is collected from the test group and documented.
+
+* The test use is executed from the most important use cases' point of view.
+
+<Link to Use case 1>
+<Link to Use case 2>
+<Link to Use case 3>
+
+## Leg 4
+
+* The employer tests the final product and possibly approves it.
 
 
 The following includes briefly each phase with the required time resources and results. Phases and their assignments are described more accurately in the phase plans. It should be very accurately known who is doing and how much work to finish the current phase's assignment. The latter phases' estimated working hours can be displayed very roughly in the beginning of the project which details are updated during the continuing of the project. This occurs in the end of each phase when the next phase is planned more specifically.

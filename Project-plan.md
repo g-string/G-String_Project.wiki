@@ -89,10 +89,8 @@ The task of the support group is to give material guiding to accomplish the assi
 
 ## 2.2 Responsibilities and decision making
 
-The responsibilities and decision making of the project organization members (for example the executive group, project manager, secretary, team, tutors) is booked here. (For example the project manager prepares and proposes the executive group to decide...).
-
 * Atro Lähdemäki - Project Manager, junior coder
-* Matias Kivikoura - Master coder
+* Matias Kivikoura - Senior coder
 * Tatu Reijonen - Secretary, database person in charge
 * Valtteri Mäntylä-Blå - User Interface
 * Riko Tapper - User Interface
@@ -109,6 +107,19 @@ The project is divided into phases. The executive group is reported the results 
 
 
 < Which phases are included in the project? (Short description from each) => Which are the results of each phase > "The phase plans will be made out of each phase beforehand which are used for thorough preparation. In the end of each phase a period report is made which includes the fulfillment of plans and continuing of the phase."
+
+## Leg 1
+
+-On Monday 15th of February 2016 the Mockup presentation of the game is to be held for the testing group. The requirement specification document is to be updated based on the feedback given during the testing. 
+
+-On Thursday 18th of February the following documents are to be checked and valuated.
+* Project plan including the risk control and communication plan
+* Requirement Specification
+* Mockup presented to the client
+* The project contract ready to be signed
+* The deviations are written down and checked later
+
+
 
 
 The following includes briefly each phase with the required time resources and results. Phases and their assignments are described more accurately in the phase plans. It should be very accurately known who is doing and how much work to finish the current phase's assignment. The latter phases' estimated working hours can be displayed very roughly in the beginning of the project which details are updated during the continuing of the project. This occurs in the end of each phase when the next phase is planned more specifically.

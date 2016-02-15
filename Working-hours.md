@@ -47,6 +47,9 @@
 | Tatu | 1.2.2016 | 2,5h | Translation of project plan |
 | Tatu | 4.2.2016 | 2h | Translation of project plan |
 | Tatu | 8.2.2016 | 2,5h | Studying database assignments |
+| Tatu | 11.2.2016 | 2h | Planning the game functionality and sending the invitations for the mock testing |
+| Tatu | 12.2.2016 | 2h | Planning the game's functionality |
+|  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 | Together | =  | -/100h | Estimated total working hours: 90 |
 

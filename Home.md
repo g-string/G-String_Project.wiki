@@ -11,9 +11,9 @@ Welcome to the G-String_Project wiki!
 | [Schedule and Resources](Project schedule and resources) |  | | | |
 | [Project Plan](Project plan) | Tatu (translation) | | | |
 | [Communication plan](Communication plan) | Valtteri (translation) | | | |
-| [Project risks](Project risks) | Valtteri (translations) | | | |
-| [Projektisopimus](Project contract) | | | | |
+| [Project Risks](Project risks) | Valtteri (translations) | | | |
+| [Project Contract](Project contract) | | | | |
 | [Requirement Specification](Requirement Specification) | Valtteri (translation) | | | |
-| [Technical documentation](suunnittelu-ja-toteutus) | | | | |
+| [Technical Documentation](suunnittelu-ja-toteutus) | | | | |
 | [User guide & documentation](installation-guide) | | | | |
 | [Project checklist](Project checklist) | Valtteri (translation) | | | |

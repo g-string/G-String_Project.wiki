@@ -10,3 +10,7 @@
 ## 18.1.2016
 
   * Setting up the Wiki pages of the project
+
+## 15.2.2016
+
+  * Kukkuu

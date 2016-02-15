@@ -5,8 +5,10 @@
 # 1 CONTRACTING PARTIES
 The present project agreement (hereafter Agreement) has been made between the School of Information Technology of Jyväskylä University of Applied Sciences (hereafter School of Information Technology) and the G-string Project Group (hereafter the Group). Each member of the Group shall be responsible for compliance with the obligations of the Agreement for her/his part.
 
-# 2 SUBJECT OF AGREEMENT
-The Agreement shall concern the development project also called the XX Project (hereafter Project). The Project shall aim to determine the educational and research activities and opportunities of wireless data transfer in Singapore: the survey shall cover education and research at polytechnics and universities, as well as the provision and activities of research institutes in the region. The opportunity to investigate the product range of wireless data transfer applications in the wellness technology companies of the region is also a benefit of the Project.
+#2 OBJECT OF THE CONTRACT
+
+The agreement will be agreed IT software development projects (hereinafter referred to as Project), with
+involving students. Each project goals are defined in a separate project plan.
 
 # 3 CONTRACTUAL OBLIGATIONS OF THE PARTIES
 ## 3.1 School of Information Technology
@@ -17,27 +19,28 @@ The Group shall be obliged to implement the Project in compliance with the proje
 
 # 4 CONTRACTUAL RIGHTS OF THE PARTIES
 ## 4.1 School of Information Technology
-The School of Information Technology shall reserve full rights, including the right to modify and forward, to the results specified in the project plan of the Project (Attachment 1). This also includes proprietary right to the reports, other documents and materials given by the Group to the School of Information Technology as results of the Project.
+The School of Information Technology shall have rights to use the project for educational purposes. This also includes the reports, other documents and materials given by the Group to the School of Information Technology as results of the Project.
 
 ## 4.2 The Group
-The students of the Group shall have the right to use the Project as their reference if they so wish.
+The students of the Group shall have full rights to the Project.
 
 # 5 INTANGIBLE RIGHTS
-Potential inventions, as well as works protected by copyrights and intangible rights protected by other intangible rights, produced in the Project, shall belong solely to the School of Information Technology. Should the Group produce relevant inventions during the Project, the School of Information Technology shall pay the Group members a reasonable compensation for them. 
+Potential inventions, as well as works protected by copyrights and intangible rights protected by other intangible rights, produced in the Project, will remain solely to the Group.
 
 # 6 RIGHT TO MATERIALS AND DATA
-After termination of the Project, the proprietary rights, copyrights and other rights to the materials and data of the Project shall be transferred to the School of Information Technology in the way specified in Section 4.
+After termination of the Project, the proprietary rights, copyrights and other rights to the materials and data of the Project will remain in the possession of the group in the way specified in Section 4.
 
 # 7 AMENDMENTS TO THE AGREEMENT
 The Agreement, excluding Attachment 1, may only be amended by a written agreement, which must be signed by all the Contracting Parties.
 
 # 8 REPORTING
-The Group shall report to the Project Management Team on the progress of the Project in compliance with the project plan (Attachment 1).
+The Group shall report to the Project Management Team on the progress of the Project in compliance with the project plan.
 
 # 9 PROJECT MANAGEMENT TEAM AND ITS DUTIES
-The composition of the Project Management Team is specified in Attachment 2.
+The composition of the Project Management Team is specified separately.
 Based on prepared presentations, the Project Management Team shall supervise, accept and make the central choices regarding the content of the Project, as well as the resources which are at the disposal of the Group.
-By the unanimous decision of the Project Management Team, Attachment 1 may be amended, provided that the amendments do not affect the actual content of the Agreement (without the Attachments) and the content of the other Attachments. The amendments are to be documented as such in the minutes of the meeting of the Project Management Team, or in its attachment, which may also be a new version of the project plan (Attachment 1).
+By the unanimous decision of the Project Management Team, the project plan may be amended, provided that the amendments do not affect the actual content of the Agreement and the content of the other Attachments. The amendments are to be documented as such in the minutes of the meeting of the Project Management Team, or in its attachment, which may also be a new version of the project plan.
+
 The meeting of the Project Management Team shall be legal if the members of the Project Management Team have been provided notice of the meeting not later than one week prior to the meeting. The meeting shall have a quorum if one representative of the assigners, tutors and Group members is present. The representatives of the Contracting Parties have the right to invite experts to be heard at the meeting of the Project Management Team.
 
 # 10 FEES AND PAYMENT SCHEDULE
@@ -63,7 +66,7 @@ Because the subject of this Agreement is a course, the staff members of the Scho
 The Agreement may not be transferred without a prior written permission from the other Contracting Parties.
 
 # 16 TERMINATION OF THE AGREEMENT 
-The Agreement shall terminate when the project assignment, described in Attachment 1, has been stated as completed through the decision by the Project Management Team; or on 30 April 2007, at the latest. The Agreement may be dissolved earlier by the written agreement of the Contracting Parties, if continuing the Project proves to be inexpedient. In such a case, the Contracting Parties shall have no liability for damages to one another, and they shall have no repayment obligation for costs incurred.
+The Agreement shall terminate when the project assignment has been stated as completed through the decision by the Project Management Team or with a separate contract. The Agreement may be dissolved earlier by the written agreement of the Contracting Parties, if continuing the Project proves to be inexpedient. In such a case, the Contracting Parties shall have no liability for damages to one another, and they shall have no repayment obligation for costs incurred.
 
 # 17 ATTACHMENTS TO THE AGREEMENT AND ORDER OF PRIORITY 
 The Agreement includes the following attachments: 

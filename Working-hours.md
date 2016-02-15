@@ -39,7 +39,7 @@
 | Riko | 21.1.2016 | 2h | Translation of wiki documents |
 | Riko | 25.1.2016 | 3h | Translation of wiki documents/Studying UI graphing |
 | Riko | 8.2.2016 | 3h | Translation of wiki documents/Studying UI graphing |
-|  | x.x.2016 |  |  |
+| Riko | 15.2.2016 | 3h | Making Mockups |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 | Together | =  | -/100h | Estimated total working hours: 100 |

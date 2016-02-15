@@ -7,7 +7,7 @@ sincerely: NarsuMan
 
 ## Project Remedium requirement speficifation
 
-Document version number 0.3
+Document version number 0.4
 
 ### Material classification
 
@@ -61,15 +61,11 @@ This document is owned by G-string group. Consisting of members:
 
 ## 1. Introduction
 
-  * What is the purpose of this document? 
-  * What is it related to? 
-  * Must know
-  * Essential to reader?
+The purpose of this document is to specify requirement standards for the current project, project Remedium. This document is a subject to frequent changes, as requirements change.
 
 ### 1.1 Short product/service description/customer story
 
-  * What should be expected from the defined service? shortly
-  * Customer story
+![user story whiteboard](http://orig15.deviantart.net/1038/f/2016/046/2/7/userstories_by_nettimato-d9rtwx3.jpg)
 
 ### 1.2 Client
 

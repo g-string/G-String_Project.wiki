@@ -11,7 +11,7 @@
 | Atro | 8.2.2016 | 3h | Requirements specifications and game mechanics planning |
 | Atro | 11.2.2016 | 1,5h | Project management |
 | Atro | 12.2.2016 | 2h | MockUp and presentation planning |
-|  | x.x.2016 |  |  |
+| Atro | 18.2.2016 | 1,5h | Project management and the making of the checklist |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  || Together | =  | -/100h | Estimated total working hours: 100 |
@@ -27,7 +27,7 @@
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
-|  | x.x.2016 |  |  |
+| Matias | 18.2.2016 | 1,5 | Checklist checking |
 |  | x.x.2016 |  |  |
 | Together | =  | -/100h | Estimated total working hours: 100 |
 
@@ -40,6 +40,9 @@
 | Riko | 25.1.2016 | 3h | Translation of wiki documents/Studying UI graphing |
 | Riko | 8.2.2016 | 3h | Translation of wiki documents/Studying UI graphing |
 | Riko | 15.2.2016 | 3h | Making Mockups |
+| Riko | 18.2.2016 | 1,5 | Checklist checking |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 | Together | =  | -/100h | Estimated total working hours: 100 |
@@ -57,7 +60,7 @@
 | Tatu | 11.2.2016 | 2h | Planning the game functionality and sending the invitations for the mock testing |
 | Tatu | 12.2.2016 | 2h | Planning the game's functionality |
 | Tatu | 15.2.2016 | 3h | The mockup presentation for the test group and documentation |
-|  | x.x.2016 |  |  |
+| Tatu | 18.2.2016 | 1,5 | Checklist checking |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
@@ -74,8 +77,8 @@
 | Valtteri | 1.2.2016 | 3h | Studying MockUp |
 | Valtteri | 4.2.2016 | 2h |  |
 | Valtteri | 8.2.2016 | 3h | Game mechanics planning |
-|  | x.x.2016 |  |  |
-|  | x.x.2016 |  |  |
+| Valtteri |  |  |  |
+| Valtteri | 15.2.2016 | 3h | The mockup presentation for the test group |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |

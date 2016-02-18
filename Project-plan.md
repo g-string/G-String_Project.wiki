@@ -54,6 +54,8 @@ NB: The project executed during the study module should not have strict time con
 The game is designed to work with the most common web browsers without the responsiveness for mobile devices.
 
 
+
+
 ## 1.4 Rights
 
 "Parties' rights are defined in the project contract." If the rights of the outcome have not been told in the separate contract should they be found for example in this project plan.

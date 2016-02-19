@@ -1,9 +1,8 @@
 
 
-## Liitä GANT-kaavio osaksi projektisuunnitelmaa..
+## GANTT kaavio
+
+https://drive.google.com/open?id=0B1Qklz_4_MyPdnVkUXhjdDl2NGc
 
 
 https://fi.wikipedia.org/wiki/Gantt-kaavio
-
-
-[Mikä hä?](https://www.google.fi/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=gant%20chart)

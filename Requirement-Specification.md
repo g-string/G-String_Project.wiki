@@ -79,6 +79,11 @@ The purpose of this document is to specify requirement standards for the current
 | Stakeholder meeting | xx.1.2016 | |  | P4 |
 | Game functionality planning | 12.2.2016 | |  | P3 |
 | Test group meeting | 15.2.2016 | |  | P2 |
+| Working on required documents | 19.2.2016 | |  | P3 |
+| Finishing required documents | 22.2.2016 | |  | P2 |
+| (Game designing) | 22.2.2016 | |  | P4 |
+| (Game designing) | 25.2.2016 | |  | P4 |
+| (Game designing) | 7.3.2016 | |  | P4 |
 
 ## 2. Service and customers
 

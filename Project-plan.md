@@ -199,9 +199,10 @@ Documentation archives' location is written, how are they shared and who is resp
 ## 4.4 Risk control
 
 The risks are listed. Their severeness and probability are estimated and the procedures related to plausible prevention are thought. 
-| RISKI ID |	Kuvaus | Vakavuus | Kuka hoitaa | Miten toimitaan |
-|:----|:----|:----|:----|:----|:----|
-| RIS01 | Ryhmän jäsen sairastuu flunssaan |  V3 |  Atro Lähdemäki | Ilmoita tiiminvetäjälle ja tarvittaesssa asiakkaalle. Tarkista [Viestintäsuunnitelma]() |
+
+| RISK ID | Description | Severity| Who works on it | How to handle it |
+|:----:|:----:|:----:|:----:|:----:|
+| RIS01 | Group member gets sick |  V3 |  Atro Lähdemäki | Report to team leader and if necessary, to client. Check [Communication plan]() |
 | RISXX | | | | |
 | RISXX | | | | |
 | RISXX | | | | |
@@ -212,13 +213,13 @@ The risks are listed. Their severeness and probability are estimated and the pro
 | RISXX | | | | |
 | RISXX | | | | |
 
-| Vakavuusluokka | kuvaus | Muuta |
+| Severity | Description | Misc |
 |:----:|:----:|:----:|
-| V1 | Vakava ongelma | | 
+| V1 | Most certainly delays the project | | 
 | V2 | | | 
-| V3 | | | 
+| V3 | May disrupt team's workflow and delay the project | | 
 | V4 | | | 
-| V5 | Ei haittaa, mutta tarkkailaan | | 
+| V5 | Not a big deal, but keep an eye on it | | 
 
 ## Esimerkkejä todellisesta elämästä
 

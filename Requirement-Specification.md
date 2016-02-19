@@ -99,7 +99,7 @@ The purpose of this document is to specify requirement standards for the current
 
 ## 2.3. General Customer Journey
 
-![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
+![](http://orig11.deviantart.net/23e9/f/2016/050/c/1/journey_by_nettimato-d9sb9hq.jpg)
 
 Going through customer journey with named stakeholder representatives
 

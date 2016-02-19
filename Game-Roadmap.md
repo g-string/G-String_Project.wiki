@@ -7,8 +7,8 @@
     5 = Not essential / nice to have
     Scale shows how essential it is to be working on time
 
-|Feature|Priority|Done by week|Additional information|
-|:----|:----|:----|:----|
+|Feature|Priority|Done by week|Additional information|Status|
+|:----|:----|:----|:----|:----|
 |Barebones of website| 1 | 10 | Static web pages, so no interaction or gameplay |
 |Working Database connection| 1 | 10 | Completion depends when database is built and usable |
 |Simple way to save progress | 2 | 11 | No actual login system |

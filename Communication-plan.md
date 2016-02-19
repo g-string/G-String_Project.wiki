@@ -38,7 +38,7 @@ Various meetings form majority of communication between project group and client
 
 #Communication with external personnel
 
-Own discretion is adviced in communication with external personnel. Some of the external stakeholders (members of other ("rival") project groups, some of the facility employees) may communicate with e-mail. Additionally, external stakeholders must be provided with information about the project in the project's webpage.
+Own discretion is adviced in communication with external personnel. Some of the external stakeholders (members of other project groups, some of the facility employees) may communicate with e-mail. Additionally, external stakeholders must be provided with information about the project in the project's webpage.
 
 
 #Communication supervision and rating

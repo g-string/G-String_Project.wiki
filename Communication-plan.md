@@ -5,10 +5,13 @@ The purpose of this communications plan is to define the methods and channels of
 #Parties of the project
 
 ## The parties of the project can be divided in four groups based on the type of communications:
-  1.Project group members (Atro Lähdemäki, Matias Kivikoura, Tatu Reijonen, Valtteri Mäntylä-Blå, Riko Tapper)
-  2.Project directors (Marko Rintamäki, Matti Mieskolainen, Paavo, Tuula Kotikoski)
-  3.Client representatives (Hannele Tyrväinen)
-  4.External personnel (e.g. head of department, specialists etc.)
+  * Project group members (Atro Lähdemäki, Matias Kivikoura, Tatu Reijonen, Valtteri Mäntylä-Blå, Riko Tapper)
+
+  * Project directors (Marko Rintamäki, Matti Mieskolainen, Paavo, Tuula Kotikoski)
+
+  * Client representatives (Hannele Tyrväinen)
+
+  * External personnel (e.g. head of department, specialists etc.)
 
 This plan will define the basis of communication between project group and other related groups.
 

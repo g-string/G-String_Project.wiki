@@ -198,33 +198,7 @@ Documentation archives' location is written, how are they shared and who is resp
 
 ## 4.4 Risk control
 
-The risks are listed. Their severeness and probability are estimated and the procedures related to plausible prevention are thought. 
-
-| RISK ID | Description | Severity| Who works on it | How to handle it |
-|:----:|:----:|:----:|:----:|:----:|
-| RIS01 | Group member gets sick |  V3 |  Atro Lähdemäki | Report to team leader and if necessary, to client. Check [Communication plan]() |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-
-| Severity | Description | Misc |
-|:----:|:----:|:----:|
-| V1 | Most certainly delays the project | | 
-| V2 | | | 
-| V3 | May disrupt team's workflow and delay the project | | 
-| V4 | | | 
-| V5 | Not a big deal, but keep an eye on it | | 
-
-## Esimerkkejä todellisesta elämästä
-
-  * [Esimerkki 1](https://confluence.csc.fi/download/attachments/41157778/2014_04_08+Riskienhallintasuunnitelma+Oppijan+ehops.xls?version=1&modificationDate=1397471961223)
-
+[Project Risks](Project risks)
 
 ## 4.5 Review in practice
 

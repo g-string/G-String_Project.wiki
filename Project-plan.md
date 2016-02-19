@@ -72,7 +72,7 @@ study module). Abbreviations should be elaborated to the native language and add
 
 ## 2.1 Organization introduction
 
-"The project organization includes <three> JAMK University of Applied Sciences' IT institute students, The project team's tutors and the deputies of the employer. Organization chart is introduced in annex 1."
+"The project organization includes five JAMK University of Applied Sciences' IT institute students, The project team's tutors and the deputies of the employer. Organization chart is introduced in annex 1."
 
 Project team
 
@@ -115,9 +115,6 @@ The partition of the project means dividing the project into clear part entiriti
 The life cycle of the project is divided in different kinds of phases. In every phase the required products such as reports, plans, prototypes, devices exc. are produced. In the ending of each phase an evaluation is set up, approval or review before moving to the next phase.
 
 The project is divided into phases. The executive group is reported the results and used resources in the end of every phase. Systems project is usually divided into seven phases: the founding, pre-research, analysis, planning, execution, testing, ending. Sometimes the pre-research is a separate project, sometimes the analysis is included into planning etc. Usually the proceeding is incremental, meaning that firstly one task is planned and implemented as a whole before moving to the next integrity. There is no one and only way to phase the project but if the employer has his/her own procedures (for ex. OMT++) and templates related to that, the student project is primarily executed with them.
-
-
-< Which phases are included in the project? (Short description from each) => Which are the results of each phase > "The phase plans will be made out of each phase beforehand which are used for thorough preparation. In the end of each phase a period report is made which includes the fulfillment of plans and continuing of the phase."
 
 ## Leg 1
 

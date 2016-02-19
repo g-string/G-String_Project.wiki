@@ -68,6 +68,10 @@ https://github.com/g-string/G-String_Project/wiki/Project%20contract
 This section contains the definitions, terms and abbreviations used in the project plan. For example different projects may have different definitions for words "inspection" and "review" and therefore could affect misunderstanding. Sometimes it is recommended to use different terms for team inspection (internal, with the client, 
 study module). Abbreviations should be elaborated to the native language and add a brief description in Finnish. For example CASE = Computer aided software engineering, tietokoneavusteinen systeemityö.
 
+## 1.6 Communnication plan
+
+https://github.com/g-string/G-String_Project/wiki/Communication-plan
+
 # 2. Project organization
 
 ## 2.1 Organization introduction

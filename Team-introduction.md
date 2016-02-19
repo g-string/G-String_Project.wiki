@@ -27,7 +27,7 @@ Acts as leader and manager for the team. Reports to other members of executive g
 Programmer in charge. Is in charge of planning and implementation of code.
 
 ## Junior Programmer
-
+Subordinate to Senior Programmer. Assists them in all things related to programming.
 ## Graphical Designer
 
 

@@ -130,39 +130,36 @@ software domain areas/sectors?
 ## 8. Features
 
 The most important features are such as:
-* Unlockable difficulty levels, opened by accumulating enough points from lower difficulties.
-* The game generates a set of random patients who are treated with short "quiz" about drug components, dose sizes and trade names.
+  * Unlockable difficulty levels, opened by accumulating enough points from lower difficulties.
+  * The game generates a set of random patients who are treated with short "quiz" about drug components, dose sizes and trade names, possibly side effects as well.
 
 ### 8.1. Login screen
 
   * Allows user to login to their game
   * Requires user database
-  * UI-view [Missing link]
-  * Notable during testing
+  * Notable during testing: Is it possible to accomplish with chosen technologies? + Security!
 
 ### 8.2. Profile screen
 
-  * Allows user to view and change their information
+  * Allows user to view and change their information and launch the game itself
+  * Allows user to log out and save their progress
   * Requires user database
-  * UI-view [Missing link]
-  * Notable during testing
+  * Notable during testing: Is it possible to accomplish with chosen technologies?
 
 ### 8.3. Game Menu
 
-  * Allows user to choose game mode and difficulty
-  * UI-view https://www.fluidui.com/editor/live/preview/p_WACgDomo8kqPzpJaDGonLVdeAKtKAX7f.1455520247168
-  * Requires --
-  * Prototype view [Missing link]
-  * Notable during testing
+  * Allows user to choose game mode and adjust difficulty
+  * Allows user to view database of drugs the game recognizes while not playing
+  * Prototype view https://www.fluidui.com/editor/live/preview/p_WACgDomo8kqPzpJaDGonLVdeAKtKAX7f.1455520247168
+  * Requires both user and drug databases
+  * Notable during testing: Do users know what to do? Any exploits that allow cheating?
 
-### 8.4. Features suggested by client visitors:
+### 8.4. Unsorted features suggestions by client visitors:
 
-* Side effects for the quiz.
 * Sound effects and music tracks.
 * Timer for choosing options.
 * Skip button.
-* Backup infor bar in-game.
-* Drug database viewer.
+* Backup info bar in-game.
 * Final challenge test of some sort.
 
 ## 9. Use cases

@@ -1,6 +1,7 @@
 This introduces the members of project group, G-String.
 
-## Name here 
+## Atro Lähdemäki
+Team leader and manager. Also fills a role of junior programmer.
 
 ## Name here 
 

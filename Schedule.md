@@ -22,7 +22,7 @@
 
 | Assignments | Person in Charge | Deadline | OK/NOK |
 |:----:|:----:|:----:|:----:|
-|||||
+|A sit-down with the data base group|Tatu|Sprint|OK|
 |||||
 |||||
 
@@ -30,14 +30,14 @@
 
 | Assignments | Person in Charge | Deadline | OK/NOK |
 |:----:|:----:|:----:|:----:|
-|||||
-|||||
+|The making of Mockup|Valtteri / Riko|15.2.2016|OK|
+|The planning of game functionality mechanism|Everybody|15.2.2016|OK|
 |||||
 
 ## Sprint 5
 
 | Assignments | Person in Charge | Deadline | OK/NOK |
 |:----:|:----:|:----:|:----:|
-|||||
-|||||
-|||||
+|Mockup presentation for the representatives of the client|Everybody|15.2.2016|OK|
+|Documents are ready for review|Everybody|22.2.2016|NOK|
+|The project contract ready to be signed|Everybody|22.2.2016|OK|

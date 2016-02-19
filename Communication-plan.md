@@ -30,6 +30,7 @@ Following tools are used to assist with internal communications:
 - WhatsApp
 - E-mail
 - Trello
+- Slack
 
 #	Communication with instructors
 

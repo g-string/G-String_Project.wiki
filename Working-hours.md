@@ -27,13 +27,12 @@
 | Matias | 18.1.2016 | 3h | Setting up infrastructure |
 | Matias | 25.1.2016 | 3h | Tool chain testing |
 | Matias | 1.2.2016 | 2,5h | User feedback integration |
-|  | x.x.2016 |  |  |
-|  | x.x.2016 |  |  |
-|  | x.x.2016 |  |  |
-|  | x.x.2016 |  |  |
+| Matias | 4.2.2016 | 1,5h | Participated in lecture |
+| Matias | 12.2.2016 | 2h | Mockup and presentation planning |
 | Matias | 18.2.2016 | 1,5 | Checklist checking |
 |  | x.x.2016 |  |  |
 | Together | =  | -/100h | Estimated total working hours: 100 |
+
 
 ## Riko (User interface)
 

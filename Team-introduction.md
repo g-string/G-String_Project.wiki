@@ -22,14 +22,16 @@ This section describes the different roles in team.
 Acts as leader and manager for the team. Reports to other members of executive group. [Defined in Project plan](Project plan)
 
 ## Secretary
+Acts as a manager's helping hand. Documents the progress of the team.
 
 ## Senior Programmer
 Programmer in charge. Is in charge of planning and implementation of code.
 
 ## Junior Programmer
 Subordinate to Senior Programmer. Assists them in all things related to programming.
+
 ## Graphical Designer
+Manufactures all graphical things.
 
-
-## UI designer
+## UI/UX designer
 Designs the elements and layout of the Game UI

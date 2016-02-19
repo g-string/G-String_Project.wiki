@@ -66,10 +66,10 @@ Dokument template can be found here: https://github.com/JAMK-IT/TT0S0100-softwar
 
 | Check target | OK/NOK | To be fixed | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Project contract exists? | :-1: | - | - |
-| Changes of plans suggested? | :-1: | - | - |
-| Changes written down? | :-1: | - | - |
-| Printable version exists? | :-1: | - | - |
+| Project contract exists? | :+1:  | - | - |
+| Changes of plans suggested? | :+1:  | - | - |
+| Changes written down? | :+1: | - | - |
+| Printable version exists? | :+1:  | - | - |
 
 ## Communication plan
 

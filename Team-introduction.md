@@ -13,3 +13,22 @@ Team player, secretary, databases
 ## Mäntylä-Blå Valtteri
 Most fitting roles according to the personality test were "Driver" (19%), "Explorer" (17%) and "Innovator" (17%). Rapid translator and a self-proclaimed graphical designer, but not very good at programming itself. Responsible of utilizing MockUp designers.
 http://sta.sh/01br38arzmen
+
+# Role description
+This section describes the different roles in team.
+
+## Project Manager
+Acts as leader and manager for the team. Reports to other members of executive group. [Defined in Project plan](Project plan)
+
+## Secretary
+
+## Senior Programmer
+Programmer in charge. Is in charge of planning and implementation of code.
+
+## Junior Programmer
+
+## Graphical Designer
+
+
+## UI designer
+Designs the elements and layout of the Game UI

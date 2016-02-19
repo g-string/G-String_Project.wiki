@@ -88,10 +88,7 @@ The purpose of this document is to specify requirement standards for the current
  
 ## 3. Stakeholder map
 
-![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
-
-  * [What is a stakeholder?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
-
+![Stakeholder map](http://orig13.deviantart.net/050d/f/2016/050/4/2/stakeholder_map_by_nettimato-d9sb798.jpg)
 
 ## 4. General Customer Journey
 

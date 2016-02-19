@@ -24,33 +24,33 @@ This document is owned by G-string group. Consisting of members:
 1.4 Schedule
 2. Service and customers
 2.1 Stakeholders
-3. Stakeholder map
-4. General Customer Journey
-5. Customer Profiles
-6. Customer Journey Maps
-7. Service Domain areas
-8. Features
-8.1. Login screen
-8.2. Profile screen
-8.3. Game Menu
-9. Use cases
-10. Risks
-11. Functional Requirements
-12. Non-Functional Requirements
-12.1. Availability
-13. UI prototype
-13.1. Prototype introduction
-13.2. Service/software architechture
-13.2.1. Class proposal
-13.2.2. Class diagram
-13.2.3. Sequence Diagram
-13.2.4. Deployment diagram
-13.3. Risk-based pre-testing plan
-13.3.1. Known risks and test targets
-13.4. Publishing plan and prioritization
-13.4.1. Prioritization 
-13.5. Standards and sources
-14. Sources
+2.2 Stakeholder map
+2.3. General Customer Journey
+2.4. Customer Profiles
+2.5. Customer Journey Maps
+2.6. Service Domain areas
+2.7. Features
+2.7.1. Login screen
+2.7.2. Profile screen
+2.7.3. Game Menu
+3. Use cases
+4. Risks
+5. Functional Requirements
+6. Non-Functional Requirements
+6.1. Availability
+7. UI prototype
+7.1. Prototype introduction
+7.2. Service/software architechture
+7.2.1. Class proposal
+7.2.2. Class diagram
+7.2.3. Sequence Diagram
+7.2.4. Deployment diagram
+7.3. Risk-based pre-testing plan
+7.3.1. Known risks and test targets
+7.4. Publishing plan and prioritization
+7.4.1. Prioritization 
+7.5. Standards and sources
+8. Sources
 
 ## 1. Introduction
 
@@ -85,12 +85,14 @@ The purpose of this document is to specify requirement standards for the current
 ### 2.1 Stakeholders
 
   * Jyväskylän Ammattikorkeakoulu Health Department and IT Department
+  * Executive group and nursing students
+  * Project group and the rival groups
  
-## 3. Stakeholder map
+## 2.2. Stakeholder map
 
 ![Stakeholder map](http://orig13.deviantart.net/050d/f/2016/050/4/2/stakeholder_map_by_nettimato-d9sb798.jpg)
 
-## 4. General Customer Journey
+## 2.3. General Customer Journey
 
 ![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
 
@@ -99,7 +101,7 @@ Going through customer journey with named stakeholder representatives
 
   *  [What is a service journey?](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
 
-## 5. Customer Profiles
+## 2.4. Customer Profiles
 
   * Asiakas 1, Saara SoteOpiskelija, 20, Opiskelija, Jyväskylä, kotosin Pohjois-Savosta (hoitoalan opiskelija 1. vuosi)
   * Asiakas 2, Heli Hoitsu, 26, Sairaanhoitaja, asuinpaikka Jyväskylä, kotoisin Uusimaa (työssäkäyvä sairaanhoitaja) 
@@ -107,11 +109,11 @@ Going through customer journey with named stakeholder representatives
   * Asiakas 4, Pamela, 23, Opiskelija, Jyväskylä, (hoitoalan 3. vuoden opiskelija)
   * Asiakas 5, Harri Hoitsu 24, Opiskelija, Jyväskylä (hoitoalan 4. vuoden opiskelija) 
 
-## 6. Customer Journey Maps
+## 2.5. Customer Journey Maps
 
   * Adding details to description?
 
-## 7. Service Domain areas
+## 2.6. Service Domain areas
 
 What kinds of domain areas could software/service be divided into.
 
@@ -124,26 +126,26 @@ software domain areas/sectors?
   * User interfaces
   * Authentication
 
-## 8. Features
+## 2.7. Features
 
 The most important features are such as:
   * Unlockable difficulty levels, opened by accumulating enough points from lower difficulties.
   * The game generates a set of random patients who are treated with short "quiz" about drug components, dose sizes and trade names, possibly side effects as well.
 
-### 8.1. Login screen
+### 2.7.1. Login screen
 
   * Allows user to login to their game
   * Requires user database
   * Notable during testing: Is it possible to accomplish with chosen technologies? + Security!
 
-### 8.2. Profile screen
+### 2.7.2. Profile screen
 
   * Allows user to view and change their information and launch the game itself
   * Allows user to log out and save their progress
   * Requires user database
   * Notable during testing: Is it possible to accomplish with chosen technologies?
 
-### 8.3. Game Menu
+### 2.7.3. Game Menu
 
   * Allows user to choose game mode and adjust difficulty
   * Allows user to view database of drugs the game recognizes while not playing
@@ -151,7 +153,7 @@ The most important features are such as:
   * Requires both user and drug databases
   * Notable during testing: Do users know what to do? Any exploits that allow cheating?
 
-### 8.4. Unsorted features suggestions by client visitors:
+### 2.7.4. Unsorted features suggestions by client visitors:
 
 * Sound effects and music tracks.
 * Timer for choosing options.
@@ -159,7 +161,7 @@ The most important features are such as:
 * Backup info bar in-game.
 * Final challenge test of some sort.
 
-## 9. Use cases
+## 2.8. Use cases
 
 ### Illustrations of most relevant use cases
 
@@ -181,7 +183,7 @@ The most important features are such as:
 
    * [Example 4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-## 10. Risks
+## 3. Risks
 
    * Identify risks related to the software/service...
    * [Risk management](https://fi.wikipedia.org/wiki/Riskienhallinta)
@@ -194,7 +196,7 @@ The most important features are such as:
 
   * Legend: P1 = Very important, P3 = Relevant, P5 = Trivial
 
-## 11. Functional Requirements
+## 4. Functional Requirements
 
   * This section can be used to bring out notable requirements of importance, good ones to remember!
 
@@ -214,7 +216,7 @@ The most important features are such as:
   * Legend: P1 = Very important, P3 = Relevant, P5 = Trivial
 
 
-## 12. Non-Functional Requirements
+## 5. Non-Functional Requirements
 
   * [Examples of security requirements](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
 
@@ -226,22 +228,22 @@ The most important features are such as:
 
   * Legend: P1 = Very important, P3 = Relevant, P5 = Trivial
 
-### 12.1. Availability
+### 5.1. Availability
 
   * Things to keep in mind?
   * Client's wishes?
   * Technological domain areas that affect availability?
 
-# 13. UI prototype
+# 6. UI prototype
 
 
-### 13.1. Prototype introduction
+### 6.1. Prototype introduction
 
    * Links to prototype environment
    * Required knowledge for examining the prototype
 
 
-## 13.2. Service/software architechture
+### 6.2. Service/software architechture
 
   * This section could be included as a part of technical design. 
   * However, requirement specifications should describe general implementation and related problems, if necessary  
@@ -253,7 +255,7 @@ The most important features are such as:
 
 
 
-### 13.2.1. Class proposal
+### 6.2.1. Class proposal
 
   * Usually a part of more specific design
   * Can be referred with links...
@@ -262,19 +264,19 @@ The most important features are such as:
 
 ![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
 
-### 13.2.2. Class diagram
+### 6.2.2. Class diagram
 
   * Only rough description required?
 
 ![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png)
 
-### 13.2.3. Sequence Diagram
+### 6.2.3. Sequence Diagram
 
   * Sequence diagram is useful for illustrating other subjects, too
 
 ![](https://en.wikipedia.org/wiki/File:CheckEmail.svg)
 
-### 13.2.4. Deployment diagram
+###6.2.4. Deployment diagram
 
   * One of the most useful UML-diagrams in requirement specifications?
   * How will the software/service work as a part of older implementation...
@@ -283,15 +285,15 @@ The most important features are such as:
 ![](https://www.lucidchart.com/publicSegments/view/6f727a36-f880-4dca-b5ac-133f6f860697/image.png)
 
 
-## 13.3. Risk-based pre-testing plan
+## 6.3. Risk-based pre-testing plan
 
-### 13.3.1. Known risks and test targets
+### 6.3.1. Known risks and test targets
 
   * Risk -> Testing requirement
   * Requirement -> Testing requirement
 
 
-## 13.4. Publishing plan and prioritization
+## 6.4. Publishing plan and prioritization
 
 Publishing order is not always linear. [See: Critical path](https://fi.wikipedia.org/wiki/Kriittinen_polku)
 Sometimes it may feel like: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
@@ -306,13 +308,13 @@ Functionality and implementation order
   *     
 
 
-### 13.4.1. Prioritization 
+### 6.4.1. Prioritization 
 
 
   * Legend: P1 = Very important, P3 = Relevant, P5 = Trivial
 
 
-## 13.5. Standards and sources
+## 6.5. Standards and sources
 
   * ISTQB
   * IPMA
@@ -320,7 +322,7 @@ Functionality and implementation order
 
 
 
-# 14. Sources
+# 7. Sources
 
   * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
 

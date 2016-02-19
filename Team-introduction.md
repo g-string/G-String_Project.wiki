@@ -4,7 +4,8 @@ This introduces the members of project group, G-String.
 ## Atro Lähdemäki
 Team leader and manager. Also fills a role of junior programmer.
 
-## Name here 
+## Matias Kivikoura
+Senior programmer, backend specialist and toolchain maintainer 
 
 ## Tatu Reijonen
 Team player, secretary, databases 

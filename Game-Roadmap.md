@@ -1,0 +1,14 @@
+#Roadmap
+
+    Note:
+    Priority scale is from 1-5:
+    1 = Essential / Must have
+    ..
+    5 = Not essential / nice to have
+
+|Feature|Priority|Done by week|Additional information|
+|:----|:----|:----|:----|
+|Barebones of website| 1 | 10 | Static web pages, so no interaction or gameplay |
+|Working Database connection| 1 | 10 | Completion depends when database is built |
+|Simple way to save progress | 2 | 11 | No login system, users identify with just short easy to remember code|
+|Basic game|1|14|Questions, answer checking and progression done|

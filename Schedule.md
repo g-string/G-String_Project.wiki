@@ -13,7 +13,31 @@
 
 | Assignments | Person in Charge | Deadline | OK/NOK |
 |:----:|:----:|:----:|:----:|
+|Roles for each member|Everybody|25.1.2016|OK|
+|Meeting with the employer|Everybody|28.1.2016|OK|
+|Requirement Specification updated|Atro|1.2.2016|OK|
 |||||
+
+## Sprint 3
+
+| Assignments | Person in Charge | Deadline | OK/NOK |
+|:----:|:----:|:----:|:----:|
+|||||
+|||||
+|||||
+
+## Sprint 4
+
+| Assignments | Person in Charge | Deadline | OK/NOK |
+|:----:|:----:|:----:|:----:|
+|||||
+|||||
+|||||
+
+## Sprint 5
+
+| Assignments | Person in Charge | Deadline | OK/NOK |
+|:----:|:----:|:----:|:----:|
 |||||
 |||||
 |||||

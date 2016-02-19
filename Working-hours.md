@@ -30,7 +30,7 @@
 | Matias | 4.2.2016 | 1,5h | Participated in lecture |
 | Matias | 12.2.2016 | 2h | Mockup and presentation planning |
 | Matias | 18.2.2016 | 1,5 | Checklist checking |
-|  | x.x.2016 |  |  |
+| Matias | 19.2.2016 | 1,5h | Documentation |
 | Together | =  | -/100h | Estimated total working hours: 100 |
 
 

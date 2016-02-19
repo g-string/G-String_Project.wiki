@@ -198,9 +198,31 @@ Documentation archives' location is written, how are they shared and who is resp
 
 ## 4.4 Risk control
 
-The risks are listed. Their severeness and probability are estimated and the procedures related to plausible prevention are thought. If the risk is happening it would be good if there was a plan to handle it.
+The risks are listed. Their severeness and probability are estimated and the procedures related to plausible prevention are thought. 
+| RISKI ID |	Kuvaus | Vakavuus | Kuka hoitaa | Miten toimitaan |
+|:----|:----|:----|:----|:----|:----|
+| RIS01 | Ryhmän jäsen sairastuu flunssaan |  V3 |  Atro Lähdemäki | Ilmoita tiiminvetäjälle ja tarvittaesssa asiakkaalle. Tarkista [Viestintäsuunnitelma]() |
+| RISXX | | | | |
+| RISXX | | | | |
+| RISXX | | | | |
+| RISXX | | | | |
+| RISXX | | | | |
+| RISXX | | | | |
+| RISXX | | | | |
+| RISXX | | | | |
+| RISXX | | | | |
 
-ADD THE FOLLOWING SECTION HERE[Riskienhallinta taulukko](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/riskihallintasuunnitelman-pohja.md)
+| Vakavuusluokka | kuvaus | Muuta |
+|:----:|:----:|:----:|
+| V1 | Vakava ongelma | | 
+| V2 | | | 
+| V3 | | | 
+| V4 | | | 
+| V5 | Ei haittaa, mutta tarkkailaan | | 
+
+## Esimerkkejä todellisesta elämästä
+
+  * [Esimerkki 1](https://confluence.csc.fi/download/attachments/41157778/2014_04_08+Riskienhallintasuunnitelma+Oppijan+ehops.xls?version=1&modificationDate=1397471961223)
 
 
 ## 4.5 Review in practice
@@ -211,7 +233,8 @@ Reviews are listed and scheduled based on the execution plan. Reviews are shown 
 
 This section states which complementary plans are available or used during the project. (communication- risk- testing- other plans)
 
-
+  * Risk Management
+  * Communication Plan
 
 ##4.7 Plan check and updating 
 
@@ -224,9 +247,7 @@ An orthodox project plan includes project's interruption criteria. However these
 
 # 5. Communication and following the continuing of the project (Communication plan)
 
-List the working space and communication devices used in the project, the briefing procedure and communication, reporting and announcement.
-
-
+Most of the time team will be working in room 322B and sometimes remotely. Communication is done via Slack, Trello and WhatsApp. All team members report to team manager and manager reports other members of the executive group.
 
 # 6. The finishing of the project
 

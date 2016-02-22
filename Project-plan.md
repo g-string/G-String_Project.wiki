@@ -10,6 +10,7 @@
 
 [5. Communication and following the continuing of the project (Communication plan)](#5-Communication-and-following-the-continuing-of-the-project-communication-plan)
 
+[6. Termination of the project](#6-termination-of-the-project)
 ## The description of the project and the end product
 
 ”This document represents the background of the project, goals, assignments, phasing, resources and organization. Every phase is separately described briefly in the phasing section.”
@@ -50,7 +51,7 @@ Project Contract: https://github.com/g-string/G-String_Project/wiki/Project%20co
 
 ## 1.5 Terms and definitions
 
-This section contains the definitions, terms and abbreviations used in the project plan. For example different projects may have different definitions for words "inspection" and "review" and therefore could affect misunderstanding. Sometimes it is recommended to use different terms for team inspection (internal, with the client, 
+This section contains the definitions, terms and abbreviations used in the project plan. For example different projects may have different definitions for words "inspection" and "review" and therefore could affect misunderstanding. Sometimes it is recommended to use different terms for team inspection (internal, with the client,
 study module). Abbreviations should be elaborated to the native language and add a brief description in Finnish. For example CASE = Computer aided software engineering, tietokoneavusteinen systeemityö.
 
 ## 1.6 Communnication plan
@@ -95,7 +96,7 @@ The task of the support group is to give material guiding to accomplish the assi
 * Valtteri Mäntylä-Blå - User Interface
 * Riko Tapper - User Interface
 
-# 3. The project's temporal goals	
+# 3. The project's temporal goals
 
 ## 3.1 Partition and phasing
 
@@ -107,7 +108,7 @@ The project is divided into phases. The executive group is reported the results 
 
 ## Leg 1
 
--On Monday 15th of February 2016 the Mockup presentation of the game is to be held for the testing group. The requirement specification document is to be updated based on the feedback given during the testing. 
+-On Monday 15th of February 2016 the Mockup presentation of the game is to be held for the testing group. The requirement specification document is to be updated based on the feedback given during the testing.
 
 -On Thursday 18th of February the following documents are to be checked and valuated.
 * Project plan including the risk control and communication plan
@@ -197,7 +198,7 @@ This section states which complementary plans are available or used during the p
   * Risk Management
   * Communication Plan
 
-##4.7 Plan check and updating 
+##4.7 Plan check and updating
 
 The project plan is used to react to turn of events and changes in the environment so it is to be updated during the project. This part is used to write the dates when the timeliness should be checked.
 
@@ -210,7 +211,7 @@ An orthodox project plan includes project's interruption criteria. However these
 
 Most of the time team will be working in room 322B and sometimes remotely. Communication is done via Slack, Trello and WhatsApp. All team members report to team manager and manager reports other members of the executive group.
 
-# 6. The finishing of the project
+# 6. Termination of the project
 
 ## 6.1 Handing out the end product, initialization
 

@@ -2,7 +2,7 @@
 This document details technologies and tools used to make project, as well as essential instructions of configurations and other information needed for development.
 _____
 
-1. [[Technologies and tools]]
+1. [[Technologies and tools|technical-information#1-technologies-and-tools]]
 
 _____
 ## 1 Technologies and tools ##

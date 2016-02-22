@@ -33,7 +33,7 @@
 | Matias | 19.2.2016 | 1,5h | Documentation |
 | Matias | 20.2.2016 | 2h | Technology research |
 | Matias | 21.2.2016 | 4h | Technology research and documentation |
-| Matias | dd.mm.yyyy | xh | |
+| Matias | 22.2.2016 | 3,5h | Game design |
 | Together | =  | -/100h | Estimated total working hours: 100 |
 
 

@@ -8,7 +8,7 @@
 
 [4. The quality check](#4-The-quality-check)
 
-[5. Communication and following the continuing of the project (Communication plan)](5-Communication-and-following-the-continuing-of-the-project-communication-plan)
+[5. Communication and following the continuing of the project (Communication plan)](#5-Communication-and-following-the-continuing-of-the-project-communication-plan)
 
 ## The description of the project and the end product
 

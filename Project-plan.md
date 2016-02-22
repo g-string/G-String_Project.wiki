@@ -1,6 +1,7 @@
 ## Table of Contents
 
 [1. Description](#The-description-of-the-project-and-the-end-product)
+
 [2. Project Organization](#2-project-organization)
 
 ## The description of the project and the end product

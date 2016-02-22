@@ -41,3 +41,4 @@
 |Mockup presentation for the representatives of the client|Everybody|15.2.2016|OK|
 |Documents are ready for review|Everybody|22.2.2016|NOK|
 |The project contract ready to be signed|Everybody|22.2.2016|OK|
+|Deployment Diagram||22.2.2016||

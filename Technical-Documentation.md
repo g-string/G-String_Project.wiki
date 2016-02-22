@@ -26,3 +26,7 @@ Following list contains tools and technologies currently in use or planned to be
 #### 1.3 Development tools ####
 + **Python 3.5**
 + **Git**
+
+----
+
+### 2 Setup ###

@@ -4,6 +4,8 @@
 
 [2. Project Organization](#2-project-organization)
 
+[3. The project's temporal goals](#3-the-projects-temporal-goals)
+
 ## The description of the project and the end product
 
 ”This document represents the background of the project, goals, assignments, phasing, resources and organization. Every phase is separately described briefly in the phasing section.”

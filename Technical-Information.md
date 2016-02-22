@@ -9,19 +9,19 @@ _____
     - 1.3 [Development tools](#13-development-tools)
 
 _____
-## 1 Technologies and tools ##
+### 1 Technologies and tools ###
 Following list contains tools and technologies currently in use or planned to be used, and is subject to change during project if needed.
 
-### 1.1 Backend ###
+#### 1.1 Backend ####
 + **Django 1.8.9** -   a web framework for Python, hosting wide array of tools and extension for fast web development
     + **PostgreSQL** - default database engine for Django
 + **Github** -         an open repository for project documentation and code
 + **CircleCI** -       continuous integration service for automated application testing before deployment
 + **Heroku** -         web service which hosts web applications
 
-### 1.2 Frontend ###
+#### 1.2 Frontend ####
 *No frontend technologies specified yet*
 
-### 1.3 Development tools ###
+#### 1.3 Development tools ####
 + **Python 3.5**
 + **Git**

@@ -7,6 +7,7 @@ _____
     - 1.1 [Backend](#11-backend)
     - 1.2 [Frontend](#12-frontend)
     - 1.3 [Development tools](#13-development-tools)
+- 2 [Setup](#2-setup)
 
 _____
 ### 1 Technologies and tools ###

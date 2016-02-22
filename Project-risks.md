@@ -2,9 +2,9 @@
 |:----|:----|:----|:----|:----|:----|
 | RIS01 | Group member gets sick |  V3 |  Sick group member | Notify group manager and client if needed. Check [Communication plan](Communication plan) |
 | RIS02 | Group member leaves | V2 | Group manager | Redistribute the workload to remaining members. Notifies the client|
-| RIS03 | | | | |
-| RIS04 | | | | |
-| RIS05 | | | | |
+| RIS03 | Funet / Labranet failier / Power outage | V1 | Group manager | Team members use laptops provided by themselves or team leader or work remotely from home |
+| RIS04 | Third party application failier | V2 | Everyone | Wait for the application to work again or use alternative software, if possible |
+| RIS05 | Local machines are not in working order | V2 | Everyone affected | Team members use laptops provided by themselves or team leader or work remotely from home |
 | RIS06 | | | | |
 | RIS07 | | | | |
 | RIS08 | | | | |
@@ -14,7 +14,7 @@
 | Severity | Description | Other |
 |:----:|:----:|:----:|
 | V1 | Severe problem. Possibly halts the project | | 
-| V2 | | Disrupts team's work, delays the project | 
+| V2 | Disrupts team's work, might delay the project | |
 | V3 | Might disrupt team's workflow and delay the project | | 
 | V4 | Slight hinderance | | 
 | V5 | No hindrance, but will be kept an eye on | | 

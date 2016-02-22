@@ -3,6 +3,7 @@ This document details technologies and tools used to make project, as well as es
 _____
 
 1. [[Technologies and tools|technical-information#1-technologies-and-tools]]
+
     1.1 [[Technologies and tools|technical-information#11-backend]]
     1.2
     1.3

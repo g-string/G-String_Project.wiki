@@ -51,10 +51,7 @@ The project team's job is to keep the other organizations aware of the current s
 The project assignment is made clear by cropping pieces left out from the target system or project. The significantly limiting external issues which affect the project should be described. The assignments which are not to be done during the project but are likely to be added at some point are clarified. This kind of assignments could be for example building the environment and education. Other limitings could be for example the language used in the user interface.
 NB: The project executed during the study module should not have strict time connections to other projects assigned by the employer.
 
-The game is designed to work with the most common web browsers without the responsiveness for mobile devices.
-
-
-
+The game is designed to work with the most common web browsers without the responsiveness for mobile devices. Internet Explorer is excluded.
 
 ## 1.4 Rights
 

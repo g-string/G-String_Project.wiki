@@ -1,12 +1,12 @@
 ## Table of Contents
 
-[1. Description](#The-description-of-the-project-and-the-end-product)
+[1. Description](#the-description-of-the-project-and-the-end-product)
 
 [2. Project Organization](#2-project-organization)
 
 [3. The project's temporal goals](#3-the-projects-temporal-goals)
 
-[4. The quality check](#4-The-quality-check)
+[4. The quality check](#4-the-quality-check)
 
 [5. Communication and following the continuing of the project (Communication plan)](#5-Communication-and-following-the-continuing-of-the-project-communication-plan)
 

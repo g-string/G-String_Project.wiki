@@ -75,8 +75,6 @@ The Agreement includes the following attachments:
 
 Attachment 1: Project Plan
 
-Attachment 2: Composition of the Project Management Team
-
 In the event of any conflict between the Agreement and its attachments, the present Agreement shall take precedence, followed by the attachments in numerical order, from smallest to largest number.
 
 # 18 SIGNATURES AND DATE

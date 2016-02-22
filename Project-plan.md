@@ -6,6 +6,8 @@
 
 [3. The project's temporal goals](#3-the-projects-temporal-goals)
 
+[4. The quality check](#4-The-quality-check)
+
 ## The description of the project and the end product
 
 ”This document represents the background of the project, goals, assignments, phasing, resources and organization. Every phase is separately described briefly in the phasing section.”

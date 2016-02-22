@@ -88,13 +88,13 @@ This Agreement shall become effective upon signing by both Contracting Parties. 
 Jyväskylä _______________
 
 
-Matti Mieskolainen
-Manager of FLEX’s Programme
+Atro Lähdemäki
+Group Manager of G-String
 
-**XX Project**
+Project Remedium
 
 Jyväskylä _______________
 	
-Member 1		Member 2		Member 3
+Atro Lähdemäki		Matias Kivikoura		Riko Tapper
 	
-Member 4		Member 5
+Tatu Reijonmaa		Valtteri Mäntylä-Blå

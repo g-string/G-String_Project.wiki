@@ -13,7 +13,7 @@
 | Atro | 12.2.2016 | 2h | MockUp and presentation planning |
 | Atro | 18.2.2016 | 1,5h | Project management and the making of the checklist |
 | Atro | 19.2.2016 | 3h | Worked on documents in need of fixing |
-|  | x.x.2016 |  |  |
+| Atro | 22.2.2016 | 3,5h | Game designing and risk management |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
@@ -47,7 +47,7 @@
 | Riko | 8.2.2016 | 3h | Translation of wiki documents/Studying UI graphing |
 | Riko | 15.2.2016 | 3h | Making Mockups |
 | Riko | 18.2.2016 | 1,5 | Checklist checking |
-|  | x.x.2016 |  |  |
+| Riko | 22.2.2016 | 2,5h | Game design, risk management |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
@@ -67,7 +67,7 @@
 | Tatu | 12.2.2016 | 2h | Planning the game's functionality |
 | Tatu | 15.2.2016 | 3h | The mockup presentation for the test group and documentation |
 | Tatu | 18.2.2016 | 1,5 | Checklist checking |
-|  | x.x.2016 |  |  |
+| Tatu | 22.2.2016 | 3h | Game design, risk management |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 | Together | =  | -/100h | Estimated total working hours: 100 |
@@ -85,6 +85,7 @@
 | Valtteri | 8.2.2016 | 3h | Game mechanics planning |
 | Valtteri |  |  |  |
 | Valtteri | 15.2.2016 | 3h | The mockup presentation for the test group |
+| Valtteri | 22.2.2016 | 2,5h | Game design, risk management |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |

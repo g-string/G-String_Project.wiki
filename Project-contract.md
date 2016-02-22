@@ -18,11 +18,13 @@ The School of Information Technology shall be obliged to specify the details of 
 The Group shall be obliged to implement the Project in compliance with the project plan (Attachment 1), the specifications made to it later by the Project Management Team, and other amendments potentially agreed upon. The project work load of each Group member shall be about 90 working hours.
 
 # 4 CONTRACTUAL RIGHTS OF THE PARTIES
-## 4.1 School of Information Technology
-The School of Information Technology shall have rights to use the project for educational purposes. This also includes the reports, other documents and materials given by the Group to the School of Information Technology as results of the Project.
 
-## 4.2 The Group
-The students of the Group shall have full rights to the Project.
+## 4.1 GNU GPL V3 license 
+This project is developed under GNU GPL V3 license and will be released under the aforementioned license.
+Everything in "G-String project" repository is open for everyone to use, modify and redistribute, according to GNU GPL V3 license.
+
+## 4.2 Reserved rights
+G-String group reserves all rights to any material produced during the project, including right to change licensing and copyrights 
 
 # 5 INTANGIBLE RIGHTS
 Potential inventions, as well as works protected by copyrights and intangible rights protected by other intangible rights, produced in the Project, will remain solely to the Group.

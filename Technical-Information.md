@@ -1,6 +1,11 @@
 # Introduction
 This document details technologies and tools used to make project, as well as essential instructions of configurations and other information needed for development.
 _____
+
+1. [[Technologies and tools]]
+
+_____
+## 1 Technologies and tools ##
 Following list contains tools and technologies currently in use or planned to be used, and is subject to change during project if needed.
 
 ### Backend ###

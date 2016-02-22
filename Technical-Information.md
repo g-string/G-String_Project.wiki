@@ -1,9 +1,7 @@
 # Introduction
 This document details technologies and tools used to make project, as well as essential instructions of configurations and other information needed for development.
-
+_____
 Following list contains tools and technologies currently in use or planned to be used, and is subject to change during project if needed.
-
-____
 
 ### Backend ###
 + **Django 1.8.9** -   a web framework for Python, hosting wide array of tools and extension for fast web development

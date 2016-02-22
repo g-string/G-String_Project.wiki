@@ -1,5 +1,5 @@
 # Introduction
-This document details technologies and tools used to make project, as well as essential instructions of configurations and other information needed for development.
+This document details technologies and tools used to make project, as well as essential instructions, configurations and other information needed for development.
 _____
 
 ## Table of Contents

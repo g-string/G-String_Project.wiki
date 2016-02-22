@@ -43,3 +43,10 @@
 |The project contract ready to be signed|Everybody|22.2.2016|OK|
 |Deployment Diagram||22.2.2016|NOK|
 |A rough plan of the database|Tatu|25.2.2016|NOK|
+
+## Sprint 6
+
+| Assignments | Person in Charge | Deadline | OK/NOK |
+|:----:|:----:|:----:|:----:|
+|Contract signing|Everybody|22.2.2016|OK|
+|Last chance to modify docs|Everybody|22.2.2016||

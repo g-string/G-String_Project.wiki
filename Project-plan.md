@@ -8,6 +8,8 @@
 
 [4. The quality check](#4-The-quality-check)
 
+[5. Communication and following the continuing of the project (Communication plan)](5-Communication-and-following-the-continuing-of-the-project)
+
 ## The description of the project and the end product
 
 ”This document represents the background of the project, goals, assignments, phasing, resources and organization. Every phase is separately described briefly in the phasing section.”

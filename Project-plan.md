@@ -53,11 +53,13 @@ NB: The project executed during the study module should not have strict time con
 
 The game is designed to work with the most common web browsers without the responsiveness for mobile devices. Internet Explorer is excluded.
 
+Technical documentation: https://github.com/g-string/G-String_Project/wiki/Technical-Documentation
+
 ## 1.4 Rights
 
 "Parties' rights are defined in the project contract." If the rights of the outcome have not been told in the separate contract should they be found for example in this project plan.
 
-https://github.com/g-string/G-String_Project/wiki/Project%20contract
+Project Contract: https://github.com/g-string/G-String_Project/wiki/Project%20contract
 
 
 ## 1.5 Terms and definitions
@@ -73,18 +75,18 @@ https://github.com/g-string/G-String_Project/wiki/Communication-plan
 
 ## 2.1 Organization introduction
 
-"The project organization includes five JAMK University of Applied Sciences' IT institute students, The project team's tutors and the deputies of the employer. Organization chart is introduced in annex 1."
+The project organization includes five JAMK University of Applied Sciences' IT institute students, The project team's tutors and the deputies of the employer.
 
 Project team
 
 In this paragraph the team members of the project team are introduced and their contact information as a annex and the terms of the project manager and the secretary.
 "The project team executes the assignments given by the employer within the frames of the resources. During the project the roles of the manager and secretary are circulated within the group the way that every member of the team will act in each role."
 
-https://github.com/g-string/G-String_Project/wiki/Team%20introduction
+Team Introduction: https://github.com/g-string/G-String_Project/wiki/Team%20introduction
 
 Executive group
 
-"The executive group is put together by the selected deputies of project team, tutors and the employer. Other people such as experts can be invited to the executive group meetings if necessary. The cast of the executive group is
+The executive group is put together by the selected deputies of project team, tutors and the employer. Other people such as experts can be invited to the executive group meetings if necessary. The cast of the executive group is
 
 * Representatives of the employer
 * Niilo Kuokkanen
@@ -154,12 +156,10 @@ The project is divided into phases. The executive group is reported the results 
 
 * The employer tests the final product and possibly approves it.
 
-A link to the schedule: https://github.com/g-string/G-String_Project/wiki/Schedule
-
-
 The following includes briefly each phase with the required time resources and results. Phases and their assignments are described more accurately in the phase plans. It should be very accurately known who is doing and how much work to finish the current phase's assignment. The latter phases' estimated working hours can be displayed very roughly in the beginning of the project which details are updated during the continuing of the project. This occurs in the end of each phase when the next phase is planned more specifically.
 Alert.: The following shows the launch and end phases. Every phase, their duration and working hours are turned into a Gantt graph in which the dependencies and the most important points are shown. (For example the dates of executive board meetings)
 
+Schedule: https://github.com/g-string/G-String_Project/wiki/Schedule
 
 
 The Launch: 20th of January 2016

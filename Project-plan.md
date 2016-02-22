@@ -80,7 +80,7 @@ The executive group is put together by the selected deputies of project team, tu
 * Tatu Reijonen
 * Matti Mieskolainen
 * Marko Rintamäki
-* Paavo
+* Paavo Nelimarkka
 
 Support group
 
@@ -101,7 +101,7 @@ The task of the support group is to give material guiding to accomplish the assi
 
 The partition of the project means dividing the project into clear part entirities and similar excecutive wholenesses (part projects, phases, assignment wholenesses and assignments). It is typical for the progress of research- and improvement projects to consist an end result and the goal to become more precise phase by phase. The phasing of the project must be based on this basis. (also IT student projects).
 
-The life cycle of the project is divided in different kinds of phases. In every phase the required products such as reports, plans, prototypes, devices exc. are produced. In the ending of each phase an evaluation is set up, approval or review before moving to the next phase.
+The life cycle of the project is divided in different kinds of phases. In every phase the required products such as reports, plans, prototypes, devices etc. are produced. In the ending of each phase an evaluation is set up, approval or review before moving to the next phase.
 
 The project is divided into phases. The executive group is reported the results and used resources in the end of every phase. Systems project is usually divided into seven phases: the founding, pre-research, analysis, planning, execution, testing, ending. Sometimes the pre-research is a separate project, sometimes the analysis is included into planning etc. Usually the proceeding is incremental, meaning that firstly one task is planned and implemented as a whole before moving to the next integrity. There is no one and only way to phase the project but if the employer has his/her own procedures (for ex. OMT++) and templates related to that, the student project is primarily executed with them.
 
@@ -134,9 +134,6 @@ The project is divided into phases. The executive group is reported the results 
 
 * The test use is executed from the most important use cases' point of view.
 
-<Link to Use case 1>
-<Link to Use case 2>
-<Link to Use case 3>
 
 ## Leg 4
 

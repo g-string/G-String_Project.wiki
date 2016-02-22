@@ -13,7 +13,7 @@
 | Atro | 12.2.2016 | 2h | MockUp and presentation planning |
 | Atro | 18.2.2016 | 1,5h | Project management and the making of the checklist |
 | Atro | 19.2.2016 | 3h | Worked on documents in need of fixing |
-| Atro | 22.2.2016 | 3,5h | Game designing and risk management |
+| Atro | 22.2.2016 | 4,5h | Game designing, risk management and misc. documentation |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
@@ -33,7 +33,7 @@
 | Matias | 19.2.2016 | 1,5h | Documentation |
 | Matias | 20.2.2016 | 2h | Technology research |
 | Matias | 21.2.2016 | 4h | Technology research and documentation |
-| Matias | 22.2.2016 | 3,5h | Game design |
+| Matias | 22.2.2016 | 4,5h | Game design and misc. documentation |
 | Together | =  | -/100h | Estimated total working hours: 100 |
 
 

@@ -52,3 +52,5 @@
 |:----:|:----:|:----:|:----:|
 |Contract signing|Everybody|22.2.2016|OK|
 |Last chance to modify docs|Everybody|22.2.2016||
+
+Rough database graph: http://student.labranet.jamk.fi/~H8543/Projekti/kantasketch.class.violet.html

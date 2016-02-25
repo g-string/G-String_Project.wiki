@@ -134,6 +134,7 @@ software domain areas/sectors?
 ## 2.7. Features
 
 The most important features are such as:
+  * Minigames
   * Unlockable difficulty levels, opened by accumulating enough points from lower difficulties.
   * The game generates a set of random patients who are treated with short "quiz" about drug components, dose sizes and trade names, possibly side effects as well.
 

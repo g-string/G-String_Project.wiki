@@ -10,9 +10,10 @@ Senior programmer, backend specialist and toolchain maintainer
 ## Tatu Reijonen
 Team player, secretary, databases 
 
-## Name here 
+## Riko Tapper
+UI-designer.
 
-## Mäntylä-Blå Valtteri
+## Valtteri Mäntylä-Blå
 Most fitting roles according to the personality test were "Driver" (19%), "Explorer" (17%) and "Innovator" (17%). Rapid translator and a self-proclaimed graphical designer, but not very good at programming itself. Responsible of utilizing MockUp designers.
 http://sta.sh/01br38arzmen
 

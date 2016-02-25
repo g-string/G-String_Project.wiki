@@ -11,7 +11,7 @@
 |Setting up the infrastructure (Focus toolchain)|Atro / Matias|1.2.2016|OK|
 |Translating wiki pages|Tatu / Valtteri / Riko|8.2.2016|OK|
 
-## Sprint 2
+### Sprint 2
 
 | Assignments | Person in Charge | Deadline | OK/NOK |
 |:----:|:----:|:----:|:----:|
@@ -20,7 +20,7 @@
 |Requirement Specification updated|Atro|1.2.2016|OK|
 |||||
 
-## Sprint 3
+### Sprint 3
 
 | Assignments | Person in Charge | Deadline | OK/NOK |
 |:----:|:----:|:----:|:----:|
@@ -28,7 +28,7 @@
 |||||
 |||||
 
-## Sprint 4
+### Sprint 4
 
 | Assignments | Person in Charge | Deadline | OK/NOK |
 |:----:|:----:|:----:|:----:|
@@ -36,7 +36,7 @@
 |The planning of game functionality mechanism|Everybody|15.2.2016|OK|
 |||||
 
-## Sprint 5
+### Sprint 5
 
 | Assignments | Person in Charge | Deadline | OK/NOK |
 |:----:|:----:|:----:|:----:|
@@ -46,7 +46,7 @@
 |Deployment Diagram||22.2.2016|NOK|
 |A rough plan of the database|Tatu|25.2.2016|NOK|
 
-## Sprint 6
+### Sprint 6
 
 | Assignments | Person in Charge | Deadline | OK/NOK |
 |:----:|:----:|:----:|:----:|

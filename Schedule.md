@@ -2,7 +2,7 @@
 
 ## Leg 1
 
-## Sprint 1
+### Sprint 1
 
 | Assignments | Person in Charge | Deadline | OK/NOK |
 |:----:|:----:|:----:|:----:|

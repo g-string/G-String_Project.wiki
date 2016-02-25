@@ -240,3 +240,6 @@ Usually the projects are ended in a shared seminary. Here the date and the parti
 The project's final report is made until the last executive board meeting.
 Annexes
 The complementary plans for the project plans are displayed as annexes.
+
+## 6.6 Estimated total cost of project
+100 hours of work with minimum wage of 75€/h (50€/h + taxes) for 5 employees, costing a total of 37 500€ in salary with taxes included. With any running spendings, total cost may rise up to 50 000 €. 

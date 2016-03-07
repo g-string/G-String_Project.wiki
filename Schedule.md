@@ -1,6 +1,6 @@
 ![](https://github.com/JAMK-IT/IIZP2010-system-project/blob/master/images/project-milestones/Slide4.PNG)
 
-## Leg 1
+## Leg 0
 
 ### Sprint 1
 
@@ -52,5 +52,17 @@
 |:----:|:----:|:----:|:----:|
 |Contract signing|Everybody|22.2.2016|OK|
 |Last chance to modify docs|Everybody|22.2.2016||
+
+##Leg 2
+
+### Sprint 8
+
+| Assignments | Person in Charge | Deadline | OK/NOK |
+|:----:|:----:|:----:|:----:|
+|Game Designing|Everybody|14.3.2016||
+|Setting up development environment|Atro, Matias|14.3.2016||
+|Updating database info|Tatu|14.3.2016||
+|Game graphics|Valtteri|14.3.2016||
+
 
 Rough database graph: http://student.labranet.jamk.fi/~H8543/Projekti/kantasketch.class.violet.html

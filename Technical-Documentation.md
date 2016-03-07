@@ -25,7 +25,7 @@ Following list contains tools and technologies currently in use or planned to be
 *No frontend technologies specified yet*
 
 #### 1.3 Development tools ####
-+ **Python 3.5**
++ **Python 3.5.1**
 + **Git**
 
 ----

@@ -34,7 +34,7 @@
 | Matias | 20.2.2016 | 2h | Technology research |
 | Matias | 21.2.2016 | 4h | Technology research and documentation |
 | Matias | 22.2.2016 | 4,5h | Game design and misc. documentation |
-| Matias | 7.3.2016 | 3h | Setting up development environment |
+| Matias | 7.3.2016 | 5h | Setting up development environment |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |

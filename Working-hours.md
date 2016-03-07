@@ -14,7 +14,7 @@
 | Atro | 18.2.2016 | 1,5h | Project management and the making of the checklist |
 | Atro | 19.2.2016 | 3h | Worked on documents in need of fixing |
 | Atro | 22.2.2016 | 4,5h | Game designing, risk management and misc. documentation |
-|  | x.x.2016 |  |  |
+| Atro | 7.3.2016 | 3h | Setting up development environment |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
@@ -34,6 +34,11 @@
 | Matias | 20.2.2016 | 2h | Technology research |
 | Matias | 21.2.2016 | 4h | Technology research and documentation |
 | Matias | 22.2.2016 | 4,5h | Game design and misc. documentation |
+| Matias | 7.3.2016 | 3h | Setting up development environment |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
 | Together | =  | -/100h | Estimated total working hours: 100 |
 
 
@@ -48,6 +53,7 @@
 | Riko | 15.2.2016 | 3h | Making Mockups |
 | Riko | 18.2.2016 | 1,5 | Checklist checking |
 | Riko | 22.2.2016 | 2,5h | Game design, risk management |
+|  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
@@ -68,6 +74,11 @@
 | Tatu | 15.2.2016 | 3h | The mockup presentation for the test group and documentation |
 | Tatu | 18.2.2016 | 1,5 | Checklist checking |
 | Tatu | 22.2.2016 | 3h | Game design, risk management |
+| Tatu | 25.2.2016 | 2h | Working on the project |
+| Tatu | 7.3.2016 | 3h | Studying database and GANTT making |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
+|  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 | Together | =  | -/100h | Estimated total working hours: 100 |
@@ -86,7 +97,7 @@
 | Valtteri |  |  |  |
 | Valtteri | 15.2.2016 | 3h | The mockup presentation for the test group |
 | Valtteri | 22.2.2016 | 2,5h | Game design, risk management |
-|  | x.x.2016 |  |  |
+| Valtteri | 7.3.2016 | 3h | Game graphics |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 | Together | =  | 7/100h | Estimated total working hours: 100 |

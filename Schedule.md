@@ -64,5 +64,14 @@
 |Updating database info|Tatu|14.3.2016||
 |Game graphics|Valtteri|14.3.2016||
 
+### Sprint 9
+
+| Assignments | Person in Charge | Deadline | OK/NOK |
+|:----:|:----:|:----:|:----:|
+|Game Designing|Everybody|21.3.2016||
+|Setting up development environment|Atro, Matias|21.3.2016||
+|Project work|Tatu|14.3.2016||
+|Game graphics|Valtteri, Riko|14.3.2016||
+
 
 Rough database graph: http://student.labranet.jamk.fi/~H8543/Projekti/kantasketch.class.violet.html

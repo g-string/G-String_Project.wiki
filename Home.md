@@ -1,6 +1,6 @@
 Welcome to the G-String_Project wiki!
 
-![](http://onlineguitarbooks.com/wp-content/uploads/2013/09/G-Note-Qtr-Pic.png)
+![](http://www.heavymetal.com/v2/wp-content/uploads/2015/04/seal-fur-g-string-back.jpg)
 
 | Header | Person in charge | Misc | Alert | 
 |:----:|:----:|:-----:|:-----:|:-----:|

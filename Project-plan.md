@@ -13,7 +13,7 @@
 [6. Termination of the project](#6-termination-of-the-project)
 ## The description of the project and the end product
 
-”This document represents the background of the project, goals, assignments, phasing, resources and organization. Every phase is separately described briefly in the phasing section.”
+This document represents the background of the project, goals, assignments, phasing, resources and organization. Every phase is separately described briefly in the phasing section.
 
 ## 1.1 Background and basis
 
@@ -25,7 +25,7 @@ Usually the target is wider concept than the assignment specified for the projec
 ## 1.2 Goals and assignments
 
 
-The goal of this project is to develop an educational game that provides a way for nursing students to test their skills in prescribing drugs products in accordance of the customers' symptoms. The game simulates events happening in real doctor's appointment.
+The goal of this project is to develop an educational game that provides a way for nursing students to test their skills in prescribing drug products in accordance of the customers' symptoms. The game simulates events happening in a real doctor's appointment.
 
 The vision of the future is to come out with a game described earlier and give an inspiration for further development.
 
@@ -100,11 +100,10 @@ The task of the support group is to give material guiding to accomplish the assi
 
 ## 3.1 Partition and phasing
 
-The partition of the project means dividing the project into clear part entirities and similar excecutive wholenesses (part projects, phases, assignment wholenesses and assignments). It is typical for the progress of research- and improvement projects to consist an end result and the goal to become more precise phase by phase. The phasing of the project must be based on this basis. (also IT student projects).
+The partition of the project means dividing the project into clear part entirities and similar excecutive wholenesses (part projects, phases, assignment entirities and assignments). It is typical for the progress of research- and improvement projects to consist an end result and the goal to become more precise phase by phase. The phasing of the project must be based on this basis. (also IT student projects).
 
-The life cycle of the project is divided in different kinds of phases. In every phase the required products such as reports, plans, prototypes, devices etc. are produced. In the ending of each phase an evaluation is set up, approval or review before moving to the next phase.
 
-The project is divided into phases. The executive group is reported the results and used resources in the end of every phase. Systems project is usually divided into seven phases: the founding, pre-research, analysis, planning, execution, testing, ending. Sometimes the pre-research is a separate project, sometimes the analysis is included into planning etc. Usually the proceeding is incremental, meaning that firstly one task is planned and implemented as a whole before moving to the next integrity. There is no one and only way to phase the project but if the employer has his/her own procedures (for ex. OMT++) and templates related to that, the student project is primarily executed with them.
+The project is divided into legs. The executive group is reported the results and used resources in the end of every leg. Systems project is usually divided into seven phases: the founding, pre-research, analysis, planning, execution, testing, ending. Sometimes the pre-research is a separate project, sometimes the analysis is included into planning etc. Usually the proceeding is incremental, meaning that firstly one task is planned and implemented as a whole before moving to the next integrity. There is no one and only way to phase the project but if the employer has his/her own procedures (for ex. OMT++) and templates related to that, the student project is primarily executed with them.
 
 ## Leg 1
 
@@ -140,15 +139,15 @@ The project is divided into phases. The executive group is reported the results 
 
 * The employer tests the final product and possibly approves it.
 
-The following includes briefly each phase with the required time resources and results. Phases and their assignments are described more accurately in the phase plans. It should be very accurately known who is doing and how much work to finish the current phase's assignment. The latter phases' estimated working hours can be displayed very roughly in the beginning of the project which details are updated during the continuing of the project. This occurs in the end of each phase when the next phase is planned more specifically.
-Alert.: The following shows the launch and end phases. Every phase, their duration and working hours are turned into a Gantt graph in which the dependencies and the most important points are shown. (For example the dates of executive board meetings)
+The following includes briefly each sprint with the required time resources and results. Sprints and their assignments are described more accurately in the Schedule. It should be very accurately known who is doing and how much work to finish the current sprint's assignment. The latter sprints' estimated working hours can be displayed very roughly in the beginning of the project which details are updated during the continuing of the project. This occurs in the end of each sprint when the next sprint is planned more specifically.
+Alert.: The following shows the launch and end sprint. Every sprint, their duration and working hours are turned into a Gantt graph in which the dependencies and the most important points are shown. (For example the dates of executive board meetings)
 
 Schedule: https://github.com/g-string/G-String_Project/wiki/Schedule
 
 
 The Launch: 20th of January 2016
 
-Project planning, the making of planning documents and communication policies with the employer are essentially included in the launching of the project. During the phase the team's web pages are made, the assignment is acquainted with, the target domain is got familiar with and the project plan is made collaborated with the representatives of the employer. During the phase the executive board is put together, the first meeting is held and the project plan is signed.
+Project planning, the making of planning documents and communication policies with the employer are essentially included in the launching of the project. During the phase the team's Github wiki pages are made, the assignment is acquainted with, the target domain is got familiar with and the project plan is made collaborated with the representatives of the employer. During the phase the executive board is put together, the first meeting is held and the project plan is signed.
 
 "The results of the phase are creating the image of the team (name, logo etc), web pages and the project contract with annexes." (https://github.com/JAMK-IT/IIZP2010-system-project/wiki/course-schedule)
 
@@ -164,7 +163,19 @@ The Finish: April 28th 2016 (X h)
 
 The procedures, equipment, softwares and standards
 
-The following chapter lists every methods, tools and standards with their version numbers. Commonly the employer has some kind of procedure that the project team should follow. The employer can define the standards of the reclaimed document layout. In other cases the project team uses templates provided by IT-institute and approved by the employer.
+The following chapter lists every methods, tools and standards with their version numbers. 
+
+* Adobe Illustrator CC 2015 19.1.0 64-bit
+* Heroku (web application)
+* Circle CI (web application)
+* Notepad ++ V 6.8.8.
+* Trello (web application)
+* Fluid UI (web application)
+* Django (web application)
+* Slack (web application)
+* PuTTY Tray
+
+Commonly the employer has some kind of procedure that the project team should follow. The employer can define the standards of the reclaimed document layout. In other cases the project team uses templates provided by IT-institute and approved by the employer.
 
 In other words the study module sets some requirements for the project's tracking tools and reporting that should be considered. However during the study module the way of using the tools are not forced so it is recommended to make a plan of usage here.
 

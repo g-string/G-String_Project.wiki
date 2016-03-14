@@ -53,7 +53,7 @@
 |Contract signing|Everybody|22.2.2016|OK|
 |Last chance to modify docs|Everybody|22.2.2016||
 
-##Leg 2
+##Leg 1
 
 ### Sprint 8
 

@@ -1,7 +1,7 @@
 ##14.3.2016
 
 |:----:|
-| Adalat              |
+| Adalat              
 | Albetol             
 | Amorion             
 | Burana              
@@ -23,7 +23,8 @@
 | Thyroxin            
 | Tractocile infusion 
 | Trimopan            
-| V-pen Mega          |
+| V-pen Mega          
+|
 
 +---------------------+
 | Brand               |

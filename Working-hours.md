@@ -35,7 +35,9 @@
 | Matias | 21.2.2016 | 4h | Technology research and documentation |
 | Matias | 22.2.2016 | 4,5h | Game design and misc. documentation |
 | Matias | 7.3.2016 | 5h | Setting up development environment |
-| Matias | 14.3.2016 | 3h | Application deployment |
+| Matias | 14.3.2016 | 3h | Deployment testing |
+| Matias | 16.3.2016 | 1h | Deployment testing |
+| Matias | 17.3.2016 | 2h | Development research |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |

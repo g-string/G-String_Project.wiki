@@ -38,7 +38,7 @@
 | Matias | 14.3.2016 | 3h | Deployment testing |
 | Matias | 16.3.2016 | 1h | Deployment testing |
 | Matias | 17.3.2016 | 2h | Development research |
-|  | x.x.2016 |  |  |
+| Matias | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 | Together | =  | -/100h | Estimated total working hours: 100 |
@@ -79,7 +79,7 @@
 | Tatu | 25.2.2016 | 2h | Working on the project |
 | Tatu | 7.3.2016 | 3h | Studying database and GANTT making |
 | Tatu | 14.3.2016 | 3h | Documentation and database development |
-|  | x.x.2016 |  |  |
+| Tati | 17.3.2016 | 2,5h | Creating and sending meeting agenda and notice |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |

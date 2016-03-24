@@ -18,7 +18,7 @@
 | Atro | 14.3.2016 | 3h | Application structure research and planning |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
-|  || Together | =  | -/100h | Estimated total working hours: 100 |
+|  || Together | 35  | 35/100h | Estimated total working hours: 100 |
 
 ## Matias (The senior coder)
 
@@ -41,7 +41,7 @@
 | Matias | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
-| Together | =  | -/100h | Estimated total working hours: 100 |
+| Together | =  | 36,5/100h | Estimated total working hours: 100 |
 
 
 ## Riko (User interface)
@@ -59,7 +59,7 @@
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
-| Together | =  | -/100h | Estimated total working hours: 100 |
+| Together | =  | 24-/100h | Estimated total working hours: 100 |
 
 ## Tatu (Secretary and database)
 
@@ -83,7 +83,7 @@
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
-| Together | =  | -/100h | Estimated total working hours: 100 |
+| Together | =  | 36/100h | Estimated total working hours: 100 |
 
 ## Valtteri (User interface)
 
@@ -102,4 +102,4 @@
 | Valtteri | 7.3.2016 | 3h | Game graphics |
 | Valtteri | 14.3.2016 | 3h | Game graphics |
 |  | x.x.2016 |  |  |
-| Together | =  | 7/100h | Estimated total working hours: 100 |
+| Together | =  | 28.5/100h | Estimated total working hours: 100 |

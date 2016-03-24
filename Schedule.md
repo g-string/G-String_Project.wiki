@@ -68,19 +68,18 @@
 
 | Assignments | Person in Charge | Deadline | OK/NOK |
 |:----:|:----:|:----:|:----:|
-|Game Designing|Everybody|21.3.2016||
+|Game Designing|Everybody|21.3.2016|OK|
 |Setting up development environment|Atro, Matias|21.3.2016||
-|Project work|Tatu|14.3.2016||
-|Game graphics|Valtteri, Riko|14.3.2016||
+|Sending the meeting agenda and notice|Tatu|17.3.2016|OK|
+|Game graphics|Valtteri, Riko|14.3.2016|Continuing work|
 
 ### Sprint 10
 
 | Assignments | Person in Charge | Deadline | OK/NOK |
 |:----:|:----:|:----:|:----:|
-|Game Designing|Everybody|21.3.2016||
-|Setting up development environment|Atro, Matias|21.3.2016||
-|Project work|Tatu|14.3.2016||
-|Game graphics|Valtteri, Riko|14.3.2016||
+|Setting up development environment|Atro, Matias|21.3.2016|OK|
+|Preparing for the excecutive group meeting|Tatu, Atro|24.3.2016|OK|
+|Game graphics|Valtteri, Riko|14.3.2016|Continuing work|
 |Excecutive Group Meeting|Atro, Tatu|14.3.2016||
 
 

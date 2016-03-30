@@ -9,8 +9,8 @@
 
 |Feature|Priority|Done by week|Additional information|Status|
 |:----|:---:|:---:|:----|:----|
-|Barebones of website| 1 | 10 | Static web pages, so no interaction or gameplay |
-|Working Database connection| 1 | 10 | Completion depends when database is built and usable |
+|Barebones of website| 1 | 10 | Static web pages, so no interaction or gameplay | Done |
+|Working Database connection| 1 | 10 | Completion depends when database is built and usable | 
 |Simple way to save progress | 2 | 11 | No actual login system |
 |Deeper game implementation research | 2 | 12 | |
 |Basic game| 1 | 16 | Questions, answer checking and progression done in single level|

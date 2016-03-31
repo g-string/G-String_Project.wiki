@@ -15,7 +15,6 @@ Following list contains tools and technologies currently in use or planned to be
 
 ### 1.1 Backend ###
 + **Django 1.8.9** -   a web framework for Python, hosting wide array of tools and extension for fast web development
-    + **PostgreSQL** - default database engine for Django
     + **MySQL** -      database engine used in shared medicine database
 + **Github** -         an open repository for project documentation and code
 + **CircleCI** -       continuous integration service for automated application testing before deployment

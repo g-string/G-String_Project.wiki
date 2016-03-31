@@ -48,3 +48,12 @@ Activate created virtualenv
 source venv/bin/activate       # bash
 venv/Scripts/activate.ps1      # windows powershell
 ```
+
+Install packages
+
+    pip install -r requirements.txt
+
+And you should be good to go! Test it by running
+
+    python manage.py runserver
+

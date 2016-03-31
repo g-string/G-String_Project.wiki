@@ -44,5 +44,7 @@ Create virtualenv to same directory where all project files are
 
 Activate created virtualenv
 
-   source venv/bin/activate    # on unix bash
-   venv/Scripts/activate.ps1   # on windows powershell
+```
+source venv/bin/activate       # bash
+venv/Scripts/activate.ps1      # windows powershell
+```

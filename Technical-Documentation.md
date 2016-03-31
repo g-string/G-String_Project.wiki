@@ -40,7 +40,7 @@ Clone repo to your local directory
 
 Create virtualenv to same directory where all project files are
 
-   virtualenv venv
+    virtualenv venv
 
 Activate created virtualenv
 

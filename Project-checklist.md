@@ -38,7 +38,7 @@ Document template can be found here: https://github.com/JAMK-IT/TT0S0100-softwar
 | Work distribution? | :-1: | - | - |
 | Total work estimation? | :-1: | - | - |
 | Links to other documentary/material? | :-1: | - | - |
-| Rough delivery schedule, "roadmap"? Link to requirement specifications? | :+1: : | - | - |
+| Rough delivery schedule, "roadmap"? Link to requirement specifications? | :+1: | - | - |
 | Project plan exist? | :+1: | - | - |
 | Early phase priorization? | :-1: | - | - |
 | Client contact information? | :-1: | - | - |

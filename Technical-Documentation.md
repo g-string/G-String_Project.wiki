@@ -30,3 +30,19 @@ Following list contains tools and technologies currently in use or planned to be
 ----
 
 ## 2 Setup ##
+
+### 2.1 Install for development ###
+We assume you have development tools already installed
+
+Clone repo to your local directory
+
+    https://github.com/g-string/G-String_Project.git
+
+Create virtualenv to same directory where all project files are
+
+   virtualenv venv
+
+Activate created virtualenv
+
+   source venv/bin/activate    # on unix bash
+   venv/Scripts/activate.ps1   # on windows powershell

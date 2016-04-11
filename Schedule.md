@@ -82,5 +82,30 @@
 |Game graphics|Valtteri, Riko|14.3.2016|Continuing work|
 |Excecutive Group Meeting|Atro, Tatu|14.3.2016||
 
+## Leg 2
+
+## Sprint 11
+
+| Assignments | Person in Charge | Deadline | OK/NOK |
+|:----:|:----:|:----:|:----:|
+|Implementing the game|Atro, Matias|24.4.2016|Continuing work|
+|Game graphics|Valtteri, Riko|24.4.2016|Continuing work|
+|MySQL queries|Tatu|24.4.2016|Continuing work|
+
+## Sprint 12
+
+|:----:|:----:|:----:|:----:|
+|Implementing the game|Atro, Matias|24.4.2016|Continuing work|
+|Game graphics|Valtteri, Riko|24.4.2016|Continuing work|
+|MySQL queries|Tatu|24.4.2016|Continuing work|
+
+## Sprint 13
+
+|:----:|:----:|:----:|:----:|
+|Implementing the game|Atro, Matias|24.4.2016|Continuing work|
+|Game graphics|Valtteri, Riko|24.4.2016|Continuing work|
+|MySQL queries and documentation|Tatu|24.4.2016|Continuing work|
+|Preparing for the test event|Everybody|14.4.2016||
+
 
 Rough database graph: http://student.labranet.jamk.fi/~H8543/Projekti/kantasketch.class.violet.html

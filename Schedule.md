@@ -94,6 +94,7 @@
 
 ## Sprint 12
 
+| Assignments | Person in Charge | Deadline | OK/NOK |
 |:----:|:----:|:----:|:----:|
 |Implementing the game|Atro, Matias|24.4.2016|Continuing work|
 |Game graphics|Valtteri, Riko|24.4.2016|Continuing work|
@@ -101,6 +102,7 @@
 
 ## Sprint 13
 
+| Assignments | Person in Charge | Deadline | OK/NOK |
 |:----:|:----:|:----:|:----:|
 |Implementing the game|Atro, Matias|24.4.2016|Continuing work|
 |Game graphics|Valtteri, Riko|24.4.2016|Continuing work|

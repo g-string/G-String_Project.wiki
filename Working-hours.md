@@ -104,5 +104,6 @@
 | Valtteri | 21.3.2016 | 3h | Game graphics |
 | Valtteri | 24.3.2016 | 3h | Game graphics |
 | Valtteri | 4.4.2016 | 2h | Game graphics |
+| Valtteri | 4.4.2016 | 2,5h | Game graphics |
 |  | x.x.2016 |  |  |
 | Together | =  | 28.5/100h | Estimated total working hours: 100 |

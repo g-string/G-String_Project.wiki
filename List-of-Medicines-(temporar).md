@@ -16,7 +16,7 @@
 | Metforem            ||  
 | Nexium              ||  
 | Oxanest             ||  
-| Panadol             | [Bottle](https://files.slack.com/files-pri/T0JEAJYBZ-F0ZFADK0T/panadol_bottle.png) & [Box](https://files.slack.com/files-pri/T0JEAJYBZ-F0ZGQBJ64/panadol_box.png) |  
+| Panadol             | [Bottle](https://files.slack.com/files-pri/T0JEAJYBZ-F0ZFADK0T/panadol_bottle.png) & [Box](https://files.slack.com/files-pri/T0JEAJYBZ-F0ZGQBJ64/panadol_box.png) & [Forte Box](https://files.slack.com/files-pri/T0JEAJYBZ-F0ZFP5NLT/panadol_forte_box.png) |  
 | Prednison           ||  
 | Selexid            ||  
 | Seretide diskus     ||  

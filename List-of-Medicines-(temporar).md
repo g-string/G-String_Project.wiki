@@ -11,8 +11,8 @@
 | Heinix  | [Sheet](https://files.slack.com/files-pri/T0JEAJYBZ-F0XL8731A/heinix_sheet.png) & [Box](https://files.slack.com/files-pri/T0JEAJYBZ-F0WSAHE7J/heinix_box.png) |              
 | Lantus   ||             
 | Lisinopril   ||         
-| Marevan          ||     
-| Marevan Forte       ||  
+| Marevan          | [Pill](https://files.slack.com/files-pri/T0JEAJYBZ-F0ZGKP57F/marevan_tablet.png) & [Bottle](https://files.slack.com/files-pri/T0JEAJYBZ-F0ZGHG27J/marevan_bottle.png) |     
+| Marevan Forte       | [Pill](https://files.slack.com/files-pri/T0JEAJYBZ-F0ZGHG800/marevan_forte_tablet.png) & [Bottle](https://files.slack.com/files-pri/T0JEAJYBZ-F0ZGHG4SU/marevan_forte_bottle.png) |  
 | Metforem            ||  
 | Nexium              ||  
 | Oxanest             ||  

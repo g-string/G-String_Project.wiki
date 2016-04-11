@@ -24,6 +24,6 @@
 | Thyroxin            ||  
 | Tractocile infusion ||  
 | Trimopan            ||  
-| V-pen Mega          ||  
+| V-pen Mega          | [Box](https://files.slack.com/files-pri/T0JEAJYBZ-F0ZHC6HJR/v-pen_mega_box.png) |  
 |
 

@@ -16,7 +16,7 @@
 | Atro | 22.2.2016 | 4,5h | Game designing, risk management and misc. documentation |
 | Atro | 7.3.2016 | 3h | Setting up development environment |
 | Atro | 14.3.2016 | 3h | Application structure research and planning |
-|  | x.x.2016 |  |  |
+| Atro | 4.4.2016 | 6h | Application structure research and planning |
 |  | x.x.2016 |  |  |
 |  || Together | 35  | 35/100h | Estimated total working hours: 100 |
 

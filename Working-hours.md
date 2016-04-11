@@ -79,11 +79,11 @@
 | Tatu | 25.2.2016 | 2h | Working on the project |
 | Tatu | 7.3.2016 | 3h | Studying database and GANTT making |
 | Tatu | 14.3.2016 | 3h | Documentation and database development |
-| Tati | 17.3.2016 | 2,5h | Creating and sending meeting agenda and notice |
+| Tatu | 17.3.2016 | 2,5h | Creating and sending meeting agenda and notice |
+| Tatu | 11.4.2016 | 2,5h |  |
 |  | x.x.2016 |  |  |
 |  | x.x.2016 |  |  |
-|  | x.x.2016 |  |  |
-| Together | =  | 36/100h | Estimated total working hours: 100 |
+| Together | =  | 38,5/100h | Estimated total working hours: 100 |
 
 ## Valtteri (User interface)
 

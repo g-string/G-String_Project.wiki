@@ -5,10 +5,10 @@
 | Adalat    ||          
 | Albetol    ||           
 | Amorion     ||          
-| Burana     ||           
+| Burana     | [Sheet](https://files.slack.com/files-pri/T0JEAJYBZ-F0V5GUVTK/burana_sheet.png) & [Box](https://files.slack.com/files-pri/T0JEAJYBZ-F0V5GURPT/burana_box.png) |           
 | Buventol Easyhaler  ||  
 | Furesis    ||           
-| Heinix  ||              
+| Heinix  | [Sheet](https://files.slack.com/files-pri/T0JEAJYBZ-F0XL8731A/heinix_sheet.png) & [Box](https://files.slack.com/files-pri/T0JEAJYBZ-F0WSAHE7J/heinix_box.png) |              
 | Lantus   ||             
 | Lisinopril   ||         
 | Marevan          ||     

@@ -81,9 +81,9 @@
 | Tatu | 14.3.2016 | 3h | Documentation and database development |
 | Tatu | 17.3.2016 | 2,5h | Creating and sending meeting agenda and notice |
 | Tatu | 11.4.2016 | 2,5h |  |
+| Tatu | 14.4.2016 | 2h | User Interface with HTML and CSS |
 |  | x.x.2016 |  |  |
-|  | x.x.2016 |  |  |
-| Together | =  | 38,5/100h | Estimated total working hours: 100 |
+| Together | =  | 40,5/100h | Estimated total working hours: 100 |
 
 ## Valtteri (User interface)
 

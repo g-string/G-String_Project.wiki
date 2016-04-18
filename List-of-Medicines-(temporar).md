@@ -5,9 +5,9 @@
 | Adalat    ||          
 | Albetol    ||           
 | Amorion     ||          
-| Burana     | [Sheet](https://files.slack.com/files-pri/T0JEAJYBZ-F0V5GUVTK/burana_sheet.png) & [Box](https://files.slack.com/files-pri/T0JEAJYBZ-F0V5GURPT/burana_box.png) |           
+| Burana     | [Pill](https://files.slack.com/files-pri/T0JEAJYBZ-F11C9H9DZ/furesis_tablet.png) & [Sheet](https://files.slack.com/files-pri/T0JEAJYBZ-F0V5GUVTK/burana_sheet.png) & [Box](https://files.slack.com/files-pri/T0JEAJYBZ-F0V5GURPT/burana_box.png) |           
 | Buventol Easyhaler  ||  
-| Furesis    ||           
+| Furesis    | [Bottle](https://files.slack.com/files-pri/T0JEAJYBZ-F11DR5H8F/furesis_bottle.png) |           
 | Heinix  | [Sheet](https://files.slack.com/files-pri/T0JEAJYBZ-F0XL8731A/heinix_sheet.png) & [Box](https://files.slack.com/files-pri/T0JEAJYBZ-F0WSAHE7J/heinix_box.png) |              
 | Lantus   ||             
 | Lisinopril   ||         

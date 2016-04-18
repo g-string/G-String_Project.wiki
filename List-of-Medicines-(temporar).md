@@ -5,9 +5,9 @@
 | Adalat 10mg    ||          
 | Albetol 100mg    ||           
 | Amorion 500mg     ||          
-| Burana 400mg, 600mg    | [Pill](https://files.slack.com/files-pri/T0JEAJYBZ-F11C9H9DZ/furesis_tablet.png) & [Sheet](https://files.slack.com/files-pri/T0JEAJYBZ-F0V5GUVTK/burana_sheet.png) & [Box](https://files.slack.com/files-pri/T0JEAJYBZ-F0V5GURPT/burana_box.png) |           
+| Burana 400mg, 600mg    | [Sheet](https://files.slack.com/files-pri/T0JEAJYBZ-F0V5GUVTK/burana_sheet.png) & [Box](https://files.slack.com/files-pri/T0JEAJYBZ-F0V5GURPT/burana_box.png) |           
 | Buventol Easyhaler 100 microg/annos  ||  
-| Furesis 40mg   | [Bottle](https://files.slack.com/files-pri/T0JEAJYBZ-F11DR5H8F/furesis_bottle.png) |           
+| Furesis 40mg   | [Pill](https://files.slack.com/files-pri/T0JEAJYBZ-F11C9H9DZ/furesis_tablet.png) & [Bottle](https://files.slack.com/files-pri/T0JEAJYBZ-F11DR5H8F/furesis_bottle.png) |           
 | Heinix 10mg | [Sheet](https://files.slack.com/files-pri/T0JEAJYBZ-F0XL8731A/heinix_sheet.png) & [Box](https://files.slack.com/files-pri/T0JEAJYBZ-F0WSAHE7J/heinix_box.png) |              
 | Lantus 100 iu/ml  ||             
 | Lisinopril 10mg  ||         

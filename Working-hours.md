@@ -83,8 +83,10 @@
 | Tatu | 11.4.2016 | 2,5h |  |
 | Tatu | 14.4.2016 | 2h | User Interface with HTML and CSS |
 | Tatu | 18.4.2016 | 2,5h | User Interface with HTML and CSS / Final Report writing |
+| Tatu | 19.4.2016 | 1,5h | Final Report writing |
 |  | x.x.2016 |  |  |
-| Together | =  | 43/100h | Estimated total working hours: 100 |
+|  | x.x.2016 |  |  |
+| Together | =  | 44,5/100h | Estimated total working hours: 100 |
 
 ## Valtteri (User interface)
 
@@ -108,3 +110,6 @@
 | Valtteri | 11.4.2016 | 2,5h | Game graphics |
 |  | x.x.2016 |  |  |
 | Together | =  | 28.5/100h | Estimated total working hours: 100 |
+
+The lessons and consultation are not involved in working hours. Estimated hours to be added to each member are
+around 20h!

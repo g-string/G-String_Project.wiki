@@ -2,7 +2,7 @@
 
 |Brand|Graphics|
 |:----:|:----:|
-| Adalat 10mg    | [Box](https://files.slack.com/files-pri/T0JEAJYBZ-F12GPQBML/adalat_box.png) |          
+| Adalat 10mg    | [Tablet](https://files.slack.com/files-pri/T0JEAJYBZ-F12HCNT0S/adalat_tablet.png) & [Box](https://files.slack.com/files-pri/T0JEAJYBZ-F12GPQBML/adalat_box.png) |          
 | Albetol 100mg    ||           
 | Amorion 500mg     ||          
 | Burana 400mg, 600mg    | [Sheet](https://files.slack.com/files-pri/T0JEAJYBZ-F0V5GUVTK/burana_sheet.png) & [Box](https://files.slack.com/files-pri/T0JEAJYBZ-F0V5GURPT/burana_box.png) |           

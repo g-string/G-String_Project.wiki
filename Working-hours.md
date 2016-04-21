@@ -110,7 +110,7 @@
 | Valtteri | 11.4.2016 | 2,5h | Game graphics |
 | Valtteri | 18.4.2016 | 2,5h | Game graphics |
 |  | x.x.2016 |  |  |
-| Together | =  | 28.5/100h | Estimated total working hours: 100 |
+| Together | =  | 41.25/100h | Estimated total working hours: 100 |
 
 The lessons and consultation are not involved in working hours. Estimated hours to be added to each member are
 around 20h!

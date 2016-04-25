@@ -17,8 +17,10 @@
 | Atro | 7.3.2016 | 3h | Setting up development environment |
 | Atro | 14.3.2016 | 3h | Application structure research and planning |
 | Atro | 4.4.2016 | 6h | Application structure research and planning |
-|  | x.x.2016 |  |  |
-|  || Together | 35  | 35/100h | Estimated total working hours: 100 |
+| Atro | 11.4.2016 | 2h | Application structure research and planning |
+| Atro | 18.4.2016 | 2h | Project status checkup and timetable management |
+| Atro | 25.4.2016 | 3h | Project wrap-up |
+|  || Together | 35  | 48/100h | Estimated total working hours: 100 |
 
 ## Matias (The senior coder)
 

@@ -113,7 +113,7 @@
 | Valtteri | 21.4.2016 | 2h | Game graphics |
 | Valtteri | 24.4.2016 | 3h | Game graphics |
 | Valtteri | 25.4.2016 | 3h | Creating graphics collection, powerpoint, mockup conversion to .pdf |
-| Together | =  | 46.25/100h | Estimated total working hours: 100 |
+| Together | =  | 49.25/100h | Estimated total working hours: 100 |
 
 The lessons and consultation are not involved in working hours. Estimated hours to be added to each member are
 around 20h!

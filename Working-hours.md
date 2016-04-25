@@ -85,8 +85,8 @@
 | Tatu | 18.4.2016 | 2,5h | User Interface with HTML and CSS / Final Report writing |
 | Tatu | 19.4.2016 | 1,5h | Final Report writing |
 | Tatu | 21.4.2016 | 2h | Final Report writing |
-|  | x.x.2016 |  |  |
-| Together | =  | 46,5/100h | Estimated total working hours: 100 |
+| Tatu | 25.4.2016 | 3h | Final Report writing |
+| Together | =  | 49,5/100h | Estimated total working hours: 100 |
 
 ## Valtteri (User interface)
 

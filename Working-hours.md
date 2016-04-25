@@ -44,7 +44,8 @@
 | Matias | 4.4.2016 | 8h | Development |
 | Matias | 14.4.2016 | 3,5h | Development |
 | Matias | 18.4.2016 | 7h | Development |
-| Together | =  | 62/100h | Estimated total working hours: 100 |
+| Matias | 25.4.2016 | 1h | Documentation|
+| Together | = | 63/100h | Estimated total working hours: 100 |
 
 
 ## Riko (User interface)

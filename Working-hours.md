@@ -101,7 +101,6 @@
 | Valtteri | 1.2.2016 | 3h | Studying MockUp |
 | Valtteri | 4.2.2016 | 2h |  |
 | Valtteri | 8.2.2016 | 3h | Game mechanics planning |
-| Valtteri |  |  |  |
 | Valtteri | 15.2.2016 | 3h | The mockup presentation for the test group |
 | Valtteri | 22.2.2016 | 2,5h | Game design, risk management |
 | Valtteri | 7.3.2016 | 3h | Game graphics |
@@ -111,8 +110,9 @@
 | Valtteri | 4.4.2016 | 2h | Game graphics |
 | Valtteri | 11.4.2016 | 2,5h | Game graphics |
 | Valtteri | 18.4.2016 | 2,5h | Game graphics |
-|  | x.x.2016 |  |  |
-| Together | =  | 41.25/100h | Estimated total working hours: 100 |
+| Valtteri | 21.4.2016 | 2h | Game graphics |
+| Valtteri | 24.4.2016 | 3h | Game graphics |
+| Together | =  | 46.25/100h | Estimated total working hours: 100 |
 
 The lessons and consultation are not involved in working hours. Estimated hours to be added to each member are
 around 20h!
